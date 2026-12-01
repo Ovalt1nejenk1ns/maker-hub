@@ -2,50 +2,93 @@
 // This is the ONLY file the scheduled refresh task rewrites.
 // Keep it valid JS: window.TRENDS = { ... };  (JSON-style object, double quotes)
 window.TRENDS = {
-  "updated": "2026-11-29",
-  "updatedLabel": "November 29, 2026",
+  "updated": "2026-12-01",
+  "updatedLabel": "December 1, 2026",
   "tiles": [
     {
-      "icon": "🧠",
-      "label": "Train on the Chip",
-      "text": "New repo runs backprop + Adam on an ESP32-S3 — 0.9 s to learn 3 sounds",
-      "color": "green"
-    },
-    {
-      "icon": "📟",
-      "label": "Phosphor on Hackaday",
-      "text": "Retro ESP32-S3 desk gadget featured Nov 28, now 175 stars",
-      "color": "cyan"
-    },
-    {
-      "icon": "🐍",
-      "label": "MicroPython v1.30",
-      "text": "Milestone now 90% done (17 items left), still due December 7",
+      "icon": "⚡",
+      "label": "ty 1.0 Ships",
+      "text": "Astral's Rust-fast Python type checker hit 1.0 — 376 pts on HN",
       "color": "purple"
     },
     {
-      "icon": "🦿",
-      "label": "DIY Robot Leg",
-      "text": "Homemade-actuator robot leg video hit 11K views in a day",
+      "icon": "🔵",
+      "label": "CircuitPython 11 Beta",
+      "text": "11.0.0-beta.0 is out and 700 boards now run CircuitPython",
+      "color": "cyan"
+    },
+    {
+      "icon": "🍓",
+      "label": "Pi OS Goes Daily",
+      "text": "Raspberry Pi now rebuilds OS download images every day for security",
+      "color": "green"
+    },
+    {
+      "icon": "❄️",
+      "label": "ESP32 vs the A/C",
+      "text": "ESP32 air-conditioner hack video hit 55K views in 3 days",
       "color": "amber"
     }
   ],
   "sections": [
     {
-      "title": "🔥 GitHub Trending — November 29, 2026",
+      "title": "🔥 GitHub Trending — December 1, 2026",
       "color": "green",
       "tag": "hot repos python & ml",
       "type": "cards",
       "items": [
         {
           "kind": "github",
+          "icon": "📱",
+          "title": "onehumanbeing/esp32-iphone-agent",
+          "sub": "Swift · ESP32 + AI",
+          "desc": "Lets an AI vision model operate a real iPhone using a $7 ESP32: AirPlay for eyes, USB HID for hands. Still climbing, now about 5.8k stars.",
+          "stats": [
+            {
+              "text": "⭐ 5.8k"
+            },
+            {
+              "text": "Still climbing"
+            }
+          ],
+          "links": [
+            {
+              "text": "View →",
+              "url": "https://github.com/onehumanbeing/esp32-iphone-agent"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "📶",
+          "title": "cyyself/esp32-euicc",
+          "sub": "Rust · ESP32",
+          "desc": "Turns an ESP32 into an eSIM (the SGP.26 test-profile spec), written in embedded Rust. Created Nov 29 and already one of the most-starred new ESP32 repos this week — a neat look at how SIM cards actually talk to a phone.",
+          "stats": [
+            {
+              "text": "⭐ 46"
+            },
+            {
+              "text": "Created Nov 29",
+              "hot": true
+            }
+          ],
+          "links": [
+            {
+              "text": "View →",
+              "url": "https://github.com/cyyself/esp32-euicc"
+            }
+          ]
+        },
+        {
+          "kind": "github",
           "icon": "🛼",
           "title": "AI-FanGe/A-MicroRobot-that-can-Rollerskate",
           "sub": "Python · Desktop robot",
-          "desc": "A small desktop robot that roller-skates, chats through an LLM and can be trained with reinforcement learning, with a memory of past interactions. Created Nov 25 and up from 209 to 261 stars since the last refresh.",
+          "desc": "A small desktop robot that roller-skates, chats through an LLM and can be trained with reinforcement learning, with a memory of past interactions. Up from 261 to 284 stars since the last refresh.",
           "stats": [
             {
-              "text": "⭐ 261"
+              "text": "⭐ 284"
             },
             {
               "text": "Created Nov 25",
@@ -61,38 +104,16 @@ window.TRENDS = {
         },
         {
           "kind": "github",
-          "icon": "🧠",
-          "title": "andrisgauracs/s3-ondevice-training",
-          "sub": "C · ESP32-S3 + ML",
-          "desc": "Trains a neural network on the ESP32-S3 itself — backprop and the Adam optimizer in plain C, split across both cores. The demo learns a finger snap, a clap and a table tap from 10 examples each in 0.9 seconds of on-board training. A great bridge between data science and microcontrollers.",
-          "stats": [
-            {
-              "text": "⭐ 31"
-            },
-            {
-              "text": "Created Nov 22",
-              "hot": true
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/andrisgauracs/s3-ondevice-training"
-            }
-          ]
-        },
-        {
-          "kind": "github",
           "icon": "📟",
           "title": "melihkoray/phosphor",
           "sub": "C++ · ESP32-S3",
-          "desc": "Retro VFD-style desk gadget for the Waveshare ESP32-S3-Touch-LCD-3.49: clock, weather, internet radio, focus timer and games (blackjack uses the accelerometer — knock the table to hit). Featured on Hackaday Nov 28 after CNX Software; up from 96 stars.",
+          "desc": "Retro VFD-style desk gadget for the Waveshare ESP32-S3-Touch-LCD-3.49: clock, weather, internet radio, focus timer and games (blackjack uses the accelerometer — knock the table to hit). Featured on Hackaday Nov 28; up from 175 to 250 stars since the last refresh.",
           "stats": [
             {
-              "text": "⭐ 175"
+              "text": "⭐ 250"
             },
             {
-              "text": "On Hackaday",
+              "text": "Up 75 in 2 days",
               "hot": true
             }
           ],
@@ -105,60 +126,16 @@ window.TRENDS = {
         },
         {
           "kind": "github",
-          "icon": "🖥️",
-          "title": "zacharyinserra/deskhub",
-          "sub": "Python · ESP32-S3 display",
-          "desc": "A desk display for the Waveshare ESP32-S3-Touch-LCD-4.3B showing PC stats, calendar, media, Steam and 3D printer status, fed by a Python companion app on Windows. A good template for the PC-to-microcontroller data pattern.",
-          "stats": [
-            {
-              "text": "⭐ 182"
-            },
-            {
-              "text": "Created Nov 17",
-              "hot": true
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/zacharyinserra/deskhub"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🖥️",
-          "title": "TheUnkn0wnC0DE/ESP32-OS",
-          "sub": "C · ESP32-P4",
-          "desc": "A KolibriOS-compatible operating system running natively on the ESP32-P4, with a touch UI, Wi-Fi 6 and even a browser with JavaScript. A peek at how capable the newest Espressif chips are.",
-          "stats": [
-            {
-              "text": "⭐ 45"
-            },
-            {
-              "text": "Created Nov 22",
-              "hot": true
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/TheUnkn0wnC0DE/ESP32-OS"
-            }
-          ]
-        },
-        {
-          "kind": "github",
           "icon": "🤖",
           "title": "eust-w/open-robotics-plugin",
           "sub": "Python · MuJoCo + AI agents",
           "desc": "Robotics skills for AI coding agents covering MuJoCo simulation, perception, motion planning, sim-to-real and hardware bring-up, adapted from a Google DeepMind plugin (Apache-2.0). Useful as a checklist of what a real robot software stack involves.",
           "stats": [
             {
-              "text": "⭐ 151"
+              "text": "⭐ 221"
             },
             {
-              "text": "Created Nov 25",
+              "text": "Up 70 in 2 days",
               "hot": true
             }
           ],
@@ -171,13 +148,120 @@ window.TRENDS = {
         },
         {
           "kind": "github",
+          "icon": "🖥️",
+          "title": "zacharyinserra/deskhub",
+          "sub": "Python · ESP32-S3 display",
+          "desc": "A desk display for the Waveshare ESP32-S3-Touch-LCD-4.3B showing PC stats, calendar, media, Steam and 3D printer status, fed by a Python companion app on Windows. A good template for the PC-to-microcontroller data pattern.",
+          "stats": [
+            {
+              "text": "⭐ 190"
+            },
+            {
+              "text": "Still active"
+            }
+          ],
+          "links": [
+            {
+              "text": "View →",
+              "url": "https://github.com/zacharyinserra/deskhub"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🪚",
+          "title": "mstaniszczak/dustcontrol3000",
+          "sub": "Python · ESP32 + Raspberry Pi",
+          "desc": "Automatic dust extraction for a small workshop: 3D-printed blast gates moved by servos, ESP32 nodes and a Raspberry Pi hub that switch the vacuum on when a tool starts. Small (5 stars, created Nov 29) but a great real-world Python + microcontroller + servo project to learn from.",
+          "stats": [
+            {
+              "text": "⭐ 5"
+            },
+            {
+              "text": "Servo project",
+              "hot": true
+            }
+          ],
+          "links": [
+            {
+              "text": "View →",
+              "url": "https://github.com/mstaniszczak/dustcontrol3000"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🦿",
+          "title": "erliangao88-alt/bumi-locomotion-windows",
+          "sub": "Python · Humanoid RL",
+          "desc": "Train and watch a 21-joint Bumi humanoid learn to walk with PPO reinforcement learning — set up to run on Windows with Isaac Lab and MuJoCo-Warp. Created Nov 30; a good entry point if you want to see how walking robots are trained in simulation.",
+          "stats": [
+            {
+              "text": "⭐ 14"
+            },
+            {
+              "text": "Created Nov 30",
+              "hot": true
+            }
+          ],
+          "links": [
+            {
+              "text": "View →",
+              "url": "https://github.com/erliangao88-alt/bumi-locomotion-windows"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🐠",
+          "title": "AnonymXXX/m5-aquarium",
+          "sub": "C++ · M5Stack CoreS3",
+          "desc": "A neon line-art aquarium on an M5Stack CoreS3 (ESP32-S3) that you 'feed' by tilting a 3D food jar in your phone's browser over Web Bluetooth. Created Nov 30 — fun example of phone-to-ESP32 BLE without writing an app.",
+          "stats": [
+            {
+              "text": "⭐ 9"
+            },
+            {
+              "text": "Created Nov 30"
+            }
+          ],
+          "links": [
+            {
+              "text": "View →",
+              "url": "https://github.com/AnonymXXX/m5-aquarium"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🖥️",
+          "title": "TheUnkn0wnC0DE/ESP32-OS",
+          "sub": "C · ESP32-P4",
+          "desc": "A KolibriOS-compatible operating system running natively on the ESP32-P4, with a touch UI, Wi-Fi 6 and even a browser with JavaScript. A peek at how capable the newest Espressif chips are.",
+          "stats": [
+            {
+              "text": "⭐ 50"
+            },
+            {
+              "text": "Created Nov 22"
+            }
+          ],
+          "links": [
+            {
+              "text": "View →",
+              "url": "https://github.com/TheUnkn0wnC0DE/ESP32-OS"
+            }
+          ]
+        },
+        {
+          "kind": "github",
           "icon": "🦿",
           "title": "Yeq6X/stackchan-strider",
           "sub": "Python · 3D-printed walker",
           "desc": "A screwless, bearing-free 3D-printed four-legged walking base for the M5Stack StackChan robot, driven by just the head-yaw servo. A clever lesson in getting a lot of motion out of one actuator.",
           "stats": [
             {
-              "text": "⭐ 39"
+              "text": "⭐ 42"
             },
             {
               "text": "Hobby Robotics",
@@ -193,74 +277,10 @@ window.TRENDS = {
         },
         {
           "kind": "github",
-          "icon": "🎯",
-          "title": "arturomeneses100/servo-vision-control",
-          "sub": "Python · OpenCV + serial",
-          "desc": "Python and OpenCV GUI that tracks a target and drives a servo over serial using On-Off, P, PI and PID control, so you can compare the controllers side by side. Spanish README; the matching microcontroller firmware is in a sibling repo. Great for learning PID before building a robot.",
-          "stats": [
-            {
-              "text": "⭐ 26"
-            },
-            {
-              "text": "Learn PID"
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/arturomeneses100/servo-vision-control"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🔗",
-          "title": "embersilk-labs/splink-field-guide",
-          "sub": "Python · Data quality",
-          "desc": "A field guide to record linkage (matching records that refer to the same person or thing across messy datasets) with Splink, plus a runnable local example. A practical deduplication skill most analytics courses skip.",
-          "stats": [
-            {
-              "text": "⭐ 10"
-            },
-            {
-              "text": "Data skills",
-              "hot": true
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/embersilk-labs/splink-field-guide"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🎬",
-          "title": "di37/animated-machine-learning-algorithm",
-          "sub": "Python · scikit-learn",
-          "desc": "Watch scikit-learn models train and predict as live animations, with narrated lessons and Manim videos on the California Housing dataset. Helpful for seeing what regression and classification are actually doing.",
-          "stats": [
-            {
-              "text": "⭐ 30"
-            },
-            {
-              "text": "Created Nov 17"
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/di37/animated-machine-learning-algorithm"
-            }
-          ]
-        },
-        {
-          "kind": "github",
           "icon": "🧪",
           "title": "agharsallah/esp-labs-web",
           "sub": "TypeScript · ESP32-S3 learning",
-          "desc": "The ESP32-S3 bench guide as a web app: live pinout, lessons with interactive simulators and a firmware code reader. Now 1,053 stars and still a top pick for ESP32 beginners.",
+          "desc": "The ESP32-S3 bench guide as a web app: live pinout, lessons with interactive simulators and a firmware code reader. About 1.1k stars and still a top pick for ESP32 beginners.",
           "stats": [
             {
               "text": "⭐ 1.1k"
@@ -276,27 +296,6 @@ window.TRENDS = {
               "url": "https://github.com/agharsallah/esp-labs-web"
             }
           ]
-        },
-        {
-          "kind": "github",
-          "icon": "📱",
-          "title": "onehumanbeing/esp32-iphone-agent",
-          "sub": "Swift · ESP32 + AI",
-          "desc": "Lets an AI vision model operate a real iPhone using a $7 ESP32: AirPlay for eyes, USB HID for hands. Still climbing, now about 5.5k stars.",
-          "stats": [
-            {
-              "text": "⭐ 5.5k"
-            },
-            {
-              "text": "Still climbing"
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/onehumanbeing/esp32-iphone-agent"
-            }
-          ]
         }
       ]
     },
@@ -307,10 +306,65 @@ window.TRENDS = {
       "items": [
         {
           "kind": "tool",
+          "icon": "⚡",
+          "title": "ty 1.0 — Python Type Checker",
+          "sub": "Released Dec 1",
+          "desc": "Astral (the uv and Ruff team) shipped ty 1.0, a Rust-built Python type checker and language server meant as a faster alternative to mypy and Pyright. Astral reports a median 24x speedup over its previous checker internally at OpenAI. Install with: uv tool install ty@latest, or the VS Code extension. Type hints catch bugs before you run code — worth trying on your own scripts.",
+          "stats": [
+            {
+              "text": "v1.0",
+              "hot": true
+            },
+            {
+              "text": "⭐ 20.3k"
+            },
+            {
+              "text": "376 pts on HN"
+            }
+          ],
+          "links": [
+            {
+              "text": "Announcement →",
+              "url": "https://astral.sh/blog/ty-1.0"
+            },
+            {
+              "text": "HN thread →",
+              "url": "https://news.ycombinator.com/item?id=50717444"
+            }
+          ]
+        },
+        {
+          "kind": "tool",
+          "icon": "🔵",
+          "title": "CircuitPython 11.0.0 Beta",
+          "sub": "beta.0 is out",
+          "desc": "CircuitPython 11 reached its first beta, with nearly all issues for the 11.0 final closed — the team may go straight to a release candidate next. The project also now counts 700 compatible boards. Stable is still 10.3.2, so stay on it for anything you rely on.",
+          "stats": [
+            {
+              "text": "beta.0",
+              "hot": true
+            },
+            {
+              "text": "700 boards"
+            }
+          ],
+          "links": [
+            {
+              "text": "Release notes →",
+              "url": "https://github.com/adafruit/circuitpython/releases/tag/11.0.0-beta.0"
+            },
+            {
+              "text": "Newsletter →",
+              "url": "https://www.adafruitdaily.com/2026/11/30/python-on-microcontrollers-newsletter-circuitpython-11-beta-vs-code-decline-700-cp-boards-dabao-support-and-more/"
+            }
+          ]
+        },
+        {
+          "kind": "tool",
           "icon": "🐍",
           "title": "MicroPython v1.30 Nears",
           "sub": "Targeting Dec 7",
-          "desc": "The v1.30 milestone is now 90% done (156 items closed, 17 open) and still due December 7. Preview builds add positional-only parameters, asyncio.Queue, hardware floating point on RP2350 boards and a browser build of the WebAssembly port. Current stable is still v1.29.0.",
+          "desc": "The v1.30 milestone sits at 90% (158 items closed, 17 open) and is still due December 7. Preview builds add positional-only parameters, asyncio.Queue, hardware floating point on RP2350 boards and a browser build of the WebAssembly port. Current stable is still v1.29.0.",
           "stats": [
             {
               "text": "90% done",
@@ -331,84 +385,41 @@ window.TRENDS = {
         {
           "kind": "tool",
           "icon": "🧪",
-          "title": "de:volt Breadboard Simulator",
-          "sub": "Runs in the browser",
-          "desc": "A web breadboard simulator with 105 parts, a built-in four-channel oscilloscope and warnings for mistakes like an LED with no resistor — exactly the kind of error that burns out parts on a real bench. Arduino, micro:bit and RP2040 boards; the code panel runs MicroPython. Free tier, paid Premium.",
+          "title": "Pico Pipette",
+          "sub": "Browser MicroPython editor",
+          "desc": "Romilly Cocking's lightweight MicroPython editor for the Raspberry Pi Pico runs entirely in the browser — no install. Featured in this week's Python on Microcontrollers newsletter. Handy on a school or locked-down laptop where you can't install Thonny.",
           "stats": [
             {
-              "text": "Free tier"
-            },
-            {
-              "text": "Beginner-safe",
+              "text": "No install",
               "hot": true
             }
           ],
           "links": [
             {
-              "text": "CNX Software →",
-              "url": "https://www.cnx-software.com/2026/11/18/web-based-breadboard-simulator-lets-you-build-circuits-fix-errors-and-monitor-designs-with-a-built-in-oscilloscope/"
-            }
-          ]
-        },
-        {
-          "kind": "tool",
-          "icon": "⏱️",
-          "title": "better-wait (Arduino library)",
-          "sub": "New · C++",
-          "desc": "A lightweight non-blocking millis() timer and periodic-interval wrapper for Arduino and ESP32. Worth a look if your sketches still use delay(), which freezes the whole loop so buttons and sensors get ignored. Brand new and tiny, so read the code to see the millis() pattern rather than relying on it blindly.",
-          "stats": [
-            {
-              "text": "⭐ 5"
+              "text": "Try it →",
+              "url": "https://romilly.github.io/pico-pipette/"
             },
-            {
-              "text": "Beginner idiom",
-              "hot": true
-            }
-          ],
-          "links": [
             {
               "text": "GitHub →",
-              "url": "https://github.com/Cyberbee-pro/better-wait"
+              "url": "https://github.com/romilly/pico-pipette"
             }
           ]
         },
         {
           "kind": "tool",
-          "icon": "🖼️",
-          "title": "CircuitPython displayio on LVGL",
-          "sub": "11.0.0-alpha.3",
-          "desc": "CircuitPython's displayio now runs on the LVGL graphics library on ESP32-P4 and ESP32-S31 boards in the newest builds. Existing code keeps working but redraws much faster; the trade-off is more RAM, so a new safe mode flags out-of-memory. Stable is 10.3.2; the library count passed 604.",
+          "icon": "🕹️",
+          "title": "Pico6502 Board",
+          "sub": "RP2350B + ESP32-S3",
+          "desc": "A drop-in board that replaces a classic MOS 6502 CPU chip with an RP2350B microcontroller emulating it, plus an ESP32-S3 that adds virtual storage and networking to retro computers. Covered by CNX Software Nov 30.",
           "stats": [
             {
-              "text": "Alpha builds"
+              "text": "New board"
             }
           ],
           "links": [
             {
-              "text": "Newsletter →",
-              "url": "https://www.adafruitdaily.com/2026/11/23/python-on-microcontrollers-newsletter-circuitpython-displayio-on-lvgl-micropython-v1-30-nears-breadboard-simulator-and-more"
-            }
-          ]
-        },
-        {
-          "kind": "tool",
-          "icon": "📺",
-          "title": "GUITION ESP32-S31 7-inch Kit",
-          "sub": "About $29",
-          "desc": "An ESP32-S31 RISC-V module (16 MB flash, 16 MB PSRAM) with a 7-inch 1024x600 capacitive touch screen, Ethernet, audio, microSD and RS485, with Arduino and ESP-IDF demos. CircuitPython supports the S31 in its newest builds. A cheap way into big touch dashboards.",
-          "stats": [
-            {
-              "text": "~$29"
-            },
-            {
-              "text": "New chip",
-              "hot": true
-            }
-          ],
-          "links": [
-            {
-              "text": "CNX Software →",
-              "url": "https://www.cnx-software.com/2026/11/20/guition-esp32-s31-development-kit-features-7-inch-capacitive-touch-display-ethernet-port/"
+              "text": "Read →",
+              "url": "https://www.cnx-software.com/2026/11/30/pico6502-board-replaces-mos-6502-dip-processor-with-rp2350b-mcu-adds-virtual-storage-and-networking-via-esp32-s3/"
             }
           ]
         }
@@ -421,77 +432,83 @@ window.TRENDS = {
       "items": [
         {
           "kind": "data",
-          "icon": "🧩",
-          "title": "Show HN — Venndetta",
-          "sub": "Data puzzles",
-          "desc": "A daily puzzle where you drag a Venn diagram to match real-world data — a fun way to sharpen intuition about overlapping sets (58 points, Nov 28). Also on the Show HN front page: DragDropMath, a physicist's drag-and-drop algebra tool (174 pts), and King − Man + Woman, a word-embedding arithmetic game (45 pts).",
-          "stats": [],
-          "links": [
+          "icon": "🐍",
+          "title": "Hacker News — Python Tooling",
+          "sub": "Learning & tools",
+          "desc": "Ty 1.0 (Astral's fast Python type checker) hit 376 points and 93 comments on Dec 1, with lots of discussion comparing it to mypy and Pyright. Also: Sebastian Raschka's 'PyTorch in One Hour' tutorial, from tensors to multi-GPU training (22 pts).",
+          "stats": [
             {
-              "text": "Venndetta →",
-              "url": "https://news.ycombinator.com/item?id=50682432"
-            },
-            {
-              "text": "DragDropMath →",
-              "url": "https://news.ycombinator.com/item?id=50669673"
-            },
-            {
-              "text": "King − Man →",
-              "url": "https://news.ycombinator.com/item?id=50668269"
+              "text": "376 pts",
+              "hot": true
             }
-          ]
-        },
-        {
-          "kind": "data",
-          "icon": "🐧",
-          "title": "Hacker News — Hardware & Emulation",
-          "sub": "Under the hood",
-          "desc": "Unkernel, the real Linux kernel compiled to WebAssembly so it boots in a browser tab, topped the weekend at 604 points. Also up: an RK3588 QEMU emulator running unmodified Armbian images (51 pts) and a restored Palm TouchPad getting its first webOS update in years (88 pts).",
-          "stats": [],
+          ],
           "links": [
             {
-              "text": "Unkernel →",
-              "url": "https://news.ycombinator.com/item?id=50674218"
+              "text": "Ty 1.0 →",
+              "url": "https://news.ycombinator.com/item?id=50717444"
             },
             {
-              "text": "RK3588 QEMU →",
-              "url": "https://news.ycombinator.com/item?id=50685105"
-            },
-            {
-              "text": "Palm webOS →",
-              "url": "https://news.ycombinator.com/item?id=50667452"
+              "text": "PyTorch in 1h →",
+              "url": "https://news.ycombinator.com/item?id=50708910"
             }
           ]
         },
         {
           "kind": "data",
           "icon": "🔌",
-          "title": "Ask HN — Web Dev to Embedded/Firmware",
-          "sub": "Career & learning",
-          "desc": "An Ask HN thread on moving from web development into embedded and firmware work reached 153 points with 96 comments — a goldmine of advice for anyone who can code but is new to the hardware side.",
+          "title": "Hacker News — Hardware & Emulation",
+          "sub": "Under the hood",
+          "desc": "'Running CPython Bytecode on an FPGA' (Nov 29) — a processor in hardware that executes Python bytecode directly; a similar new repo runs MicroPython bytecode in Verilog. Also: Raspberry Pi OS now rebuilds its download images daily so fresh installs aren't missing security fixes (Nov 30).",
           "stats": [],
           "links": [
             {
-              "text": "HN Thread →",
-              "url": "https://news.ycombinator.com/item?id=50555002"
+              "text": "CPython on FPGA →",
+              "url": "https://news.ycombinator.com/item?id=50688534"
+            },
+            {
+              "text": "Pi OS daily →",
+              "url": "https://news.ycombinator.com/item?id=50702944"
+            },
+            {
+              "text": "upy_verilog_vm →",
+              "url": "https://github.com/jgpeiro/upy_verilog_vm"
             }
           ]
         },
         {
           "kind": "data",
-          "icon": "🐘",
-          "title": "Hacker News — Data & Databases",
+          "icon": "🤖",
+          "title": "Hacker News — Robot Learning Debate",
+          "sub": "Robotics",
+          "desc": "'The End of Robot Learning and the Last Research Agenda' (80 pts, 46 comments, Nov 29) sparked a debate on whether big general models will make hand-built robot learning research obsolete — useful context for where hobby robotics + AI is heading.",
+          "stats": [
+            {
+              "text": "80 pts",
+              "hot": true
+            }
+          ],
+          "links": [
+            {
+              "text": "Discussion →",
+              "url": "https://news.ycombinator.com/item?id=50692592"
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "icon": "🗄️",
+          "title": "Hacker News — Data & SQL",
           "sub": "Data community",
-          "desc": "Peat, a fork of Neon's serverless Postgres updated for Postgres 18 and 19, got 85 points, following last refresh's SQLite blob-storage write-up (286 pts). Reddit still could not be read by the research tools this run — use the live links below for r/dataanalysis, r/arduino and r/esp32.",
+          "desc": "Show HN: Infino — keyword (BM25), vector and SQL search where the index is just Parquet files (Nov 30). Plus Perfetto's write-up on hunting Android memory leaks with SQL queries over trace data (25 pts) — a nice example of SQL used outside the usual business-table setting.",
           "stats": [],
           "links": [
             {
-              "text": "Peat →",
-              "url": "https://news.ycombinator.com/item?id=50682897"
+              "text": "Infino →",
+              "url": "https://news.ycombinator.com/item?id=50699579"
             },
             {
-              "text": "SQLite Blobs →",
-              "url": "https://news.ycombinator.com/item?id=50557537"
+              "text": "Perfetto + SQL →",
+              "url": "https://news.ycombinator.com/item?id=50701614"
             }
           ]
         }
@@ -504,72 +521,71 @@ window.TRENDS = {
       "items": [
         {
           "kind": "yt",
-          "icon": "🦿",
-          "title": "I Built a Robot Leg With Homemade Actuators",
-          "desc": "Koshiro Robot Creator builds a robot leg around his own DIY actuators — 11K views within a day. Actuators (motor + gearbox) are the hardest part of legged robots, so this is a good look at the real engineering.",
+          "icon": "❄️",
+          "title": "How Did They Hack an Air Conditioner With an ESP32?",
+          "desc": "BricoGeek breaks down an ESP32 hack that takes control of an air conditioner — 55K views in 3 days. Good intro to how home-automation folks talk to appliances (usually by sniffing the IR or serial protocol).",
           "stats": [
             {
-              "text": "11K in 1 day",
+              "text": "55K in 3 days",
               "hot": true
+            }
+          ],
+          "links": [
+            {
+              "text": "Watch →",
+              "url": "https://www.youtube.com/watch?v=86mPu44PW_M"
+            }
+          ]
+        },
+        {
+          "kind": "yt",
+          "icon": "🦀",
+          "title": "ESP32 WiFi Server Using Embedded Rust",
+          "desc": "The Rusty Bits builds a Wi-Fi web server on an ESP32 in Rust instead of Arduino C++ — 53K views in 3 days. Shows why Rust on microcontrollers is picking up steam.",
+          "stats": [
+            {
+              "text": "53K in 3 days",
+              "hot": true
+            }
+          ],
+          "links": [
+            {
+              "text": "Watch →",
+              "url": "https://www.youtube.com/watch?v=hYkAgjfrsVg"
+            }
+          ]
+        },
+        {
+          "kind": "yt",
+          "icon": "📊",
+          "title": "The Ultimate Data Analytics Course for Beginners",
+          "desc": "Saumya Singh's theory-plus-practice data analytics course — 59K views in 3 days. Mostly review for a BSDA student, but useful as a structured refresher.",
+          "stats": [
+            {
+              "text": "59K in 3 days"
+            }
+          ],
+          "links": [
+            {
+              "text": "Watch →",
+              "url": "https://www.youtube.com/watch?v=o_UKRmguQdo"
+            }
+          ]
+        },
+        {
+          "kind": "yt",
+          "icon": "🦿",
+          "title": "I Built a Robot Leg With Homemade Actuators",
+          "desc": "Koshiro Robot Creator builds a robot leg around his own DIY actuators — now 19K views. Actuators (motor + gearbox) are the hardest part of legged robots, so this is a good look at the real engineering.",
+          "stats": [
+            {
+              "text": "19K views"
             }
           ],
           "links": [
             {
               "text": "Watch →",
               "url": "https://www.youtube.com/watch?v=pmf5TI5mPWA"
-            }
-          ]
-        },
-        {
-          "kind": "yt",
-          "icon": "📡",
-          "title": "Top 10 ESP32 Projects Actually Worth Building",
-          "desc": "Simple Circuits builds ten ESP32 projects (IoT, smart home and more) — 13K views in two days. A good idea list for your first few builds.",
-          "stats": [
-            {
-              "text": "13K views",
-              "hot": true
-            }
-          ],
-          "links": [
-            {
-              "text": "Watch →",
-              "url": "https://www.youtube.com/watch?v=VHkYczlfcns"
-            }
-          ]
-        },
-        {
-          "kind": "yt",
-          "icon": "📺",
-          "title": "My DIY Robot's TV Head Follows Me With Local AI",
-          "desc": "TooleBag's robot build series, episode 7: the robot finds a person with on-device AI and turns to follow them. Shows how vision and motion control fit together.",
-          "stats": [
-            {
-              "text": "Robot series"
-            }
-          ],
-          "links": [
-            {
-              "text": "Watch →",
-              "url": "https://www.youtube.com/watch?v=kSk2xz0xLCU"
-            }
-          ]
-        },
-        {
-          "kind": "yt",
-          "icon": "🦾",
-          "title": "7-DOF 3D-Printed Robot Arm for $2,000",
-          "desc": "Kevin Wood builds a seven-axis 3D-printed robotic arm and walks through design, code and costs — a realistic look at what a serious hobby arm takes.",
-          "stats": [
-            {
-              "text": "Robot arm",
-              "hot": true
-            }
-          ],
-          "links": [
-            {
-              "text": "Watch →",
-              "url": "https://www.youtube.com/watch?v=70KUASCjjFY"
             }
           ]
         }
