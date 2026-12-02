@@ -17,7 +17,7 @@
           "url": "https://github.com/scikit-learn/scikit-learn",
           "desc": "scikit-learn: machine learning in Python",
           "language": "Python",
-          "stars": 68436,
+          "stars": 68438,
           "created": "2010-08-17",
           "pushed": "2026-12-02"
         },
@@ -53,7 +53,7 @@
           "url": "https://github.com/pandas-dev/pandas",
           "desc": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
           "language": "Python",
-          "stars": 50724,
+          "stars": 50725,
           "created": "2010-08-24",
           "pushed": "2026-12-02"
         },
@@ -79,7 +79,7 @@
       "hn": [
         {
           "title": "Ty 1.0: Fast Python type checker and language server",
-          "points": 693,
+          "points": 695,
           "url": "https://astral.sh/blog/ty-1.0",
           "hn_url": "https://news.ycombinator.com/item?id=50717444"
         },
@@ -451,7 +451,7 @@
           "url": "https://github.com/tinygo-org/tinygo",
           "desc": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
           "language": "Go",
-          "stars": 18135,
+          "stars": 18137,
           "created": "2018-06-07",
           "pushed": "2026-12-02"
         },
@@ -517,6 +517,12 @@
       ],
       "news": [
         {
+          "title": "Railway Mania As A Cautionary Tale",
+          "url": "https://hackaday.com/2026/12/02/railway-mania-as-a-cautionary-tale/",
+          "date": "2026-12-02",
+          "source": "Hackaday"
+        },
+        {
           "title": "Naughty NAS Nets Noteworthy Noodling",
           "url": "https://hackaday.com/2026/12/02/naughty-nas-nets-noteworthy-noodling/",
           "date": "2026-12-02",
@@ -549,12 +555,6 @@
         {
           "title": "Weather Dashboard Shows Off Satellite Data",
           "url": "https://hackaday.com/2026/12/01/weather-dashboard-shows-off-satellite-data/",
-          "date": "2026-12-02",
-          "source": "Hackaday"
-        },
-        {
-          "title": "Retrotechtacular: The Dawn Of The Jet Age",
-          "url": "https://hackaday.com/2026/12/01/retrotechtacular-the-dawn-of-the-jet-age/",
           "date": "2026-12-02",
           "source": "Hackaday"
         },
@@ -600,7 +600,7 @@
           "url": "https://github.com/cathrynlavery/diagram-design",
           "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
           "language": "HTML",
-          "stars": 77725,
+          "stars": 77731,
           "created": "2026-04-16",
           "pushed": "2026-12-01"
         },

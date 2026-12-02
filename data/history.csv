@@ -464,11 +464,11 @@ date,topic,repo,stars
 2026-11-28,card-games,nicho92/MtgDesktopCompanion,250
 2026-11-28,card-games,Alan-Cha/silhouette-card-maker,233
 2026-12-02,python,apache/superset,75773
-2026-12-02,python,scikit-learn/scikit-learn,68436
+2026-12-02,python,scikit-learn/scikit-learn,68438
 2026-12-02,python,sansan0/TrendRadar,64043
 2026-12-02,python,K-Dense-AI/scientific-agent-skills,59313
 2026-12-02,python,metabase/metabase,50769
-2026-12-02,python,pandas-dev/pandas,50724
+2026-12-02,python,pandas-dev/pandas,50725
 2026-12-02,python,streamlit/streamlit,46601
 2026-12-02,python,gradio-app/gradio,44218
 2026-12-02,3d-printing,FreeCAD/FreeCAD,35980
@@ -489,7 +489,7 @@ date,topic,repo,stars
 2026-12-02,woodworking,JeroenGar/sparrow,472
 2026-12-02,robotics,lvgl/lvgl,25314
 2026-12-02,robotics,arendst/Tasmota,25054
-2026-12-02,robotics,tinygo-org/tinygo,18135
+2026-12-02,robotics,tinygo-org/tinygo,18137
 2026-12-02,robotics,espressif/arduino-esp32,17841
 2026-12-02,robotics,MarlinFirmware/Marlin,17693
 2026-12-02,robotics,justcallmekoko/ESP32Marauder,13313
@@ -498,7 +498,7 @@ date,topic,repo,stars
 2026-12-02,data,d3/d3,114071
 2026-12-02,data,netdata/netdata,81749
 2026-12-02,data,grafana/grafana,78416
-2026-12-02,data,cathrynlavery/diagram-design,77725
+2026-12-02,data,cathrynlavery/diagram-design,77731
 2026-12-02,data,apache/superset,75773
 2026-12-02,data,apache/echarts,67858
 2026-12-02,data,pathwaycom/serviette,58647
