@@ -24,9 +24,9 @@ window.TRENDS = {
       "color": "green"
     },
     {
-      "icon": "❄️",
-      "label": "ESP32 vs the A/C",
-      "text": "ESP32 air-conditioner hack video hit 55K views in 3 days",
+      "icon": "🃏",
+      "label": "Flip 7 Goes Viral",
+      "text": "Smosh's Flip 7 episode hit 2.3M views in 2 days",
       "color": "amber"
     }
   ],
@@ -592,6 +592,121 @@ window.TRENDS = {
       ]
     },
     {
+      "title": "🎲 Table Games — New & Notable",
+      "color": "pink",
+      "type": "cards",
+      "items": [
+        {
+          "kind": "fire",
+          "icon": "🃏",
+          "title": "Flip 7: Smosh Edition",
+          "sub": "Card game · YouTube",
+          "desc": "Smosh Games' Flip 7 episode hit 2.3M views in 2 days — the push-your-luck card game you own is having a moment. Worth a watch for house-rule ideas before the next game night.",
+          "stats": [
+            {
+              "text": "2.3M in 2 days",
+              "hot": true
+            },
+            {
+              "text": "You own this",
+              "hot": true
+            }
+          ],
+          "links": [
+            {
+              "text": "Watch →",
+              "url": "https://www.youtube.com/watch?v=23IpKVc59pU"
+            }
+          ]
+        },
+        {
+          "kind": "fire",
+          "icon": "🐌",
+          "title": "Downtown, Escar-GO & Matchbox",
+          "sub": "Kickstarter · Bitewing Games",
+          "desc": "Three games in one campaign: a city/bag-building game with Ian O'Toole art, Escar-GO (a push-your-luck snail race by Reiner Knizia), and a party game. A Kickstarter 'Project We Love'. If Flip 7 is a hit at your table, Escar-GO is the same push-your-luck itch.",
+          "stats": [
+            {
+              "text": "$164,912 of $15k",
+              "hot": true
+            },
+            {
+              "text": "1,949 backers"
+            },
+            {
+              "text": "Ends Dec 10"
+            }
+          ],
+          "links": [
+            {
+              "text": "Campaign →",
+              "url": "https://www.kickstarter.com/projects/bitewinggamesnick/downtown-0"
+            }
+          ]
+        },
+        {
+          "kind": "fire",
+          "icon": "🏆",
+          "title": "Gouden Ludo 2026: Take Time Wins",
+          "sub": "Awards · BoardGameWire",
+          "desc": "The Dutch/Belgian Gouden Ludo awards went to Asmodee's co-op card game Take Time, continuing its 2026 awards run; Bomb Busters and Men-Nefer also won categories. Award winners are a reliable shortlist for what to try next.",
+          "stats": [
+            {
+              "text": "Nov 25"
+            }
+          ],
+          "links": [
+            {
+              "text": "Read →",
+              "url": "https://boardgamewire.com/index.php/2026/11/25/asmodee-hit-take-time-continues-2026-awards-run-with-gouden-ludo-win-bomb-busters-and-men-nefer-also-triumph/"
+            }
+          ]
+        },
+        {
+          "kind": "fire",
+          "icon": "🎲",
+          "title": "Around the World in 80 Dice",
+          "sub": "Roll & write · Print-and-play",
+          "desc": "A print-and-play roll-and-write race around the world, Phileas Fogg style — no cutting required, so you just print sheets and grab dice. Cheap and family-friendly; funded more than 5x its goal.",
+          "stats": [
+            {
+              "text": "$5,690 of $1,086"
+            },
+            {
+              "text": "255 backers"
+            },
+            {
+              "text": "Ends Dec 10"
+            }
+          ],
+          "links": [
+            {
+              "text": "Campaign →",
+              "url": "https://www.kickstarter.com/projects/twoacornsgames/around-the-world-in-80-dice"
+            }
+          ]
+        },
+        {
+          "kind": "fire",
+          "icon": "🎁",
+          "title": "Holiday Board Game Gift Guide 2026",
+          "sub": "Meeple Mountain",
+          "desc": "Meeple Mountain's 2026 gift guide, organized by who you're buying for — timely for December and a good way to find new family games beyond the usual card-game rotation.",
+          "stats": [
+            {
+              "text": "December pick"
+            }
+          ],
+          "links": [
+            {
+              "text": "Read →",
+              "url": "https://www.meeplemountain.com/articles/board-game-gift-guide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title": "🔗 Live Feed Links",
       "color": "",
       "type": "links",
@@ -643,6 +758,18 @@ window.TRENDS = {
           "text": "r/dataanalysis — Top This Week",
           "url": "https://www.reddit.com/r/dataanalysis/top/?t=week",
           "meta": "Weekly"
+        },
+        {
+          "icon": "🎲",
+          "text": "BoardGameWire — Tabletop News",
+          "url": "https://boardgamewire.com/",
+          "meta": "Daily"
+        },
+        {
+          "icon": "🎲",
+          "text": "Kickstarter — Popular Tabletop Games",
+          "url": "https://www.kickstarter.com/discover/advanced?category_id=34&sort=popularity",
+          "meta": "Live"
         }
       ]
     }
