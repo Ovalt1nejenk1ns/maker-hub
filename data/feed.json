@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-05",
   "topics": {
     "python": {
       "repos": [
@@ -8,25 +8,25 @@
           "url": "https://github.com/apache/superset",
           "desc": "Apache Superset is a Data Visualization and Data Exploration Platform",
           "language": "Python",
-          "stars": 75773,
+          "stars": 75803,
           "created": "2015-07-21",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "scikit-learn/scikit-learn",
           "url": "https://github.com/scikit-learn/scikit-learn",
           "desc": "scikit-learn: machine learning in Python",
           "language": "Python",
-          "stars": 68438,
+          "stars": 68486,
           "created": "2010-08-17",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "sansan0/TrendRadar",
           "url": "https://github.com/sansan0/TrendRadar",
           "desc": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
           "language": "TypeScript",
-          "stars": 64043,
+          "stars": 64095,
           "created": "2025-04-28",
           "pushed": "2026-11-29"
         },
@@ -35,7 +35,7 @@
           "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
           "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
           "language": "Python",
-          "stars": 59313,
+          "stars": 59615,
           "created": "2025-10-19",
           "pushed": "2026-11-30"
         },
@@ -44,42 +44,42 @@
           "url": "https://github.com/metabase/metabase",
           "desc": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
           "language": "Clojure",
-          "stars": 50769,
+          "stars": 50802,
           "created": "2015-02-02",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "pandas-dev/pandas",
           "url": "https://github.com/pandas-dev/pandas",
           "desc": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
           "language": "Python",
-          "stars": 50725,
+          "stars": 50761,
           "created": "2010-08-24",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "streamlit/streamlit",
           "url": "https://github.com/streamlit/streamlit",
           "desc": "Streamlit — The agent-native framework for data apps and dashboards.",
           "language": "Python",
-          "stars": 46601,
+          "stars": 46639,
           "created": "2019-08-24",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "gradio-app/gradio",
           "url": "https://github.com/gradio-app/gradio",
           "desc": "Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work!",
           "language": "Python",
-          "stars": 44218,
+          "stars": 44243,
           "created": "2018-12-19",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-03"
         }
       ],
       "hn": [
         {
           "title": "Ty 1.0: Fast Python type checker and language server",
-          "points": 695,
+          "points": 730,
           "url": "https://astral.sh/blog/ty-1.0",
           "hn_url": "https://news.ycombinator.com/item?id=50717444"
         },
@@ -91,71 +91,71 @@
         },
         {
           "title": "Painting 1990s anime scenes in Python",
-          "points": 27,
+          "points": 28,
           "url": "https://www.fofr.ai/greenhouse-after-the-typhoon",
           "hn_url": "https://news.ycombinator.com/item?id=50672829"
         },
         {
-          "title": "Microsoft's official Python agent framework hijacked to distribute malware",
-          "points": 17,
-          "url": "https://www.theregister.com/security/2026/11/18/microsofts-official-python-agent-framework-hijacked-to-distribute-malware/5310858",
-          "hn_url": "https://news.ycombinator.com/item?id=50550351"
-        },
-        {
           "title": "Show HN: Open-Source Tour of Python",
-          "points": 16,
+          "points": 17,
           "url": "https://tourofpython.dev",
           "hn_url": "https://news.ycombinator.com/item?id=50724857"
+        },
+        {
+          "title": "Show HN: 3D story maps in JupyterLab, written in Python, run in the browser",
+          "points": 10,
+          "url": "https://notebook.link/@arjxn-py/3d-nepal-flood",
+          "hn_url": "https://news.ycombinator.com/item?id=50628421"
         }
       ],
       "news": [
         {
-          "title": "The Python Show: 58 - Python Memory Graph with Bas Terwijn",
-          "url": "https://www.pythonshow.com/p/58-python-memory-graph-with-bas-terwijn",
-          "date": "2026-12-02",
+          "title": "Mike C. Fletcher: PyOpenGL 4.0.0b3 Released",
+          "url": "http://blog.vrplumber.com/b/2026/12/04/pyopengl-400b3-released/",
+          "date": "2026-12-05",
           "source": "Planet Python"
         },
         {
-          "title": "Hugo van Kemenade: Steering Council election",
-          "url": "https://hugovk.dev/blog/2026/steering-council-election/",
-          "date": "2026-12-02",
+          "title": "Talk Python to Me: #571: Hello Python 3.15, now we can use 3.11",
+          "url": "https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11",
+          "date": "2026-12-04",
           "source": "Planet Python"
         },
         {
-          "title": "Django Weblog: Django security releases issued: 6.1.4, 6.0.11, and 5.2.20",
-          "url": "https://www.djangoproject.com/weblog/2026/dec/02/security-releases/",
-          "date": "2026-12-02",
+          "title": "Bob Belderbos: How to enforce least privilege with httpx",
+          "url": "https://belderbos.dev/blog/hand-out-a-client-that-cant/",
+          "date": "2026-12-04",
           "source": "Planet Python"
         },
         {
-          "title": "Tryton News: Tryton News December 2026",
-          "url": "https://discuss.tryton.org/t/tryton-news-december-2026/9513",
-          "date": "2026-12-02",
+          "title": "Seth Michael Larson: How to find and upgrade SSH and PGP keys using P-256, ED25519, and Curve25519",
+          "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys?utm_campaign=rss",
+          "date": "2026-12-04",
           "source": "Planet Python"
         },
         {
-          "title": "Python GUIs: Clearing the canvas in QPainter — Fix the common black background issue when painting on a QPixmap in PyQt6",
-          "url": "https://www.pythonguis.com/faq/clearing-the-canvas-in-qpainter/",
-          "date": "2026-12-02",
-          "source": "Planet Python"
-        },
-        {
-          "title": "Python Bytes: #507 Something about security",
-          "url": "https://pythonbytes.fm/episodes/show/507/something-about-security",
-          "date": "2026-12-02",
-          "source": "Planet Python"
-        },
-        {
-          "title": "Amazon Ergo Draws a Python Reading a Book",
-          "url": "https://realpython.com/ai-benchmark-amazon-ergo/",
-          "date": "2026-12-02",
+          "title": "Amazon Releases a Giant Coding AI That Anyone Can Download",
+          "url": "https://realpython.com/ai-news-weekly-2026-12-04/",
+          "date": "2026-12-04",
           "source": "Real Python"
         },
         {
-          "title": "GLM 5.4 Draws a Python Reading a Book",
-          "url": "https://realpython.com/ai-benchmark-glm-5-4/",
-          "date": "2026-12-02",
+          "title": "The Real Python Podcast – Episode #321: Exploring Positron: Data Science Focused IDE",
+          "url": "https://realpython.com/podcasts/rpp/321/",
+          "date": "2026-12-04",
           "source": "Real Python"
+        },
+        {
+          "title": "Quiz: Build a Command-Line To-Do App With Python and Typer",
+          "url": "https://realpython.com/quizzes/python-typer-cli/",
+          "date": "2026-12-04",
+          "source": "Real Python"
+        },
+        {
+          "title": "PyPy: PyPy v8.1.1 release",
+          "url": "https://www.pypy.org/posts/2026/12/pypy-v811-release.html",
+          "date": "2026-12-03",
+          "source": "Planet Python"
         }
       ]
     },
@@ -166,61 +166,61 @@
           "url": "https://github.com/FreeCAD/FreeCAD",
           "desc": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
           "language": "C++",
-          "stars": 35980,
+          "stars": 36105,
           "created": "2012-09-09",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-04"
         },
         {
           "name": "MarlinFirmware/Marlin",
           "url": "https://github.com/MarlinFirmware/Marlin",
           "desc": "Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers.  Marlin supports all common platforms.   Many commercial 3D printers come with Marlin installed.  Check with your vendor if you need source code for your specific machine.",
           "language": "C++",
-          "stars": 17693,
+          "stars": 17697,
           "created": "2011-08-13",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "OrcaSlicer/OrcaSlicer",
           "url": "https://github.com/OrcaSlicer/OrcaSlicer",
           "desc": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
           "language": "C++",
-          "stars": 16746,
+          "stars": 16777,
           "created": "2022-07-16",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "makerspet/oomwoo",
           "url": "https://github.com/makerspet/oomwoo",
           "desc": "Open-source vacuum robot cleaner",
           "language": "Python",
-          "stars": 13295,
+          "stars": 13320,
           "created": "2026-06-10",
-          "pushed": "2026-11-30"
+          "pushed": "2026-12-03"
         },
         {
           "name": "openscad/openscad",
           "url": "https://github.com/openscad/openscad",
           "desc": "OpenSCAD - The Programmers Solid 3D CAD Modeller",
           "language": "C++",
-          "stars": 10796,
+          "stars": 10806,
           "created": "2010-11-03",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "Ultimaker/Cura",
           "url": "https://github.com/Ultimaker/Cura",
           "desc": "3D printer / slicing GUI built on top of the Uranium framework",
           "language": "Python",
-          "stars": 7094,
+          "stars": 7097,
           "created": "2014-06-16",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-03"
         },
         {
           "name": "dw-0/kiauh",
           "url": "https://github.com/dw-0/kiauh",
           "desc": "Klipper Installation And Update Helper",
           "language": "Python",
-          "stars": 4611,
+          "stars": 4615,
           "created": "2020-05-22",
           "pushed": "2026-11-10"
         },
@@ -229,9 +229,9 @@
           "url": "https://github.com/gumyr/build123d",
           "desc": "A python CAD programming library",
           "language": "Python",
-          "stars": 3940,
+          "stars": 3971,
           "created": "2022-07-05",
-          "pushed": "2026-11-30"
+          "pushed": "2026-12-04"
         }
       ],
       "hn": [
@@ -249,6 +249,18 @@
         }
       ],
       "news": [
+        {
+          "title": "Printables Awards 2026: Celebrating the Best in 3D Printable Design!",
+          "url": "https://blog.prusa3d.com/printables-awards-2026-celebrating-the-best-in-3d-printable-design/",
+          "date": "2026-12-03",
+          "source": "Prusa Blog"
+        },
+        {
+          "title": "New Decor Print Sheet + Contest: Choose the Next Design & Win a $500 voucher!",
+          "url": "https://blog.prusa3d.com/the-decor-sheet-contest-choose-the-next-design-and-win-a-usd-500-voucher/",
+          "date": "2026-12-03",
+          "source": "Prusa Blog"
+        },
         {
           "title": "How ETT Saved 45000 Hours with 3D Printing",
           "url": "https://blog.prusa3d.com/how-ett-saved-45000-hours-with-3d-printing/",
@@ -284,18 +296,6 @@
           "url": "https://blog.prusa3d.com/blender-for-3d-printing-the-5-minute-guide-to-direct-mesh-editing_138255/",
           "date": "2026-10-20",
           "source": "Prusa Blog"
-        },
-        {
-          "title": "Prusament Pellets: Raw material batches for large-format 3D printing or small-scale polymer research & development",
-          "url": "https://blog.prusa3d.com/prusament-pellets-raw-material-batches-for-large-format-3d-printing-or-small-scale-polymer-research-development_138773/",
-          "date": "2026-10-13",
-          "source": "Prusa Blog"
-        },
-        {
-          "title": "Print colorful and glowing Halloween decorations with our spooky offer",
-          "url": "https://blog.prusa3d.com/get-ready-for-halloween-with-our-spooky-filament-offer_138639/",
-          "date": "2026-10-06",
-          "source": "Prusa Blog"
         }
       ]
     },
@@ -306,9 +306,9 @@
           "url": "https://github.com/cncjs/cncjs",
           "desc": "A web-based interface for CNC milling controller running Grbl, Marlin, Smoothieware, or TinyG.",
           "language": "JavaScript",
-          "stars": 2672,
+          "stars": 2674,
           "created": "2015-08-21",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-03"
         },
         {
           "name": "winder/Universal-G-Code-Sender",
@@ -324,18 +324,18 @@
           "url": "https://github.com/luc-github/ESP3D",
           "desc": "FW for ESP8266/ESP8285/ESP32 used with 3D printer",
           "language": "C",
-          "stars": 2015,
+          "stars": 2014,
           "created": "2015-04-16",
-          "pushed": "2026-12-01"
+          "pushed": "2026-12-04"
         },
         {
           "name": "GridSpace/grid-apps",
           "url": "https://github.com/GridSpace/grid-apps",
           "desc": "Browser-based Slicer for 3D Printing, CAM, Laser (Kiri:Moto) and mesh editor (Mesh:Tool)",
           "language": "JavaScript",
-          "stars": 944,
+          "stars": 946,
           "created": "2017-04-18",
-          "pushed": "2026-11-24"
+          "pushed": "2026-12-05"
         },
         {
           "name": "synthetos/g2",
@@ -344,38 +344,44 @@
           "language": "C++",
           "stars": 679,
           "created": "2013-03-09",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "OpenTS-Developers/OpenTS",
           "url": "https://github.com/OpenTS-Developers/OpenTS",
           "desc": "A modern and faithful open source rebuild of the Tiberian Sun engine.",
           "language": "C++",
-          "stars": 649,
+          "stars": 652,
           "created": "2026-06-28",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-04"
         },
         {
           "name": "lairdubois/lairdubois-opencutlist-sketchup-extension",
           "url": "https://github.com/lairdubois/lairdubois-opencutlist-sketchup-extension",
           "desc": "OpenCutList is a SketchUp Extension for automating the generation of cut lists for woodworking projects.",
           "language": "Ruby",
-          "stars": 634,
+          "stars": 639,
           "created": "2016-12-03",
-          "pushed": "2026-11-30"
+          "pushed": "2026-12-02"
         },
         {
           "name": "JeroenGar/sparrow",
           "url": "https://github.com/JeroenGar/sparrow",
           "desc": "State-of-the-art nesting for 2D irregular strip packing",
           "language": "Rust",
-          "stars": 472,
+          "stars": 475,
           "created": "2024-11-25",
-          "pushed": "2026-12-01"
+          "pushed": "2026-12-05"
         }
       ],
       "hn": [],
       "news": [
+        {
+          "title": "CRAZY EASY way to Make a Rabbet Joint with a Rabbet Plane",
+          "url": "https://woodandshop.com/make-a-rabbet-joint-with-rabbet-plane/",
+          "date": "2026-12-03",
+          "source": "Wood and Shop"
+        },
         {
           "title": "Mind Upon Mind: Preserving Your End Caps",
           "url": "https://blog.lostartpress.com/2026/11/27/mind-upon-mind-preserving-your-end-caps/",
@@ -417,151 +423,151 @@
           "url": "https://woodandshop.com/make-a-cabinet-back-board/",
           "date": "2026-11-12",
           "source": "Wood and Shop"
-        },
-        {
-          "title": "Holiday (& Other) Store Hours",
-          "url": "https://blog.lostartpress.com/2026/11/09/holiday-other-store-hours/",
-          "date": "2026-11-09",
-          "source": "Lost Art Press"
         }
       ]
     },
     "robotics": {
       "repos": [
         {
-          "name": "lvgl/lvgl",
-          "url": "https://github.com/lvgl/lvgl",
-          "desc": "LVGL is a free, full-featured embedded UI library for small MCUs and 3D-capable MPUs, enhanced by LVGL Pro, a professional editor and tooling.",
-          "language": "C",
-          "stars": 25314,
-          "created": "2016-06-08",
-          "pushed": "2026-12-02"
-        },
-        {
           "name": "arendst/Tasmota",
           "url": "https://github.com/arendst/Tasmota",
           "desc": "Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at",
           "language": "C",
-          "stars": 25054,
+          "stars": 25060,
           "created": "2017-01-28",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "tinygo-org/tinygo",
           "url": "https://github.com/tinygo-org/tinygo",
           "desc": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
           "language": "Go",
-          "stars": 18137,
+          "stars": 18184,
           "created": "2018-06-07",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "espressif/arduino-esp32",
           "url": "https://github.com/espressif/arduino-esp32",
           "desc": "Arduino core for the ESP32 family of SoCs",
           "language": "C++",
-          "stars": 17841,
+          "stars": 17857,
           "created": "2016-10-06",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "MarlinFirmware/Marlin",
           "url": "https://github.com/MarlinFirmware/Marlin",
           "desc": "Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers.  Marlin supports all common platforms.   Many commercial 3D printers come with Marlin installed.  Check with your vendor if you need source code for your specific machine.",
           "language": "C++",
-          "stars": 17693,
+          "stars": 17697,
           "created": "2011-08-13",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "justcallmekoko/ESP32Marauder",
           "url": "https://github.com/justcallmekoko/ESP32Marauder",
           "desc": "A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32",
           "language": "C++",
-          "stars": 13313,
+          "stars": 13341,
           "created": "2019-09-13",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-03"
         },
         {
           "name": "makerspet/oomwoo",
           "url": "https://github.com/makerspet/oomwoo",
           "desc": "Open-source vacuum robot cleaner",
           "language": "Python",
-          "stars": 13295,
+          "stars": 13320,
           "created": "2026-06-10",
-          "pushed": "2026-11-30"
+          "pushed": "2026-12-03"
         },
         {
           "name": "platformio/platformio-core",
           "url": "https://github.com/platformio/platformio-core",
           "desc": "Your Gateway to Embedded Software Development Excellence :alien:",
           "language": "Python",
-          "stars": 9647,
+          "stars": 9654,
           "created": "2014-05-09",
           "pushed": "2026-11-09"
+        },
+        {
+          "name": "FastLED/FastLED",
+          "url": "https://github.com/FastLED/FastLED",
+          "desc": "The FastLED library for colored LED animation on Arduino.  Please direct questions/requests for help to the FastLED Reddit community: http://fastled.io/r   We'd like to use github \"issues\" just for tracking library bugs / enhancements.",
+          "language": "C++",
+          "stars": 7540,
+          "created": "2013-11-10",
+          "pushed": "2026-12-03"
         }
       ],
       "hn": [
         {
           "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
-          "points": 119,
+          "points": 146,
           "url": "https://www.microcontroland.org/en/projet.html",
           "hn_url": "https://news.ycombinator.com/item?id=50721509"
         },
         {
           "title": "Microcontrôland: Fictional country in Europe, simulated by 7 ESP32-S3 computers",
-          "points": 13,
+          "points": 14,
           "url": "https://www.microcontroland.org/en/projet.html",
           "hn_url": "https://news.ycombinator.com/item?id=50669613"
+        },
+        {
+          "title": "Domino: A robot dog I designed and built from scratch",
+          "points": 6,
+          "url": "https://github.com/Blacksheep909/Domino-ESP32-Quadruped",
+          "hn_url": "https://news.ycombinator.com/item?id=50756403"
         }
       ],
       "news": [
         {
-          "title": "Railway Mania As A Cautionary Tale",
-          "url": "https://hackaday.com/2026/12/02/railway-mania-as-a-cautionary-tale/",
-          "date": "2026-12-02",
+          "title": "It’s a Loom! It’s a Knitting Machine! It’s a Braider! No, it’s Kneadix!",
+          "url": "https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/",
+          "date": "2026-12-05",
           "source": "Hackaday"
         },
         {
-          "title": "Naughty NAS Nets Noteworthy Noodling",
-          "url": "https://hackaday.com/2026/12/02/naughty-nas-nets-noteworthy-noodling/",
-          "date": "2026-12-02",
+          "title": "Magnetic Core Memory as a USB Drive",
+          "url": "https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/",
+          "date": "2026-12-05",
           "source": "Hackaday"
         },
         {
-          "title": "The Underwhelming Supersonic Cargo Service That Died In The 20th Century",
-          "url": "https://hackaday.com/2026/12/02/the-underwhelming-supersonic-cargo-service-died-in-the-20th-century/",
-          "date": "2026-12-02",
+          "title": "Matrix LiDAR Sensor and 6 DoF IMU, on a Single PCB",
+          "url": "https://hackaday.com/2026/12/04/matrix-lidar-sensor-and-6-dof-imu-on-a-single-pcb/",
+          "date": "2026-12-05",
           "source": "Hackaday"
         },
         {
-          "title": "With Omnidrive One Blu-Ray Drive Can Backup Them All",
-          "url": "https://hackaday.com/2026/12/02/with-omnidrive-one-blu-ray-drive-can-backup-them-all/",
-          "date": "2026-12-02",
+          "title": "A Better Spice",
+          "url": "https://hackaday.com/2026/12/04/a-better-spice/",
+          "date": "2026-12-05",
           "source": "Hackaday"
         },
         {
-          "title": "$10 Microcontroller Board Emulates Over 15 Classic Systems",
-          "url": "https://hackaday.com/2026/12/02/10-microcontroller-board-emulates-over-15-classic-systems/",
-          "date": "2026-12-02",
+          "title": "Meshtastic Pager Rebuild Gets Phone Pairing, Product Launch",
+          "url": "https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/",
+          "date": "2026-12-04",
           "source": "Hackaday"
         },
         {
-          "title": "A Frequency Generator for Not a Lot",
-          "url": "https://hackaday.com/2026/12/01/a-frequency-generator-for-not-a-lot/",
-          "date": "2026-12-02",
+          "title": "Optimizing an ePaper-based Device’s Software",
+          "url": "https://hackaday.com/2026/12/04/optimizing-an-epaper-based-devices-software/",
+          "date": "2026-12-04",
           "source": "Hackaday"
         },
         {
-          "title": "Weather Dashboard Shows Off Satellite Data",
-          "url": "https://hackaday.com/2026/12/01/weather-dashboard-shows-off-satellite-data/",
-          "date": "2026-12-02",
+          "title": "Hackaday Podcast Episode 397: Polymaths, Packets, and Pocketwatches",
+          "url": "https://hackaday.com/2026/12/04/hackaday-podcast-episode-397-polymaths-packets-and-pocketwatches/",
+          "date": "2026-12-04",
           "source": "Hackaday"
         },
         {
-          "title": "Arduino® VENTUNO™ Q now runs Debian: the first beta is here",
-          "url": "https://blog.arduino.cc/2026/12/02/arduino-ventuno-q-now-runs-debian-the-first-beta-is-here/",
-          "date": "2026-12-02",
+          "title": "Code optimization, FOSS sustainability, and library design: our conversation with Larry Bank",
+          "url": "https://blog.arduino.cc/2026/12/04/code-optimization-foss-sustainability-and-library-design-our-conversation-with-larry-bank/",
+          "date": "2026-12-04",
           "source": "Arduino Blog"
         }
       ]
@@ -573,7 +579,7 @@
           "url": "https://github.com/d3/d3",
           "desc": "Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:",
           "language": "Shell",
-          "stars": 114071,
+          "stars": 114070,
           "created": "2010-09-27",
           "pushed": "2026-11-23"
         },
@@ -582,52 +588,52 @@
           "url": "https://github.com/netdata/netdata",
           "desc": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
           "language": "Go",
-          "stars": 81749,
+          "stars": 81782,
           "created": "2013-06-17",
-          "pushed": "2026-12-02"
-        },
-        {
-          "name": "grafana/grafana",
-          "url": "https://github.com/grafana/grafana",
-          "desc": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
-          "language": "Go",
-          "stars": 78416,
-          "created": "2013-12-11",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "cathrynlavery/diagram-design",
           "url": "https://github.com/cathrynlavery/diagram-design",
           "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
           "language": "HTML",
-          "stars": 77731,
+          "stars": 79366,
           "created": "2026-04-16",
           "pushed": "2026-12-01"
+        },
+        {
+          "name": "grafana/grafana",
+          "url": "https://github.com/grafana/grafana",
+          "desc": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+          "language": "Go",
+          "stars": 78462,
+          "created": "2013-12-11",
+          "pushed": "2026-12-05"
         },
         {
           "name": "apache/superset",
           "url": "https://github.com/apache/superset",
           "desc": "Apache Superset is a Data Visualization and Data Exploration Platform",
           "language": "Python",
-          "stars": 75773,
+          "stars": 75803,
           "created": "2015-07-21",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "apache/echarts",
           "url": "https://github.com/apache/echarts",
           "desc": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
           "language": "TypeScript",
-          "stars": 67858,
+          "stars": 67873,
           "created": "2013-04-03",
-          "pushed": "2026-11-25"
+          "pushed": "2026-12-04"
         },
         {
           "name": "pathwaycom/serviette",
           "url": "https://github.com/pathwaycom/serviette",
           "desc": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
           "language": "Python",
-          "stars": 58647,
+          "stars": 58630,
           "created": "2023-07-19",
           "pushed": "2026-11-10"
         },
@@ -636,20 +642,50 @@
           "url": "https://github.com/metabase/metabase",
           "desc": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
           "language": "Clojure",
-          "stars": 50769,
+          "stars": 50802,
           "created": "2015-02-02",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         }
       ],
       "hn": [
         {
-          "title": "Ask HN: Do you feel developers are more \"grumpy\" these days?",
-          "points": 8,
-          "url": "https://news.ycombinator.com/item?id=50582890",
-          "hn_url": "https://news.ycombinator.com/item?id=50582890"
+          "title": "Show HN: Mason – A lightweight Postgres read-replica, built on columnar storage",
+          "points": 112,
+          "url": "https://masondata.ai/",
+          "hn_url": "https://news.ycombinator.com/item?id=50630294"
+        },
+        {
+          "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+          "points": 19,
+          "url": "https://pumpup.com",
+          "hn_url": "https://news.ycombinator.com/item?id=50733032"
         }
       ],
       "news": [
+        {
+          "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
+          "url": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
+          "date": "2026-12-04",
+          "source": "KDnuggets"
+        },
+        {
+          "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
+          "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
+          "date": "2026-12-04",
+          "source": "KDnuggets"
+        },
+        {
+          "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+          "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
+          "date": "2026-12-03",
+          "source": "KDnuggets"
+        },
+        {
+          "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
+          "url": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
+          "date": "2026-12-03",
+          "source": "KDnuggets"
+        },
         {
           "title": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction",
           "url": "https://www.kdnuggets.com/a-guide-to-conformal-prediction",
@@ -673,30 +709,6 @@
           "url": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
           "date": "2026-12-01",
           "source": "KDnuggets"
-        },
-        {
-          "title": "5 Free Zoomcamps From Data Pipelines to AI Agents",
-          "url": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
-          "date": "2026-12-01",
-          "source": "KDnuggets"
-        },
-        {
-          "title": "7 Best Rust Packages for Building AI Agents in 2026",
-          "url": "https://www.kdnuggets.com/7-best-rust-packages-for-building-ai-agents-in-2026",
-          "date": "2026-12-01",
-          "source": "KDnuggets"
-        },
-        {
-          "title": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)",
-          "url": "https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed",
-          "date": "2026-11-30",
-          "source": "KDnuggets"
-        },
-        {
-          "title": "5 Useful Python Scripts for Building Your First AI Agent",
-          "url": "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent",
-          "date": "2026-11-30",
-          "source": "KDnuggets"
         }
       ]
     },
@@ -707,27 +719,27 @@
           "url": "https://github.com/SabakiHQ/Sabaki",
           "desc": "An elegant Go board and SGF editor for a more civilized age.",
           "language": "JavaScript",
-          "stars": 2804,
+          "stars": 2803,
           "created": "2015-04-25",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-05"
         },
         {
           "name": "opendilab/LightZero",
           "url": "https://github.com/opendilab/LightZero",
           "desc": "[NeurIPS 2023 Spotlight] LightZero: A Unified Benchmark for Monte Carlo Tree Search in General Sequential Decision Scenarios (awesome MCTS)",
           "language": "Python",
-          "stars": 1665,
+          "stars": 1666,
           "created": "2022-10-08",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-03"
         },
         {
           "name": "fairy-stockfish/Fairy-Stockfish",
           "url": "https://github.com/fairy-stockfish/Fairy-Stockfish",
           "desc": "chess variant engine supporting Xiangqi, Shogi, Janggi, Makruk, S-Chess, Crazyhouse, Bughouse, and many more",
           "language": "C++",
-          "stars": 940,
+          "stars": 944,
           "created": "2018-06-22",
-          "pushed": "2026-12-01"
+          "pushed": "2026-12-05"
         },
         {
           "name": "cozuya/secret-hitler",
@@ -743,7 +755,7 @@
           "url": "https://github.com/pokerth/pokerth",
           "desc": "PokerTH is a poker game written in C++/Qt.",
           "language": "C++",
-          "stars": 713,
+          "stars": 714,
           "created": "2012-05-10",
           "pushed": "2026-11-30"
         },
@@ -778,12 +790,42 @@
       "hn": [
         {
           "title": "Ask HN: Who is hiring? (December 2026)",
-          "points": 57,
+          "points": 233,
           "url": "https://news.ycombinator.com/item?id=50716606",
           "hn_url": "https://news.ycombinator.com/item?id=50716606"
+        },
+        {
+          "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
+          "points": 127,
+          "url": "https://github.com/someben/dungeon-bang",
+          "hn_url": "https://news.ycombinator.com/item?id=50706875"
+        },
+        {
+          "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+          "points": 33,
+          "url": "https://offlaneai.com/",
+          "hn_url": "https://news.ycombinator.com/item?id=50766754"
+        },
+        {
+          "title": "Show HN: Tacit, silent speech headphones that work without calibration",
+          "points": 12,
+          "url": "https://news.ycombinator.com/item?id=50762807",
+          "hn_url": "https://news.ycombinator.com/item?id=50762807"
         }
       ],
       "news": [
+        {
+          "title": "Invincible: The Card Game Review",
+          "url": "https://www.boardgamequest.com/invincible-the-card-game-review/",
+          "date": "2026-12-04",
+          "source": "Board Game Quest"
+        },
+        {
+          "title": "Tea and Rum Review",
+          "url": "https://www.boardgamequest.com/tea-and-rum-review/",
+          "date": "2026-12-03",
+          "source": "Board Game Quest"
+        },
         {
           "title": "Yotei Review",
           "url": "https://www.boardgamequest.com/yotei-review/",
@@ -819,18 +861,6 @@
           "url": "https://www.boardgamequest.com/forest-shuffle-smoky-mountains-review/",
           "date": "2026-11-25",
           "source": "Board Game Quest"
-        },
-        {
-          "title": "Hunt for Blackbeard Review",
-          "url": "https://www.boardgamequest.com/hunt-for-blackbeard-review/",
-          "date": "2026-11-24",
-          "source": "Board Game Quest"
-        },
-        {
-          "title": "Crowdfunding Campaigns of the Week – 11/23/26",
-          "url": "https://www.boardgamequest.com/crowdfunding-campaigns-of-the-week-11-23-26/",
-          "date": "2026-11-23",
-          "source": "Board Game Quest"
         }
       ]
     },
@@ -841,7 +871,7 @@
           "url": "https://github.com/pokerth/pokerth",
           "desc": "PokerTH is a poker game written in C++/Qt.",
           "language": "C++",
-          "stars": 713,
+          "stars": 714,
           "created": "2012-05-10",
           "pushed": "2026-11-30"
         },
@@ -850,7 +880,7 @@
           "url": "https://github.com/shlomif/PySolFC",
           "desc": "A comprehensive, feature-rich, open source, and portable, collection of Solitaire games.",
           "language": "Python",
-          "stars": 575,
+          "stars": 576,
           "created": "2012-03-10",
           "pushed": "2026-12-01"
         },
@@ -859,7 +889,7 @@
           "url": "https://github.com/mtgjson/mtgjson",
           "desc": "MTGJSON build scripts for Magic: the Gathering",
           "language": "Python",
-          "stars": 487,
+          "stars": 488,
           "created": "2018-05-21",
           "pushed": "2026-12-02"
         },
@@ -870,7 +900,7 @@
           "language": "C#",
           "stars": 441,
           "created": "2017-08-24",
-          "pushed": "2026-12-02"
+          "pushed": "2026-12-04"
         },
         {
           "name": "WagicProject/wagic",
@@ -915,6 +945,30 @@
           "points": 432,
           "url": "https://bouncemarket.minhanhday.com/",
           "hn_url": "https://news.ycombinator.com/item?id=50667726"
+        },
+        {
+          "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+          "points": 175,
+          "url": "https://pryzmera.com/",
+          "hn_url": "https://news.ycombinator.com/item?id=50730306"
+        },
+        {
+          "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
+          "points": 139,
+          "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
+          "hn_url": "https://news.ycombinator.com/item?id=50746592"
+        },
+        {
+          "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+          "points": 13,
+          "url": "https://superdurable.io/",
+          "hn_url": "https://news.ycombinator.com/item?id=50767278"
+        },
+        {
+          "title": "Tell HN: Cloudflare added spending limit (finally)",
+          "points": 8,
+          "url": "https://news.ycombinator.com/item?id=50742959",
+          "hn_url": "https://news.ycombinator.com/item?id=50742959"
         }
       ],
       "news": [
