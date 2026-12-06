@@ -35,7 +35,7 @@
           "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
           "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
           "language": "Python",
-          "stars": 59730,
+          "stars": 59731,
           "created": "2025-10-19",
           "pushed": "2026-11-30"
         },
@@ -184,7 +184,7 @@
           "url": "https://github.com/OrcaSlicer/OrcaSlicer",
           "desc": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
           "language": "C++",
-          "stars": 16791,
+          "stars": 16793,
           "created": "2022-07-16",
           "pushed": "2026-12-06"
         },
@@ -202,7 +202,7 @@
           "url": "https://github.com/openscad/openscad",
           "desc": "OpenSCAD - The Programmers Solid 3D CAD Modeller",
           "language": "C++",
-          "stars": 10814,
+          "stars": 10815,
           "created": "2010-11-03",
           "pushed": "2026-12-06"
         },
@@ -529,6 +529,12 @@
       ],
       "news": [
         {
+          "title": "3D Puzzle Game for C64 Uses Every Optimization There Is",
+          "url": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/",
+          "date": "2026-12-06",
+          "source": "Hackaday"
+        },
+        {
           "title": "Stop Motion and Modern 3D Printing",
           "url": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
           "date": "2026-12-06",
@@ -565,12 +571,6 @@
           "source": "Hackaday"
         },
         {
-          "title": "That’s Not My Forearm, It’s My Trackpad",
-          "url": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/",
-          "date": "2026-12-05",
-          "source": "Hackaday"
-        },
-        {
           "title": "Code optimization, FOSS sustainability, and library design: our conversation with Larry Bank",
           "url": "https://blog.arduino.cc/2026/12/04/code-optimization-foss-sustainability-and-library-design-our-conversation-with-larry-bank/",
           "date": "2026-12-04",
@@ -594,7 +594,7 @@
           "url": "https://github.com/netdata/netdata",
           "desc": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
           "language": "Go",
-          "stars": 81797,
+          "stars": 81796,
           "created": "2013-06-17",
           "pushed": "2026-12-06"
         },
@@ -603,7 +603,7 @@
           "url": "https://github.com/cathrynlavery/diagram-design",
           "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
           "language": "HTML",
-          "stars": 79788,
+          "stars": 79792,
           "created": "2026-04-16",
           "pushed": "2026-12-05"
         },
@@ -612,7 +612,7 @@
           "url": "https://github.com/grafana/grafana",
           "desc": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
           "language": "Go",
-          "stars": 78478,
+          "stars": 78477,
           "created": "2013-12-11",
           "pushed": "2026-12-06"
         },
@@ -639,7 +639,7 @@
           "url": "https://github.com/pathwaycom/serviette",
           "desc": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
           "language": "Python",
-          "stars": 58624,
+          "stars": 58623,
           "created": "2023-07-19",
           "pushed": "2026-11-10"
         },
@@ -934,6 +934,12 @@
         }
       ],
       "hn": [
+        {
+          "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
+          "points": 178,
+          "url": "https://pryzmera.com/",
+          "hn_url": "https://news.ycombinator.com/item?id=50730306"
+        },
         {
           "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
           "points": 139,
