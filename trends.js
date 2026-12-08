@@ -2,298 +2,281 @@
 // This is the ONLY file the scheduled refresh task rewrites.
 // Keep it valid JS: window.TRENDS = { ... };  (JSON-style object, double quotes)
 window.TRENDS = {
-  "updated": "2026-12-01",
-  "updatedLabel": "December 1, 2026",
+  "updated": "2026-12-08",
+  "updatedLabel": "December 8, 2026",
   "tiles": [
     {
-      "icon": "⚡",
-      "label": "ty 1.0 Ships",
-      "text": "Astral's Rust-fast Python type checker hit 1.0 — 376 pts on HN",
-      "color": "purple"
-    },
-    {
       "icon": "🔵",
-      "label": "CircuitPython 11 Beta",
-      "text": "11.0.0-beta.0 is out and 700 boards now run CircuitPython",
+      "label": "CircuitPython 11.0 Is Stable",
+      "text": "Released Dec 8: 5 GHz WiFi, ESP32-S31 support and an LVGL-based displayio",
       "color": "cyan"
     },
     {
-      "icon": "🍓",
-      "label": "Pi OS Goes Daily",
-      "text": "Raspberry Pi now rebuilds OS download images every day for security",
+      "icon": "🏠",
+      "label": "Home Assistant 2026.12",
+      "text": "Grab-the-drawing cover controls, double/triple-press buttons and 15 new integrations",
       "color": "green"
     },
     {
-      "icon": "🃏",
-      "label": "Flip 7 Goes Viral",
-      "text": "Smosh's Flip 7 episode hit 2.3M views in 2 days",
+      "icon": "🖨️",
+      "label": "Bambu P3C Tool Changer",
+      "text": "H3C-style 7-slot tool changing for $1,149; Bambu Studio also got a fix release Dec 8",
       "color": "amber"
+    },
+    {
+      "icon": "🍓",
+      "label": "Pi 5 Gets Suspend to RAM",
+      "text": "New preview lets a Pi 5 sleep at about 0.23 to 0.37 W and wake in seconds",
+      "color": "purple"
     }
   ],
   "sections": [
     {
-      "title": "🔥 GitHub Trending — December 1, 2026",
+      "title": "🔥 GitHub Trending — December 8, 2026",
       "color": "green",
-      "tag": "hot repos python & ml",
+      "tag": "hot repos esp32 · home automation · 3d printing",
       "type": "cards",
       "items": [
         {
           "kind": "github",
-          "icon": "📱",
-          "title": "onehumanbeing/esp32-iphone-agent",
-          "sub": "Swift · ESP32 + AI",
-          "desc": "Lets an AI vision model operate a real iPhone using a $7 ESP32: AirPlay for eyes, USB HID for hands. Still climbing, now about 5.8k stars.",
+          "icon": "🖨️",
+          "title": "mateomodar/Open-Deck",
+          "sub": "ESP32-S3 · Bambu / Klipper",
+          "desc": "A local multi-printer dashboard on a 7-inch ESP32-S3 touchscreen showing progress, time left, previews and temps. Its README lists the Bambu P1S, so it could watch your printer from the bench.",
           "stats": [
             {
-              "text": "⭐ 5.8k"
+              "text": "⭐ 23"
             },
             {
-              "text": "Still climbing"
+              "text": "Updated Dec 5"
+            },
+            {
+              "text": "You own this",
+              "hot": true
             }
           ],
           "links": [
             {
               "text": "View →",
-              "url": "https://github.com/onehumanbeing/esp32-iphone-agent"
+              "url": "https://github.com/mateomodar/Open-Deck"
             }
           ]
         },
         {
           "kind": "github",
-          "icon": "📶",
-          "title": "cyyself/esp32-euicc",
-          "sub": "Rust · ESP32",
-          "desc": "Turns an ESP32 into an eSIM (the SGP.26 test-profile spec), written in embedded Rust. Created Nov 29 and already one of the most-starred new ESP32 repos this week — a neat look at how SIM cards actually talk to a phone.",
+          "icon": "🧵",
+          "title": "spikerHC/bambu-auto-filament-organiser",
+          "sub": "Python · Home Assistant",
+          "desc": "Home Assistant integration that tracks filament per spool for Bambu printers with an AMS. Brand new and tiny, but it targets exactly your P1S + AMS setup.",
+          "stats": [
+            {
+              "text": "⭐ 6"
+            },
+            {
+              "text": "Created Nov 27"
+            },
+            {
+              "text": "You own this",
+              "hot": true
+            }
+          ],
+          "links": [
+            {
+              "text": "View →",
+              "url": "https://github.com/spikerHC/bambu-auto-filament-organiser"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🏡",
+          "title": "theNetworkChuck/the-burrow",
+          "sub": "Home dashboard",
+          "desc": "A local-first family portal and 1920x1080 kitchen wall dashboard. Pairs with NetworkChuck's DIY Skylight calendar video below, a good Pi plus family-calendar weekend build.",
+          "stats": [
+            {
+              "text": "⭐ 349"
+            },
+            {
+              "text": "Created Dec 1"
+            }
+          ],
+          "links": [
+            {
+              "text": "View →",
+              "url": "https://github.com/theNetworkChuck/the-burrow"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🪟",
+          "title": "flatwhiteflow/flatwhite-ha",
+          "sub": "Home Assistant · ESPHome",
+          "desc": "A Liquid Glass styled dashboard for Home Assistant with glass panels and one moving light. A fast-rising way to make an HA wall tablet look good.",
+          "stats": [
+            {
+              "text": "⭐ 287"
+            },
+            {
+              "text": "Created Nov 29"
+            }
+          ],
+          "links": [
+            {
+              "text": "View →",
+              "url": "https://github.com/flatwhiteflow/flatwhite-ha"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🔌",
+          "title": "M-Abozaid/airusb",
+          "sub": "ESPHome · ESP32-S3",
+          "desc": "Share a USB printer, scanner or flash drive over Wi-Fi using an ESP32-S3 running ESPHome (USB/IP). A neat practical ESPHome project beyond sensors.",
+          "stats": [
+            {
+              "text": "⭐ 101"
+            },
+            {
+              "text": "Created Dec 4"
+            }
+          ],
+          "links": [
+            {
+              "text": "View →",
+              "url": "https://github.com/M-Abozaid/airusb"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "📐",
+          "title": "boraiks/circuitplan.com",
+          "sub": "Beginner electronics",
+          "desc": "Snap a photo of a schematic and it walks you through building it on a breadboard step by step. Aimed squarely at hardware beginners.",
+          "stats": [
+            {
+              "text": "⭐ 105"
+            },
+            {
+              "text": "Created Dec 2"
+            }
+          ],
+          "links": [
+            {
+              "text": "View →",
+              "url": "https://github.com/boraiks/circuitplan.com"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "⚡",
+          "title": "arwidcool/BetterSPICE",
+          "sub": "Simulator · Arduino-style",
+          "desc": "Open-source circuit editor and simulator that runs Arduino-style microcontroller code against live pin voltages. Try a circuit before you risk real parts.",
+          "stats": [
+            {
+              "text": "⭐ 579"
+            },
+            {
+              "text": "On CNX Dec 4"
+            }
+          ],
+          "links": [
+            {
+              "text": "View →",
+              "url": "https://github.com/arwidcool/BetterSPICE"
+            },
+            {
+              "text": "CNX article",
+              "url": "https://www.cnx-software.com/2026/12/04/betterspice-an-open-source-circuit-editor-and-simulator-with-mcu-code-support/"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🛡️",
+          "title": "rohamrajabzadeh/raspberry-vpn",
+          "sub": "Raspberry Pi · Homelab",
+          "desc": "Turns a Raspberry Pi into a Wi-Fi access point that routes everything through a VPN, with a web panel. A solid homelab use for a spare Pi.",
+          "stats": [
+            {
+              "text": "⭐ 161"
+            },
+            {
+              "text": "Created Dec 1"
+            }
+          ],
+          "links": [
+            {
+              "text": "View →",
+              "url": "https://github.com/rohamrajabzadeh/raspberry-vpn"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🧰",
+          "title": "aaldrich29/gridfinity-workshop",
+          "sub": "3D printing · Gridfinity",
+          "desc": "A Claude skill and Claude Code plugin for designing Gridfinity bins, baseplates and custom tool bins. Organize the shop with prints off your P1S.",
           "stats": [
             {
               "text": "⭐ 46"
             },
             {
-              "text": "Created Nov 29",
-              "hot": true
+              "text": "Created Dec 2"
             }
           ],
           "links": [
             {
               "text": "View →",
-              "url": "https://github.com/cyyself/esp32-euicc"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🛼",
-          "title": "AI-FanGe/A-MicroRobot-that-can-Rollerskate",
-          "sub": "Python · Desktop robot",
-          "desc": "A small desktop robot that roller-skates, chats through an LLM and can be trained with reinforcement learning, with a memory of past interactions. Up from 261 to 284 stars since the last refresh.",
-          "stats": [
-            {
-              "text": "⭐ 284"
-            },
-            {
-              "text": "Created Nov 25",
-              "hot": true
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/AI-FanGe/A-MicroRobot-that-can-Rollerskate"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "📟",
-          "title": "melihkoray/phosphor",
-          "sub": "C++ · ESP32-S3",
-          "desc": "Retro VFD-style desk gadget for the Waveshare ESP32-S3-Touch-LCD-3.49: clock, weather, internet radio, focus timer and games (blackjack uses the accelerometer — knock the table to hit). Featured on Hackaday Nov 28; up from 175 to 250 stars since the last refresh.",
-          "stats": [
-            {
-              "text": "⭐ 250"
-            },
-            {
-              "text": "Up 75 in 2 days",
-              "hot": true
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/melihkoray/phosphor"
+              "url": "https://github.com/aaldrich29/gridfinity-workshop"
             }
           ]
         },
         {
           "kind": "github",
           "icon": "🤖",
-          "title": "eust-w/open-robotics-plugin",
-          "sub": "Python · MuJoCo + AI agents",
-          "desc": "Robotics skills for AI coding agents covering MuJoCo simulation, perception, motion planning, sim-to-real and hardware bring-up, adapted from a Google DeepMind plugin (Apache-2.0). Useful as a checklist of what a real robot software stack involves.",
+          "title": "vjg28/diy-reachy-mini",
+          "sub": "Hobby robotics",
+          "desc": "Build a DIY Reachy Mini desk robot from generic parts for about $93, no custom PCB. A cheap way into expressive hobby robotics.",
           "stats": [
             {
-              "text": "⭐ 221"
+              "text": "⭐ 36"
             },
             {
-              "text": "Up 70 in 2 days",
-              "hot": true
+              "text": "Created Nov 29"
             }
           ],
           "links": [
             {
               "text": "View →",
-              "url": "https://github.com/eust-w/open-robotics-plugin"
+              "url": "https://github.com/vjg28/diy-reachy-mini"
             }
           ]
         },
         {
           "kind": "github",
-          "icon": "🖥️",
-          "title": "zacharyinserra/deskhub",
-          "sub": "Python · ESP32-S3 display",
-          "desc": "A desk display for the Waveshare ESP32-S3-Touch-LCD-4.3B showing PC stats, calendar, media, Steam and 3D printer status, fed by a Python companion app on Windows. A good template for the PC-to-microcontroller data pattern.",
+          "icon": "🗣️",
+          "title": "summer-exe/deskbot",
+          "sub": "ESP32-S3 · Robot",
+          "desc": "Open-source desk robot built on an ESP32-S3 AMOLED board with voice chat. Fresh this week and a fun ESP32 plus robotics mashup.",
           "stats": [
             {
-              "text": "⭐ 190"
+              "text": "⭐ 15"
             },
             {
-              "text": "Still active"
+              "text": "Created Dec 7"
             }
           ],
           "links": [
             {
               "text": "View →",
-              "url": "https://github.com/zacharyinserra/deskhub"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🪚",
-          "title": "mstaniszczak/dustcontrol3000",
-          "sub": "Python · ESP32 + Raspberry Pi",
-          "desc": "Automatic dust extraction for a small workshop: 3D-printed blast gates moved by servos, ESP32 nodes and a Raspberry Pi hub that switch the vacuum on when a tool starts. Small (5 stars, created Nov 29) but a great real-world Python + microcontroller + servo project to learn from.",
-          "stats": [
-            {
-              "text": "⭐ 5"
-            },
-            {
-              "text": "Servo project",
-              "hot": true
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/mstaniszczak/dustcontrol3000"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🦿",
-          "title": "erliangao88-alt/bumi-locomotion-windows",
-          "sub": "Python · Humanoid RL",
-          "desc": "Train and watch a 21-joint Bumi humanoid learn to walk with PPO reinforcement learning — set up to run on Windows with Isaac Lab and MuJoCo-Warp. Created Nov 30; a good entry point if you want to see how walking robots are trained in simulation.",
-          "stats": [
-            {
-              "text": "⭐ 14"
-            },
-            {
-              "text": "Created Nov 30",
-              "hot": true
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/erliangao88-alt/bumi-locomotion-windows"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🐠",
-          "title": "AnonymXXX/m5-aquarium",
-          "sub": "C++ · M5Stack CoreS3",
-          "desc": "A neon line-art aquarium on an M5Stack CoreS3 (ESP32-S3) that you 'feed' by tilting a 3D food jar in your phone's browser over Web Bluetooth. Created Nov 30 — fun example of phone-to-ESP32 BLE without writing an app.",
-          "stats": [
-            {
-              "text": "⭐ 9"
-            },
-            {
-              "text": "Created Nov 30"
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/AnonymXXX/m5-aquarium"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🖥️",
-          "title": "TheUnkn0wnC0DE/ESP32-OS",
-          "sub": "C · ESP32-P4",
-          "desc": "A KolibriOS-compatible operating system running natively on the ESP32-P4, with a touch UI, Wi-Fi 6 and even a browser with JavaScript. A peek at how capable the newest Espressif chips are.",
-          "stats": [
-            {
-              "text": "⭐ 50"
-            },
-            {
-              "text": "Created Nov 22"
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/TheUnkn0wnC0DE/ESP32-OS"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🦿",
-          "title": "Yeq6X/stackchan-strider",
-          "sub": "Python · 3D-printed walker",
-          "desc": "A screwless, bearing-free 3D-printed four-legged walking base for the M5Stack StackChan robot, driven by just the head-yaw servo. A clever lesson in getting a lot of motion out of one actuator.",
-          "stats": [
-            {
-              "text": "⭐ 42"
-            },
-            {
-              "text": "Hobby Robotics",
-              "hot": true
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/Yeq6X/stackchan-strider"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🧪",
-          "title": "agharsallah/esp-labs-web",
-          "sub": "TypeScript · ESP32-S3 learning",
-          "desc": "The ESP32-S3 bench guide as a web app: live pinout, lessons with interactive simulators and a firmware code reader. About 1.1k stars and still a top pick for ESP32 beginners.",
-          "stats": [
-            {
-              "text": "⭐ 1.1k"
-            },
-            {
-              "text": "Beginner-friendly",
-              "hot": true
-            }
-          ],
-          "links": [
-            {
-              "text": "View →",
-              "url": "https://github.com/agharsallah/esp-labs-web"
+              "url": "https://github.com/summer-exe/deskbot"
             }
           ]
         }
@@ -306,120 +289,119 @@ window.TRENDS = {
       "items": [
         {
           "kind": "tool",
-          "icon": "⚡",
-          "title": "ty 1.0 — Python Type Checker",
-          "sub": "Released Dec 1",
-          "desc": "Astral (the uv and Ruff team) shipped ty 1.0, a Rust-built Python type checker and language server meant as a faster alternative to mypy and Pyright. Astral reports a median 24x speedup over its previous checker internally at OpenAI. Install with: uv tool install ty@latest, or the VS Code extension. Type hints catch bugs before you run code — worth trying on your own scripts.",
-          "stats": [
-            {
-              "text": "v1.0",
-              "hot": true
-            },
-            {
-              "text": "⭐ 20.3k"
-            },
-            {
-              "text": "376 pts on HN"
-            }
-          ],
-          "links": [
-            {
-              "text": "Announcement →",
-              "url": "https://astral.sh/blog/ty-1.0"
-            },
-            {
-              "text": "HN thread →",
-              "url": "https://news.ycombinator.com/item?id=50717444"
-            }
-          ]
-        },
-        {
-          "kind": "tool",
           "icon": "🔵",
-          "title": "CircuitPython 11.0.0 Beta",
-          "sub": "beta.0 is out",
-          "desc": "CircuitPython 11 reached its first beta, with nearly all issues for the 11.0 final closed — the team may go straight to a release candidate next. The project also now counts 700 compatible boards. Stable is still 10.3.2, so stay on it for anything you rely on.",
+          "title": "CircuitPython 11.0.0",
+          "desc": "Stable release on Dec 8 after last week's beta: 5 GHz WiFi, ESP32-S31 support, LVGL displayio on some boards, board.I2C()/SPI()/UART() on Pico boards, and many display speedups.",
           "stats": [
             {
-              "text": "beta.0",
+              "text": "Stable",
               "hot": true
             },
             {
-              "text": "700 boards"
+              "text": "Dec 8"
             }
           ],
           "links": [
             {
-              "text": "Release notes →",
-              "url": "https://github.com/adafruit/circuitpython/releases/tag/11.0.0-beta.0"
-            },
-            {
-              "text": "Newsletter →",
-              "url": "https://www.adafruitdaily.com/2026/11/30/python-on-microcontrollers-newsletter-circuitpython-11-beta-vs-code-decline-700-cp-boards-dabao-support-and-more/"
+              "text": "Release notes",
+              "url": "https://github.com/adafruit/circuitpython/releases/tag/11.0.0"
             }
           ]
         },
         {
           "kind": "tool",
-          "icon": "🐍",
-          "title": "MicroPython v1.30 Nears",
-          "sub": "Targeting Dec 7",
-          "desc": "The v1.30 milestone sits at 90% (158 items closed, 17 open) and is still due December 7. Preview builds add positional-only parameters, asyncio.Queue, hardware floating point on RP2350 boards and a browser build of the WebAssembly port. Current stable is still v1.29.0.",
+          "icon": "🖨️",
+          "title": "Bambu Studio 02.09.02.65",
+          "desc": "Bug-fix release out Dec 8, including a slicing crash after syncing filaments and a Windows 11 certificate block. Worth updating the slicer you use with your P1S.",
           "stats": [
             {
-              "text": "90% done",
+              "text": "Dec 8"
+            },
+            {
+              "text": "You own this",
               "hot": true
             }
           ],
           "links": [
             {
-              "text": "Milestone →",
-              "url": "https://github.com/micropython/micropython/milestones"
-            },
-            {
-              "text": "Newsletter →",
-              "url": "https://www.adafruitdaily.com/2026/11/23/python-on-microcontrollers-newsletter-circuitpython-displayio-on-lvgl-micropython-v1-30-nears-breadboard-simulator-and-more"
+              "text": "Release notes",
+              "url": "https://github.com/bambulab/BambuStudio/releases/tag/v02.09.02.65"
             }
           ]
         },
         {
           "kind": "tool",
-          "icon": "🧪",
-          "title": "Pico Pipette",
-          "sub": "Browser MicroPython editor",
-          "desc": "Romilly Cocking's lightweight MicroPython editor for the Raspberry Pi Pico runs entirely in the browser — no install. Featured in this week's Python on Microcontrollers newsletter. Handy on a school or locked-down laptop where you can't install Thonny.",
+          "icon": "📺",
+          "title": "Sipeed SPI2HDMI Module",
+          "desc": "A $9.90 FPGA module that lets a microcontroller drive an HDMI TV or monitor. The MCU sees it as an ILI9341 SPI display, the driver many CYD boards use, so existing display code should carry over.",
           "stats": [
             {
-              "text": "No install",
-              "hot": true
+              "text": "$9.90"
+            },
+            {
+              "text": "Dec 3"
             }
           ],
           "links": [
             {
-              "text": "Try it →",
-              "url": "https://romilly.github.io/pico-pipette/"
+              "text": "CNX article",
+              "url": "https://www.cnx-software.com/2026/12/03/10-spi2hdmi-module-lets-you-connect-microcontrollers-to-hdmi-monitors-and-tvs/"
             },
             {
-              "text": "GitHub →",
-              "url": "https://github.com/romilly/pico-pipette"
+              "text": "Sipeed wiki",
+              "url": "https://wiki.sipeed.com/hardware/en/modules/spi2hdmi/spi2hdmi.html"
             }
           ]
         },
         {
           "kind": "tool",
           "icon": "🕹️",
-          "title": "Pico6502 Board",
-          "sub": "RP2350B + ESP32-S3",
-          "desc": "A drop-in board that replaces a classic MOS 6502 CPU chip with an RP2350B microcontroller emulating it, plus an ESP32-S3 that adds virtual storage and networking to retro computers. Covered by CNX Software Nov 30.",
+          "title": "MicroPythonOS 0.23",
+          "desc": "MicroPython plus LVGL as a phone-like OS for ESP32, S3 and P4 boards. 0.23 runs Doom and Duke Nukem 3D natively on an ESP32-S3 board and adds a second app store; 0.23.1 followed Dec 3.",
           "stats": [
             {
-              "text": "New board"
+              "text": "v0.23.1"
+            },
+            {
+              "text": "Dec 3"
             }
           ],
           "links": [
             {
-              "text": "Read →",
-              "url": "https://www.cnx-software.com/2026/11/30/pico6502-board-replaces-mos-6502-dip-processor-with-rp2350b-mcu-adds-virtual-storage-and-networking-via-esp32-s3/"
+              "text": "Release",
+              "url": "https://github.com/MicroPythonOS/MicroPythonOS/releases/tag/0.23.0"
+            },
+            {
+              "text": "Site",
+              "url": "https://micropythonos.com/"
+            }
+          ]
+        },
+        {
+          "kind": "tool",
+          "icon": "🐻‍❄️",
+          "title": "Data Stack: Polars 2.2, pandas 3.1.2, marimo 0.26",
+          "desc": "Polars 2.2 adds out-of-core joins for data bigger than RAM, pandas 3.1.2 is a recommended bug-fix upgrade (Nov 30), and marimo 0.26 lets notebooks hand cell errors back to a coding agent.",
+          "stats": [
+            {
+              "text": "3 releases"
+            },
+            {
+              "text": "Nov 24 to Dec 3"
+            }
+          ],
+          "links": [
+            {
+              "text": "Polars 2.2",
+              "url": "https://github.com/pola-rs/polars/releases/tag/py-2.2.0"
+            },
+            {
+              "text": "pandas 3.1.2",
+              "url": "https://pandas.pydata.org/docs/whatsnew/v3.1.2.html"
+            },
+            {
+              "text": "marimo 0.26",
+              "url": "https://github.com/marimo-team/marimo/releases/tag/0.26.0"
             }
           ]
         }
@@ -432,83 +414,87 @@ window.TRENDS = {
       "items": [
         {
           "kind": "data",
+          "icon": "🧵",
+          "title": "Bambu Forum — Filament Manager and AMS Warnings",
+          "desc": "Top threads this week: a reminder that Bambu Studio's Filament Manager can track all your spools (28 posts), and an H3C owner warning against running glass-fiber filament through that AMS after breaks in the tube (40 posts, 653 views).",
+          "stats": [
+            {
+              "text": "Top weekly"
+            },
+            {
+              "text": "You own this",
+              "hot": true
+            }
+          ],
+          "links": [
+            {
+              "text": "Filament Manager thread",
+              "url": "https://forum.bambulab.com/t/263837"
+            },
+            {
+              "text": "GF + AMS thread",
+              "url": "https://forum.bambulab.com/t/263727"
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "icon": "🛞",
+          "title": "Arduino Forum — Self-Balancing Robot and Buck Modules",
+          "desc": "A maker's self-balancing robot has jittering NEMA 17 steppers on an A4988 and ESP32-S3 (25 posts), and a busy thread on relying on cheap LM2596 buck modules to power boards (26 posts, 340 views). Both are common beginner pitfalls.",
+          "stats": [
+            {
+              "text": "Top weekly"
+            },
+            {
+              "text": "319 to 340 views"
+            }
+          ],
+          "links": [
+            {
+              "text": "Robot thread",
+              "url": "https://forum.arduino.cc/t/1469942"
+            },
+            {
+              "text": "Buck module thread",
+              "url": "https://forum.arduino.cc/t/1470220"
+            }
+          ]
+        },
+        {
+          "kind": "data",
           "icon": "🐍",
-          "title": "Hacker News — Python Tooling",
-          "sub": "Learning & tools",
-          "desc": "Ty 1.0 (Astral's fast Python type checker) hit 376 points and 93 comments on Dec 1, with lots of discussion comparing it to mypy and Pyright. Also: Sebastian Raschka's 'PyTorch in One Hour' tutorial, from tensors to multi-GPU training (22 pts).",
+          "title": "MicroPython — Proposed AI Policy Update",
+          "desc": "Maintainers propose extending the generative-AI policy to issues and comments: read and validate code yourself, write in your own words, and no AI agents interacting directly. Good context if you use AI help on MicroPython code.",
           "stats": [
             {
-              "text": "376 pts",
-              "hot": true
+              "text": "10 comments, 22 replies"
+            },
+            {
+              "text": "11 participants"
             }
           ],
           "links": [
             {
-              "text": "Ty 1.0 →",
-              "url": "https://news.ycombinator.com/item?id=50717444"
-            },
-            {
-              "text": "PyTorch in 1h →",
-              "url": "https://news.ycombinator.com/item?id=50708910"
+              "text": "Discussion #20059",
+              "url": "https://github.com/orgs/micropython/discussions/20059"
             }
           ]
         },
         {
           "kind": "data",
-          "icon": "🔌",
-          "title": "Hacker News — Hardware & Emulation",
-          "sub": "Under the hood",
-          "desc": "'Running CPython Bytecode on an FPGA' (Nov 29) — a processor in hardware that executes Python bytecode directly; a similar new repo runs MicroPython bytecode in Verilog. Also: Raspberry Pi OS now rebuilds its download images daily so fresh installs aren't missing security fixes (Nov 30).",
-          "stats": [],
-          "links": [
-            {
-              "text": "CPython on FPGA →",
-              "url": "https://news.ycombinator.com/item?id=50688534"
-            },
-            {
-              "text": "Pi OS daily →",
-              "url": "https://news.ycombinator.com/item?id=50702944"
-            },
-            {
-              "text": "upy_verilog_vm →",
-              "url": "https://github.com/jgpeiro/upy_verilog_vm"
-            }
-          ]
-        },
-        {
-          "kind": "data",
-          "icon": "🤖",
-          "title": "Hacker News — Robot Learning Debate",
-          "sub": "Robotics",
-          "desc": "'The End of Robot Learning and the Last Research Agenda' (80 pts, 46 comments, Nov 29) sparked a debate on whether big general models will make hand-built robot learning research obsolete — useful context for where hobby robotics + AI is heading.",
+          "icon": "🖼️",
+          "title": "Open Home Foundation Adopts OpenDisplay",
+          "desc": "The creators of OpenDisplay, an open standard for wireless e-paper displays, donated it to the foundation behind Home Assistant and ESPHome (Dec 3). Expect better e-paper support in HA.",
           "stats": [
             {
-              "text": "80 pts",
-              "hot": true
+              "text": "Dec 3"
             }
           ],
           "links": [
             {
-              "text": "Discussion →",
-              "url": "https://news.ycombinator.com/item?id=50692592"
-            }
-          ]
-        },
-        {
-          "kind": "data",
-          "icon": "🗄️",
-          "title": "Hacker News — Data & SQL",
-          "sub": "Data community",
-          "desc": "Show HN: Infino — keyword (BM25), vector and SQL search where the index is just Parquet files (Nov 30). Plus Perfetto's write-up on hunting Android memory leaks with SQL queries over trace data (25 pts) — a nice example of SQL used outside the usual business-table setting.",
-          "stats": [],
-          "links": [
-            {
-              "text": "Infino →",
-              "url": "https://news.ycombinator.com/item?id=50699579"
-            },
-            {
-              "text": "Perfetto + SQL →",
-              "url": "https://news.ycombinator.com/item?id=50701614"
+              "text": "Announcement",
+              "url": "https://www.home-assistant.io/blog/2026/12/03/a-new-home-for-opendisplay/"
             }
           ]
         }
@@ -521,71 +507,87 @@ window.TRENDS = {
       "items": [
         {
           "kind": "yt",
-          "icon": "❄️",
-          "title": "How Did They Hack an Air Conditioner With an ESP32?",
-          "desc": "BricoGeek breaks down an ESP32 hack that takes control of an air conditioner — 55K views in 3 days. Good intro to how home-automation folks talk to appliances (usually by sniffing the IR or serial protocol).",
+          "icon": "📅",
+          "title": "Skylight Calendar? I Built My Own (and It's Better)",
+          "desc": "NetworkChuck builds a DIY family wall calendar; its companion repo the-burrow is trending above. A great Pi plus Home Assistant family project.",
           "stats": [
             {
-              "text": "55K in 3 days",
+              "text": "958K in 7 days",
               "hot": true
+            },
+            {
+              "text": "NetworkChuck"
             }
           ],
           "links": [
             {
-              "text": "Watch →",
-              "url": "https://www.youtube.com/watch?v=86mPu44PW_M"
+              "text": "Watch",
+              "url": "https://www.youtube.com/watch?v=qiE3QlP8YDc"
             }
           ]
         },
         {
           "kind": "yt",
-          "icon": "🦀",
-          "title": "ESP32 WiFi Server Using Embedded Rust",
-          "desc": "The Rusty Bits builds a Wi-Fi web server on an ESP32 in Rust instead of Arduino C++ — 53K views in 3 days. Shows why Rust on microcontrollers is picking up steam.",
+          "icon": "📷",
+          "title": "The Bambu Lab S1 3D Scanner Is Here",
+          "desc": "A hands-on look at Bambu's new S1 handheld scanner, announced Nov 26. Useful if you want to scan parts to remix and print on your P1S.",
           "stats": [
             {
-              "text": "53K in 3 days",
-              "hot": true
+              "text": "207K in 6 days"
+            },
+            {
+              "text": "Making for Motorsport"
             }
           ],
           "links": [
             {
-              "text": "Watch →",
-              "url": "https://www.youtube.com/watch?v=hYkAgjfrsVg"
+              "text": "Watch",
+              "url": "https://www.youtube.com/watch?v=pZ2m9ACxmXc"
+            },
+            {
+              "text": "Bambu announcement",
+              "url": "https://blog.bambulab.com/easy-in-hand-pro-in-every-scan-bambu-lab-introduces-the-s1-3d-scanner/"
+            }
+          ]
+        },
+        {
+          "kind": "yt",
+          "icon": "🪚",
+          "title": "7 Clever Woodworking Jigs & Tools",
+          "desc": "A quick roundup of shop jigs, several of which are good 3D-print or scrap-wood builds. Woodworking pick of the week.",
+          "stats": [
+            {
+              "text": "331K in 2 days",
+              "hot": true
+            },
+            {
+              "text": "TWCDesign"
+            }
+          ],
+          "links": [
+            {
+              "text": "Watch",
+              "url": "https://www.youtube.com/watch?v=wlC6PAL-ToI"
             }
           ]
         },
         {
           "kind": "yt",
           "icon": "📊",
-          "title": "The Ultimate Data Analytics Course for Beginners",
-          "desc": "Saumya Singh's theory-plus-practice data analytics course — 59K views in 3 days. Mostly review for a BSDA student, but useful as a structured refresher.",
+          "title": "Excel vs Python vs SQL vs Power BI: Rolling Average",
+          "desc": "Maven Analytics solves one rolling-average problem four ways. Handy side-by-side for a BSDA student working across all four tools.",
           "stats": [
             {
-              "text": "59K in 3 days"
+              "text": "16K in 5 days"
+            },
+            {
+              "text": "Maven Analytics"
             }
           ],
           "links": [
             {
-              "text": "Watch →",
-              "url": "https://www.youtube.com/watch?v=o_UKRmguQdo"
-            }
-          ]
-        },
-        {
-          "kind": "yt",
-          "icon": "🦿",
-          "title": "I Built a Robot Leg With Homemade Actuators",
-          "desc": "Koshiro Robot Creator builds a robot leg around his own DIY actuators — now 19K views. Actuators (motor + gearbox) are the hardest part of legged robots, so this is a good look at the real engineering.",
-          "stats": [
-            {
-              "text": "19K views"
-            }
-          ],
-          "links": [
-            {
-              "text": "Watch →",
-              "url": "https://www.youtube.com/watch?v=pmf5TI5mPWA"
+              "text": "Watch",
+              "url": "https://www.youtube.com/watch?v=q1GdTE8IqNg"
             }
           ]
         }
@@ -598,24 +600,45 @@ window.TRENDS = {
       "items": [
         {
           "kind": "fire",
-          "icon": "🃏",
-          "title": "Flip 7: Smosh Edition",
-          "sub": "Card game · YouTube",
-          "desc": "Smosh Games' Flip 7 episode hit 2.3M views in 2 days — the push-your-luck card game you own is having a moment. Worth a watch for house-rule ideas before the next game night.",
+          "icon": "🐱",
+          "title": "Exploding Kittens: Curse You!",
+          "desc": "New Exploding Kittens card game hitting hobby stores Dec 12. Secret Packs add new abilities after each play-through. 2 to 5 players, ages 7+, 15 minutes, $19.99. A quick family stocking-stuffer.",
           "stats": [
             {
-              "text": "2.3M in 2 days",
+              "text": "Out Dec 12",
               "hot": true
             },
             {
-              "text": "You own this",
-              "hot": true
+              "text": "$19.99"
+            },
+            {
+              "text": "Ages 7+"
             }
           ],
           "links": [
             {
-              "text": "Watch →",
-              "url": "https://www.youtube.com/watch?v=23IpKVc59pU"
+              "text": "ICv2",
+              "url": "https://icv2.com/articles/news/view/63660/exploding-kittens-curse-you-heads-hobby-retail"
+            }
+          ]
+        },
+        {
+          "kind": "fire",
+          "icon": "🃏",
+          "title": "Asmodee Buys Trio Publisher Cocktail Games",
+          "desc": "Asmodee bought Cocktail Games, maker of the family card hits Trio, Top Ten and Bomb Busters. Expect those games to get easier to find in US stores.",
+          "stats": [
+            {
+              "text": "Dec 3"
+            },
+            {
+              "text": "About €10m in sales"
+            }
+          ],
+          "links": [
+            {
+              "text": "BoardGameWire",
+              "url": "https://boardgamewire.com/index.php/2026/12/03/asmodee-continues-acquisitions-push-with-e10m-revenue-bomb-busters-trio-publisher-cocktail-games/"
             }
           ]
         },
@@ -623,84 +646,64 @@ window.TRENDS = {
           "kind": "fire",
           "icon": "🐌",
           "title": "Downtown, Escar-GO & Matchbox",
-          "sub": "Kickstarter · Bitewing Games",
-          "desc": "Three games in one campaign: a city/bag-building game with Ian O'Toole art, Escar-GO (a push-your-luck snail race by Reiner Knizia), and a party game. A Kickstarter 'Project We Love'. If Flip 7 is a hit at your table, Escar-GO is the same push-your-luck itch.",
+          "desc": "Kickstarter bundle: a city/bag-building game, a push-your-luck snail race by Reiner Knizia, and a party game. Escar-GO is the family-night pick. Funding grew about $42k since last refresh.",
           "stats": [
             {
-              "text": "$164,912 of $15k",
+              "text": "$207,274 of $15k"
+            },
+            {
+              "text": "2,495 backers"
+            },
+            {
+              "text": "Ends Dec 10",
               "hot": true
-            },
-            {
-              "text": "1,949 backers"
-            },
-            {
-              "text": "Ends Dec 10"
             }
           ],
           "links": [
             {
-              "text": "Campaign →",
+              "text": "Kickstarter",
               "url": "https://www.kickstarter.com/projects/bitewinggamesnick/downtown-0"
             }
           ]
         },
         {
           "kind": "fire",
-          "icon": "🏆",
-          "title": "Gouden Ludo 2026: Take Time Wins",
-          "sub": "Awards · BoardGameWire",
-          "desc": "The Dutch/Belgian Gouden Ludo awards went to Asmodee's co-op card game Take Time, continuing its 2026 awards run; Bomb Busters and Men-Nefer also won categories. Award winners are a reliable shortlist for what to try next.",
-          "stats": [
-            {
-              "text": "Nov 25"
-            }
-          ],
-          "links": [
-            {
-              "text": "Read →",
-              "url": "https://boardgamewire.com/index.php/2026/11/25/asmodee-hit-take-time-continues-2026-awards-run-with-gouden-ludo-win-bomb-busters-and-men-nefer-also-triumph/"
-            }
-          ]
-        },
-        {
-          "kind": "fire",
-          "icon": "🎲",
-          "title": "Around the World in 80 Dice",
-          "sub": "Roll & write · Print-and-play",
-          "desc": "A print-and-play roll-and-write race around the world, Phileas Fogg style — no cutting required, so you just print sheets and grab dice. Cheap and family-friendly; funded more than 5x its goal.",
-          "stats": [
-            {
-              "text": "$5,690 of $1,086"
-            },
-            {
-              "text": "255 backers"
-            },
-            {
-              "text": "Ends Dec 10"
-            }
-          ],
-          "links": [
-            {
-              "text": "Campaign →",
-              "url": "https://www.kickstarter.com/projects/twoacornsgames/around-the-world-in-80-dice"
-            }
-          ]
-        },
-        {
-          "kind": "fire",
           "icon": "🎁",
-          "title": "Holiday Board Game Gift Guide 2026",
-          "sub": "Meeple Mountain",
-          "desc": "Meeple Mountain's 2026 gift guide, organized by who you're buying for — timely for December and a good way to find new family games beyond the usual card-game rotation.",
+          "title": "Shut Up & Sit Down 2026 Gift Guide",
+          "desc": "SU&SD's annual board game gift guide video, the best single place to shop for holiday family games this month.",
           "stats": [
             {
-              "text": "December pick"
+              "text": "192K in 4 days"
             }
           ],
           "links": [
             {
-              "text": "Read →",
-              "url": "https://www.meeplemountain.com/articles/board-game-gift-guide/"
+              "text": "Watch",
+              "url": "https://www.youtube.com/watch?v=3glZDrRaaPM"
+            }
+          ]
+        },
+        {
+          "kind": "fire",
+          "icon": "🌍",
+          "title": "Around the World in 80 Dice",
+          "desc": "Print-and-play roll-and-write race around the world, no cutting needed. Cheap and easy for a family night. Nearly doubled since last refresh.",
+          "stats": [
+            {
+              "text": "$10,837"
+            },
+            {
+              "text": "463 backers"
+            },
+            {
+              "text": "Ends Dec 10",
+              "hot": true
+            }
+          ],
+          "links": [
+            {
+              "text": "Kickstarter",
+              "url": "https://www.kickstarter.com/projects/twoacornsgames/around-the-world-in-80-dice"
             }
           ]
         }
