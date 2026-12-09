@@ -8,16 +8,16 @@
           "url": "https://github.com/apache/superset",
           "desc": "Apache Superset is a Data Visualization and Data Exploration Platform",
           "language": "Python",
-          "stars": 75846,
+          "stars": 75848,
           "created": "2015-07-21",
-          "pushed": "2026-12-08"
+          "pushed": "2026-12-09"
         },
         {
           "name": "scikit-learn/scikit-learn",
           "url": "https://github.com/scikit-learn/scikit-learn",
           "desc": "scikit-learn: machine learning in Python",
           "language": "Python",
-          "stars": 68536,
+          "stars": 68538,
           "created": "2010-08-17",
           "pushed": "2026-12-08"
         },
@@ -26,7 +26,7 @@
           "url": "https://github.com/sansan0/TrendRadar",
           "desc": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
           "language": "TypeScript",
-          "stars": 64213,
+          "stars": 64215,
           "created": "2025-04-28",
           "pushed": "2026-12-06"
         },
@@ -35,7 +35,7 @@
           "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
           "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
           "language": "Python",
-          "stars": 59984,
+          "stars": 59989,
           "created": "2025-10-19",
           "pushed": "2026-12-07"
         },
@@ -44,7 +44,7 @@
           "url": "https://github.com/metabase/metabase",
           "desc": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
           "language": "Clojure",
-          "stars": 50859,
+          "stars": 50860,
           "created": "2015-02-02",
           "pushed": "2026-12-09"
         },
@@ -53,9 +53,9 @@
           "url": "https://github.com/pandas-dev/pandas",
           "desc": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
           "language": "Python",
-          "stars": 50808,
+          "stars": 50810,
           "created": "2010-08-24",
-          "pushed": "2026-12-08"
+          "pushed": "2026-12-09"
         },
         {
           "name": "streamlit/streamlit",
@@ -64,7 +64,7 @@
           "language": "Python",
           "stars": 46700,
           "created": "2019-08-24",
-          "pushed": "2026-12-08"
+          "pushed": "2026-12-09"
         },
         {
           "name": "gradio-app/gradio",
@@ -73,7 +73,7 @@
           "language": "Python",
           "stars": 44264,
           "created": "2018-12-19",
-          "pushed": "2026-12-08"
+          "pushed": "2026-12-09"
         }
       ],
       "hn": [
@@ -102,13 +102,19 @@
           "hn_url": "https://news.ycombinator.com/item?id=50724857"
         },
         {
-          "title": "How PyTorch's autograd works, rebuilt in 60 lines of Python",
-          "points": 10,
-          "url": "https://farid-alexander.github.io/autograd-from-scratch/",
-          "hn_url": "https://news.ycombinator.com/item?id=50637344"
+          "title": "The Python Programmer's Handbook, a quick reference with no superfluous prose",
+          "points": 6,
+          "url": "https://www.amazon.com/dp/B0HRRM9M36",
+          "hn_url": "https://news.ycombinator.com/item?id=50674777"
         }
       ],
       "news": [
+        {
+          "title": "HoloViz: HoloViz Skills: building on what we learned",
+          "url": "https://blog.holoviz.org/posts/holoviz_skills_followup/",
+          "date": "2026-12-09",
+          "source": "Planet Python"
+        },
         {
           "title": "PyCoder’s Weekly: Issue #764: abi3t, Generating Tests With AI, and More (2026-12-08)",
           "url": "https://pycoders.com/issues/764",
@@ -150,14 +156,9 @@
           "url": "https://realpython.com/must-watch-pycon-talks/",
           "date": "2026-12-08",
           "source": "Real Python"
-        },
-        {
-          "title": "Split Your Dataset With scikit-learn's train_test_split()",
-          "url": "https://realpython.com/train-test-split-python-data/",
-          "date": "2026-12-08",
-          "source": "Real Python"
         }
-      ]
+      ],
+      "videos": []
     },
     "3d-printing": {
       "repos": [
@@ -166,9 +167,9 @@
           "url": "https://github.com/FreeCAD/FreeCAD",
           "desc": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
           "language": "C++",
-          "stars": 36336,
+          "stars": 36340,
           "created": "2012-09-09",
-          "pushed": "2026-12-08"
+          "pushed": "2026-12-09"
         },
         {
           "name": "MarlinFirmware/Marlin",
@@ -177,14 +178,14 @@
           "language": "C++",
           "stars": 17707,
           "created": "2011-08-13",
-          "pushed": "2026-12-08"
+          "pushed": "2026-12-09"
         },
         {
           "name": "OrcaSlicer/OrcaSlicer",
           "url": "https://github.com/OrcaSlicer/OrcaSlicer",
           "desc": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
           "language": "C++",
-          "stars": 16822,
+          "stars": 16824,
           "created": "2022-07-16",
           "pushed": "2026-12-08"
         },
@@ -202,7 +203,7 @@
           "url": "https://github.com/openscad/openscad",
           "desc": "OpenSCAD - The Programmers Solid 3D CAD Modeller",
           "language": "C++",
-          "stars": 10844,
+          "stars": 10846,
           "created": "2010-11-03",
           "pushed": "2026-12-08"
         },
@@ -229,7 +230,7 @@
           "url": "https://github.com/build123d/build123d",
           "desc": "A python CAD programming library",
           "language": "Python",
-          "stars": 4018,
+          "stars": 4020,
           "created": "2022-07-05",
           "pushed": "2026-12-08"
         }
@@ -297,7 +298,8 @@
           "date": "2026-10-20",
           "source": "Prusa Blog"
         }
-      ]
+      ],
+      "videos": []
     },
     "woodworking": {
       "repos": [
@@ -424,7 +426,8 @@
           "date": "2026-11-18",
           "source": "Lost Art Press"
         }
-      ]
+      ],
+      "videos": []
     },
     "robotics": {
       "repos": [
@@ -442,9 +445,9 @@
           "url": "https://github.com/tinygo-org/tinygo",
           "desc": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
           "language": "Go",
-          "stars": 18203,
+          "stars": 18202,
           "created": "2018-06-07",
-          "pushed": "2026-12-08"
+          "pushed": "2026-12-09"
         },
         {
           "name": "espressif/arduino-esp32",
@@ -453,7 +456,7 @@
           "language": "C++",
           "stars": 17906,
           "created": "2016-10-06",
-          "pushed": "2026-12-08"
+          "pushed": "2026-12-09"
         },
         {
           "name": "MarlinFirmware/Marlin",
@@ -462,7 +465,7 @@
           "language": "C++",
           "stars": 17707,
           "created": "2011-08-13",
-          "pushed": "2026-12-08"
+          "pushed": "2026-12-09"
         },
         {
           "name": "justcallmekoko/ESP32Marauder",
@@ -582,7 +585,8 @@
           "date": "2026-12-08",
           "source": "Arduino Blog"
         }
-      ]
+      ],
+      "videos": []
     },
     "data": {
       "repos": [
@@ -591,7 +595,7 @@
           "url": "https://github.com/d3/d3",
           "desc": "Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:",
           "language": "Shell",
-          "stars": 114109,
+          "stars": 114111,
           "created": "2010-09-27",
           "pushed": "2026-11-23"
         },
@@ -600,18 +604,18 @@
           "url": "https://github.com/netdata/netdata",
           "desc": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
           "language": "Go",
-          "stars": 81832,
+          "stars": 81833,
           "created": "2013-06-17",
-          "pushed": "2026-12-08"
+          "pushed": "2026-12-09"
         },
         {
           "name": "cathrynlavery/diagram-design",
           "url": "https://github.com/cathrynlavery/diagram-design",
           "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
           "language": "HTML",
-          "stars": 80793,
+          "stars": 80816,
           "created": "2026-04-16",
-          "pushed": "2026-12-08"
+          "pushed": "2026-12-09"
         },
         {
           "name": "grafana/grafana",
@@ -620,23 +624,23 @@
           "language": "Go",
           "stars": 78552,
           "created": "2013-12-11",
-          "pushed": "2026-12-08"
+          "pushed": "2026-12-09"
         },
         {
           "name": "apache/superset",
           "url": "https://github.com/apache/superset",
           "desc": "Apache Superset is a Data Visualization and Data Exploration Platform",
           "language": "Python",
-          "stars": 75846,
+          "stars": 75848,
           "created": "2015-07-21",
-          "pushed": "2026-12-08"
+          "pushed": "2026-12-09"
         },
         {
           "name": "apache/echarts",
           "url": "https://github.com/apache/echarts",
           "desc": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
           "language": "TypeScript",
-          "stars": 67908,
+          "stars": 67910,
           "created": "2013-04-03",
           "pushed": "2026-12-08"
         },
@@ -654,7 +658,7 @@
           "url": "https://github.com/metabase/metabase",
           "desc": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
           "language": "Clojure",
-          "stars": 50859,
+          "stars": 50860,
           "created": "2015-02-02",
           "pushed": "2026-12-09"
         }
@@ -665,6 +669,12 @@
           "points": 20,
           "url": "https://pumpup.com",
           "hn_url": "https://news.ycombinator.com/item?id=50733032"
+        },
+        {
+          "title": "Ask HN: Losing hope of being employed again – is this our future now?",
+          "points": 6,
+          "url": "https://news.ycombinator.com/item?id=50812281",
+          "hn_url": "https://news.ycombinator.com/item?id=50812281"
         }
       ],
       "news": [
@@ -716,121 +726,24 @@
           "date": "2026-12-03",
           "source": "KDnuggets"
         }
-      ]
+      ],
+      "videos": []
     },
-    "board-games": {
-      "repos": [
-        {
-          "name": "SabakiHQ/Sabaki",
-          "url": "https://github.com/SabakiHQ/Sabaki",
-          "desc": "An elegant Go board and SGF editor for a more civilized age.",
-          "language": "JavaScript",
-          "stars": 2802,
-          "created": "2015-04-25",
-          "pushed": "2026-12-08"
-        },
-        {
-          "name": "opendilab/LightZero",
-          "url": "https://github.com/opendilab/LightZero",
-          "desc": "[NeurIPS 2023 Spotlight] LightZero: A Unified Benchmark for Monte Carlo Tree Search in General Sequential Decision Scenarios (awesome MCTS)",
-          "language": "Python",
-          "stars": 1667,
-          "created": "2022-10-08",
-          "pushed": "2026-12-08"
-        },
-        {
-          "name": "fairy-stockfish/Fairy-Stockfish",
-          "url": "https://github.com/fairy-stockfish/Fairy-Stockfish",
-          "desc": "chess variant engine supporting Xiangqi, Shogi, Janggi, Makruk, S-Chess, Crazyhouse, Bughouse, and many more",
-          "language": "C++",
-          "stars": 946,
-          "created": "2018-06-22",
-          "pushed": "2026-12-08"
-        },
-        {
-          "name": "cozuya/secret-hitler",
-          "url": "https://github.com/cozuya/secret-hitler",
-          "desc": "A web adaptation of the social deduction board game Secret Hitler, originally developed in early fall 2016.  https://secrethitler.io",
-          "language": "JavaScript",
-          "stars": 850,
-          "created": "2016-09-17",
-          "pushed": "2026-12-05"
-        },
-        {
-          "name": "pokerth/pokerth",
-          "url": "https://github.com/pokerth/pokerth",
-          "desc": "PokerTH is a poker game written in C++/Qt.",
-          "language": "C++",
-          "stars": 715,
-          "created": "2012-05-10",
-          "pushed": "2026-11-30"
-        },
-        {
-          "name": "tobymao/18xx",
-          "url": "https://github.com/tobymao/18xx",
-          "desc": "A platform for playing 18xx games online!",
-          "language": "Ruby",
-          "stars": 379,
-          "created": "2019-05-23",
-          "pushed": "2026-12-08"
-        },
-        {
-          "name": "nhmkdev/cardmaker",
-          "url": "https://github.com/nhmkdev/cardmaker",
-          "desc": "An application that generates graphics via data sources.",
-          "language": "C#",
-          "stars": 315,
-          "created": "2015-08-20",
-          "pushed": "2026-11-21"
-        },
-        {
-          "name": "tannerkrewson/drawphone",
-          "url": "https://github.com/tannerkrewson/drawphone",
-          "desc": "Draw what you see, and guess what your friends drew",
-          "language": "TypeScript",
-          "stars": 294,
-          "created": "2016-07-15",
-          "pushed": "2026-11-26"
-        }
-      ],
-      "hn": [
-        {
-          "title": "Ask HN: Who is hiring? (December 2026)",
-          "points": 240,
-          "url": "https://news.ycombinator.com/item?id=50716606",
-          "hn_url": "https://news.ycombinator.com/item?id=50716606"
-        },
-        {
-          "title": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
-          "points": 127,
-          "url": "https://github.com/someben/dungeon-bang",
-          "hn_url": "https://news.ycombinator.com/item?id=50706875"
-        },
-        {
-          "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-          "points": 39,
-          "url": "https://offlaneai.com/",
-          "hn_url": "https://news.ycombinator.com/item?id=50766754"
-        },
-        {
-          "title": "Nvidia Board Asked If Top Lawyer Would Resign When CEO Came Back",
-          "points": 12,
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
-          "hn_url": "https://news.ycombinator.com/item?id=50806799"
-        },
-        {
-          "title": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
-          "points": 7,
-          "url": "https://news.ycombinator.com/item?id=50779728",
-          "hn_url": "https://news.ycombinator.com/item?id=50779728"
-        }
-      ],
+    "games": {
+      "repos": [],
+      "hn": [],
       "news": [
         {
           "title": "Class of ’89 Review",
           "url": "https://www.boardgamequest.com/class-of-89-review/",
           "date": "2026-12-08",
           "source": "Board Game Quest"
+        },
+        {
+          "title": "String Theory Game Review",
+          "url": "https://www.meeplemountain.com/reviews/string-theory/",
+          "date": "2026-12-08",
+          "source": "Meeple Mountain"
         },
         {
           "title": "VNTYPL8S Review",
@@ -845,188 +758,265 @@
           "source": "Board Game Quest"
         },
         {
+          "title": "Dead Letters Game Review",
+          "url": "https://www.meeplemountain.com/reviews/dead-letters/",
+          "date": "2026-12-07",
+          "source": "Meeple Mountain"
+        },
+        {
+          "title": "Wingspan Pocket Game Review",
+          "url": "https://www.meeplemountain.com/reviews/wingspan-pocket/",
+          "date": "2026-12-06",
+          "source": "Meeple Mountain"
+        },
+        {
+          "title": "My Extreme Skatepark Game Review",
+          "url": "https://www.meeplemountain.com/reviews/my-extreme-skatepark/",
+          "date": "2026-12-05",
+          "source": "Meeple Mountain"
+        },
+        {
           "title": "Invincible: The Card Game Review",
           "url": "https://www.boardgamequest.com/invincible-the-card-game-review/",
           "date": "2026-12-04",
           "source": "Board Game Quest"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Winter Spectacular - Top 10 Games of the year with Chris, Wendy & Joey",
+          "url": "https://www.youtube.com/watch?v=Qrr4p5yInOg",
+          "date": "2026-12-08",
+          "thumb": "https://i2.ytimg.com/vi/Qrr4p5yInOg/hqdefault.jpg",
+          "source": "The Dice Tower"
         },
         {
-          "title": "Tea and Rum Review",
-          "url": "https://www.boardgamequest.com/tea-and-rum-review/",
+          "title": "KCD's deckbuilding is some of the best in the biz.",
+          "url": "https://www.youtube.com/shorts/SUmYf_1tl6c",
+          "date": "2026-12-08",
+          "thumb": "https://i4.ytimg.com/vi/SUmYf_1tl6c/hqdefault.jpg",
+          "source": "The Dice Tower"
+        },
+        {
+          "title": "Winter Spectacular - Terminator 2, VITA, Pressed and More!",
+          "url": "https://www.youtube.com/watch?v=zC61BPVHNf0",
+          "date": "2026-12-08",
+          "thumb": "https://i3.ytimg.com/vi/zC61BPVHNf0/hqdefault.jpg",
+          "source": "The Dice Tower"
+        },
+        {
+          "title": "How This Board Game Adapts to You",
+          "url": "https://www.youtube.com/watch?v=jFK9CIptr-8",
+          "date": "2026-12-06",
+          "thumb": "https://i3.ytimg.com/vi/jFK9CIptr-8/hqdefault.jpg",
+          "source": "Board Game Hangover"
+        },
+        {
+          "title": "2026 Board Game Gift Guide (SU&SD)",
+          "url": "https://www.youtube.com/watch?v=3glZDrRaaPM",
           "date": "2026-12-03",
-          "source": "Board Game Quest"
+          "thumb": "https://i4.ytimg.com/vi/3glZDrRaaPM/hqdefault.jpg",
+          "source": "Shut Up & Sit Down"
         },
         {
-          "title": "Yotei Review",
-          "url": "https://www.boardgamequest.com/yotei-review/",
-          "date": "2026-12-02",
-          "source": "Board Game Quest"
-        },
-        {
-          "title": "Mountain Goats: Legacy Review",
-          "url": "https://www.boardgamequest.com/mountain-goats-legacy-review/",
-          "date": "2026-12-01",
-          "source": "Board Game Quest"
-        },
-        {
-          "title": "Forest Shuffle: Dartmoor Exmoor Expansion Review",
-          "url": "https://www.boardgamequest.com/forest-shuffle-dartmoor-exmoor-expansion-review/",
+          "title": "Welcome To Watch It Played!",
+          "url": "https://www.youtube.com/watch?v=ADnHqRsx72c",
           "date": "2026-11-30",
-          "source": "Board Game Quest"
+          "thumb": "https://i2.ytimg.com/vi/ADnHqRsx72c/hqdefault.jpg",
+          "source": "Watch It Played"
+        },
+        {
+          "title": "Top 10 New Hottest & Most Popular Board Games Right Now (November 2026)",
+          "url": "https://www.youtube.com/watch?v=bKPg5uJz6wE",
+          "date": "2026-11-29",
+          "thumb": "https://i3.ytimg.com/vi/bKPg5uJz6wE/hqdefault.jpg",
+          "source": "Board Game Hangover"
+        },
+        {
+          "title": "Parks Europe - How To Play",
+          "url": "https://www.youtube.com/watch?v=l--yIDCUuRc",
+          "date": "2026-11-25",
+          "thumb": "https://i1.ytimg.com/vi/l--yIDCUuRc/hqdefault.jpg",
+          "source": "Watch It Played"
         }
       ]
     },
-    "card-games": {
+    "ps5": {
       "repos": [
         {
-          "name": "pokerth/pokerth",
-          "url": "https://github.com/pokerth/pokerth",
-          "desc": "PokerTH is a poker game written in C++/Qt.",
-          "language": "C++",
-          "stars": 715,
-          "created": "2012-05-10",
-          "pushed": "2026-11-30"
-        },
-        {
-          "name": "PySolFC/PySolFC",
-          "url": "https://github.com/PySolFC/PySolFC",
-          "desc": "A comprehensive, feature-rich, open source, and portable, collection of Solitaire games.",
-          "language": "Python",
-          "stars": 577,
-          "created": "2012-03-10",
+          "name": "ferloom/Wireless-Device-Battery-Monitor",
+          "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
+          "desc": "BatteryHub - Rewritten in Rust",
+          "language": "Rust",
+          "stars": 1710,
+          "created": "2026-11-22",
           "pushed": "2026-12-08"
         },
         {
-          "name": "mtgjson/mtgjson",
-          "url": "https://github.com/mtgjson/mtgjson",
-          "desc": "MTGJSON build scripts for Magic: the Gathering",
-          "language": "Python",
-          "stars": 488,
-          "created": "2018-05-21",
-          "pushed": "2026-12-06"
-        },
-        {
-          "name": "finol-digital/Card-Game-Simulator",
-          "url": "https://github.com/finol-digital/Card-Game-Simulator",
-          "desc": "Create, Share, and Play",
+          "name": "Paliverse/DualSenseX",
+          "url": "https://github.com/Paliverse/DualSenseX",
+          "desc": "Connect your DualSense Controller, use Adaptive Triggers, Emulate Xbox 360 or DualShock 4 through USB or Bluetooth on PC",
           "language": "C#",
-          "stars": 441,
-          "created": "2017-08-24",
-          "pushed": "2026-12-07"
-        },
-        {
-          "name": "WagicProject/wagic",
-          "url": "https://github.com/WagicProject/wagic",
-          "desc": "Wagic the Homebrew",
-          "language": "C++",
-          "stars": 415,
-          "created": "2013-09-22",
-          "pushed": "2026-11-26"
-        },
-        {
-          "name": "oskarrough/slaytheweb",
-          "url": "https://github.com/oskarrough/slaytheweb",
-          "desc": "Slay the Web is a singleplayer, deck builder, roguelike card crawl game for the web based on Slay the Spire",
-          "language": "JavaScript",
-          "stars": 323,
-          "created": "2019-04-06",
-          "pushed": "2026-11-23"
-        },
-        {
-          "name": "Sisyphe42/ReignsAgent",
-          "url": "https://github.com/Sisyphe42/ReignsAgent",
-          "desc": "Creator, simulation reviewer, and portable player toolchain for binary-choice card narratives.",
-          "language": "JavaScript",
-          "stars": 298,
-          "created": "2026-06-18",
+          "stars": 1676,
+          "created": "2021-05-03",
           "pushed": "2026-12-08"
         },
         {
-          "name": "nicho92/MtgDesktopCompanion",
-          "url": "https://github.com/nicho92/MtgDesktopCompanion",
-          "desc": "Cards manager for magic the gathering",
+          "name": "daidr/dualsense-tester",
+          "url": "https://github.com/daidr/dualsense-tester",
+          "desc": "🎮 Test your DualSense (and Edge) or DualShock 4 in your browser!",
+          "language": "Vue",
+          "stars": 617,
+          "created": "2023-10-17",
+          "pushed": "2026-12-02"
+        },
+        {
+          "name": "ReynArts/ApexSenseBridge",
+          "url": "https://github.com/ReynArts/ApexSenseBridge",
+          "desc": "Bring native PS5 DualSense adaptive triggers, haptics & touchpad features to Flydigi APEX 4, APEX 5 & APEX 6 Pro on Windows. 215+ games, Standalone + Playnite.",
+          "language": "C++",
+          "stars": 366,
+          "created": "2026-08-31",
+          "pushed": "2026-12-08"
+        },
+        {
+          "name": "RamazanKara/nightjar",
+          "url": "https://github.com/RamazanKara/nightjar",
+          "desc": "Play your PC games on your phone, handheld, Android TV, Fire TV, Windows, Linux or Mac. Free and open source, no accounts, no ads: low latency, HDR, any controller, and your Steam, Epic, GOG, Xbox and other games in one console-style library. Works with Rubylight, Sunshine, Apollo, Vibepollo and other Moonlight hosts.",
+          "language": "Rust",
+          "stars": 328,
+          "created": "2026-10-07",
+          "pushed": "2026-12-09"
+        },
+        {
+          "name": "oscarlosu-lab/USBAnywhere",
+          "url": "https://github.com/oscarlosu-lab/USBAnywhere",
+          "desc": "🌐 The Free, Open-Source VirtualHere Alternative for Windows & Linux — Connect unlimited USB devices over LAN, Wi-Fi & Internet (Low-Latency WSK, 1-Click Pi Setup, WHQL Drivers)",
+          "language": "C#",
+          "stars": 196,
+          "created": "2026-10-24",
+          "pushed": "2026-12-09"
+        },
+        {
+          "name": "Re-TeRo17/ratchet-tod-recomp",
+          "url": "https://github.com/Re-TeRo17/ratchet-tod-recomp",
+          "desc": "Ratchet & Clank: Tools of Destruction native PC port (PS3 static recompilation) – 4K, 60 fps, DualSense, Windows",
+          "language": "C++",
+          "stars": 191,
+          "created": "2026-11-01",
+          "pushed": "2026-11-16"
+        },
+        {
+          "name": "bwRavencl/ControllerBuddy",
+          "url": "https://github.com/bwRavencl/ControllerBuddy",
+          "desc": "A game controller mapping tool crafted specifically for flight simulators",
           "language": "Java",
-          "stars": 251,
-          "created": "2015-12-21",
-          "pushed": "2026-12-06"
+          "stars": 183,
+          "created": "2014-09-27",
+          "pushed": "2026-12-07"
         }
       ],
-      "hn": [
-        {
-          "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-          "points": 178,
-          "url": "https://pryzmera.com/",
-          "hn_url": "https://news.ycombinator.com/item?id=50730306"
-        },
-        {
-          "title": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
-          "points": 139,
-          "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
-          "hn_url": "https://news.ycombinator.com/item?id=50746592"
-        },
-        {
-          "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
-          "points": 22,
-          "url": "https://gitvolt.com/",
-          "hn_url": "https://news.ycombinator.com/item?id=50771404"
-        },
-        {
-          "title": "Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
-          "points": 15,
-          "url": "https://superdurable.io/",
-          "hn_url": "https://news.ycombinator.com/item?id=50767278"
-        }
-      ],
+      "hn": [],
       "news": [
         {
-          "title": "How to perform gamma correction in Inkscape",
-          "url": "https://www.denexa.com/blog/how-to-perform-gamma-correction-in-inkscape/",
-          "date": "2022-08-17",
-          "source": "Denexa Games"
+          "title": "GTA 6 Missions App Lets You Make Quests for Your Real-Life Partner",
+          "url": "https://www.pushsquare.com/news/2026/12/gta-6-missions-app-lets-you-make-quests-for-your-real-life-partner",
+          "date": "2026-12-09",
+          "source": "Push Square"
         },
         {
-          "title": "House rules for card games",
-          "url": "https://www.denexa.com/blog/house-rules-for-card-games/",
-          "date": "2021-05-14",
-          "source": "Denexa Games"
+          "title": "Square Enix Set to Shake Up Its Business by Funding and Publishing Non-Japanese Games",
+          "url": "https://www.pushsquare.com/news/2026/12/square-enix-set-to-shake-up-its-business-by-funding-and-publishing-non-japanese-games",
+          "date": "2026-12-09",
+          "source": "Push Square"
         },
         {
-          "title": "Toepen",
-          "url": "https://www.denexa.com/blog/toepen/",
-          "date": "2021-01-29",
-          "source": "Denexa Games"
+          "title": "Payday: Aces High brings action-filled heists to PS VR2 in 2027",
+          "url": "https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/",
+          "date": "2026-12-08",
+          "source": "PlayStation Blog"
         },
         {
-          "title": "Schnapsen",
-          "url": "https://www.denexa.com/blog/schnapsen/",
-          "date": "2020-10-23",
-          "source": "Denexa Games"
+          "title": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
+          "url": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/",
+          "date": "2026-12-08",
+          "source": "PlayStation Blog"
         },
         {
-          "title": "Machiavelli",
-          "url": "https://www.denexa.com/blog/machiavelli/",
-          "date": "2020-09-14",
-          "source": "Denexa Games"
+          "title": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
+          "url": "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/",
+          "date": "2026-12-08",
+          "source": "PlayStation Blog"
         },
         {
-          "title": "Bura",
-          "url": "https://www.denexa.com/blog/bura/",
-          "date": "2020-08-28",
-          "source": "Denexa Games"
+          "title": "Invasion of the Automatons in Helldivers 2’s Wings of Annihilation Major Update, out now",
+          "url": "https://blog.playstation.com/2026/12/08/invasion-of-the-automatons-in-helldivers-2s-wings-of-annihilation-major-update-out-now/",
+          "date": "2026-12-08",
+          "source": "PlayStation Blog"
         },
         {
-          "title": "Chicago",
-          "url": "https://www.denexa.com/blog/chicago/",
-          "date": "2020-08-21",
-          "source": "Denexa Games"
+          "title": "Ananta launches on PS5 January 15, 2027, new gameplay revealed",
+          "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
+          "date": "2026-12-08",
+          "source": "PlayStation Blog"
         },
         {
-          "title": "Aggravation",
-          "url": "https://www.denexa.com/blog/aggravation/",
-          "date": "2020-08-15",
-          "source": "Denexa Games"
+          "title": "PlayStation Portal update brings cloud streaming for child accounts, redesigned quick menu, more",
+          "url": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/",
+          "date": "2026-12-08",
+          "source": "PlayStation Blog"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Marathon - Expedition (PvE) Overview | PS5 & PC Games",
+          "url": "https://www.youtube.com/watch?v=yO8t90KdURk",
+          "date": "2026-12-08",
+          "thumb": "https://i2.ytimg.com/vi/yO8t90KdURk/hqdefault.jpg",
+          "source": "PlayStation"
+        },
+        {
+          "title": "Meteora: The Race Against Spacetime - Reveal Trailer | PS5 & PS VR2 Games",
+          "url": "https://www.youtube.com/watch?v=Y4OjZE0AbaA",
+          "date": "2026-12-08",
+          "thumb": "https://i2.ytimg.com/vi/Y4OjZE0AbaA/hqdefault.jpg",
+          "source": "PlayStation"
+        },
+        {
+          "title": "Microsoft Flight Simulator 2024 - Embraer Praetor 600 Trailer | PS5 & PS VR2 Games",
+          "url": "https://www.youtube.com/watch?v=uj92n-wUcLI",
+          "date": "2026-12-08",
+          "thumb": "https://i2.ytimg.com/vi/uj92n-wUcLI/hqdefault.jpg",
+          "source": "PlayStation"
+        },
+        {
+          "title": "Ananta PS5 Overview Trailer | PlayStation 5",
+          "url": "https://www.youtube.com/watch?v=IyAuvclHQsw",
+          "date": "2026-12-08",
+          "thumb": "https://i2.ytimg.com/vi/IyAuvclHQsw/hqdefault.jpg",
+          "source": "Push Square"
+        },
+        {
+          "title": "PlayStation Pulse Wireless Headset Review - Is It Any Good?",
+          "url": "https://www.youtube.com/watch?v=BXKhh7KO4yQ",
+          "date": "2026-12-04",
+          "thumb": "https://i3.ytimg.com/vi/BXKhh7KO4yQ/hqdefault.jpg",
+          "source": "Push Square"
+        },
+        {
+          "title": "Rayman Legends Retold PS5 Review - Is It Any Good?",
+          "url": "https://www.youtube.com/watch?v=VfnN9aKetbc",
+          "date": "2026-12-02",
+          "thumb": "https://i3.ytimg.com/vi/VfnN9aKetbc/hqdefault.jpg",
+          "source": "Push Square"
         }
       ]
+    },
+    "scratchjr": {
+      "repos": [],
+      "hn": [],
+      "news": [],
+      "videos": []
     }
   }
 }
