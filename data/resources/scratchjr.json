@@ -1,0 +1,77 @@
+[
+ {
+  "group": "Official guides",
+  "items": [
+   {
+    "title": "Block descriptions",
+    "url": "https://www.scratchjr.org/explore/blocks",
+    "note": "What every block does, by color."
+   },
+   {
+    "title": "Interface guide",
+    "url": "https://www.scratchjr.org/explore/interface",
+    "note": "What every button on the screen is."
+   },
+   {
+    "title": "Paint Editor guide",
+    "url": "https://www.scratchjr.org/explore/paint",
+    "note": "Drawing characters and backgrounds."
+   },
+   {
+    "title": "Tips & hints",
+    "url": "https://www.scratchjr.org/explore/tips",
+    "note": "Short videos: multiple characters, pages, copying scripts."
+   }
+  ]
+ },
+ {
+  "group": "Projects & lessons",
+  "items": [
+   {
+    "title": "Official activities",
+    "url": "https://www.scratchjr.org/teach/activities",
+    "note": "Nine starter projects, simplest first."
+   },
+   {
+    "title": "Coding as Another Language",
+    "url": "https://sites.bc.edu/codingasanotherlanguage/",
+    "note": "ScratchJr's official curriculum."
+   },
+   {
+    "title": "ScratchJr Connect",
+    "url": "https://connect.scratchjr.org/",
+    "note": "Free lessons and projects from teachers."
+   },
+   {
+    "title": "The Official ScratchJr Book",
+    "url": "https://www.amazon.com/Official-ScratchJr-Book-Help-Learn/dp/1593276710/",
+    "note": "Companion book with step-by-step projects."
+   },
+   {
+    "title": "ScratchJr Coding Cards",
+    "url": "https://www.amazon.com/ScratchJr-Coding-Cards-Creative-Activities/dp/1593278993/",
+    "note": "75 activity cards, good for picking tonight's project."
+   }
+  ]
+ },
+ {
+  "group": "Get the app (free)",
+  "items": [
+   {
+    "title": "iPad: App Store",
+    "url": "https://itunes.apple.com/us/app/scratchjr/id895485086",
+    "note": "iPads running iOS 10 or later."
+   },
+   {
+    "title": "Android tablets: Google Play",
+    "url": "https://play.google.com/store/apps/details?id=org.scratchjr.android",
+    "note": "Android 5 or later. Chromebooks, M1/M2 Macs and Windows 11 PCs can also run it, with some limits."
+   },
+   {
+    "title": "FAQ",
+    "url": "https://www.scratchjr.org/about/faq",
+    "note": "Devices, sharing and saving projects."
+   }
+  ]
+ }
+]
