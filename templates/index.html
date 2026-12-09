@@ -15,7 +15,7 @@
 </section>
 
 <section id="signal" class="block">
-  <header class="sec"><span class="idx">01</span><h2>Signal</h2><p>The newest news across every topic, plus what Hacker News is talking about.</p></header>
+  <header class="sec"><span class="idx">01</span><h2>Signal</h2><p>The newest news across every topic, plus what Hacker News is saying about the tech ones.</p></header>
   <div class="split">
     <div class="panel">
       <h3 class="label">Latest headlines</h3>
@@ -112,7 +112,8 @@
       <span class="name">{{ c.label }}</span>
       <span class="blurb">{{ c.blurb }}</span>
       {% if t.news %}<span class="latest"><em>Latest</em> {{ t.news[0].title|truncate(70) }}</span>{% endif %}
-      <span class="counts">{% if app_counts[k] %}★ {{ app_counts[k] }} of my apps · {% endif %}{{ t.news|length }} news · {{ t.repos|length }} tools · {{ t.hn|length }} HN</span>
+      {% set parts = [] %}{% if app_counts[k] %}{% set _ = parts.append('★ %d of my apps' % app_counts[k]) %}{% endif %}{% if c.news_feeds %}{% set _ = parts.append('%d news' % (t.news|length)) %}{% endif %}{% if c.video_feeds %}{% set _ = parts.append('%d videos' % (t.videos|default([])|length)) %}{% endif %}{% if c.github_queries %}{% set _ = parts.append('%d tools' % (t.repos|length)) %}{% endif %}{% if c.hn_query %}{% set _ = parts.append('%d HN' % (t.hn|length)) %}{% endif %}{% if c.kid %}{% set _ = parts.append('projects to build together') %}{% endif %}
+      <span class="counts">{{ parts|join(' · ') }}</span>
     </a>
   {% endfor %}
   </div>

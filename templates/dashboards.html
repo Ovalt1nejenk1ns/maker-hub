@@ -8,9 +8,9 @@
   <p class="lede">Python draws these charts as plain SVG when the site is built. Trend lines appear once a repo has two or more weekly snapshots.</p>
 </section>
 <nav class="subnav" aria-label="Topics">
-  {% for k, c in topics.items() %}<a href="#d-{{ k }}">{{ c.icon }} {{ c.short }}</a>{% endfor %}
+  {% for k, c in topics.items() if k in dash %}<a href="#d-{{ k }}">{{ c.icon }} {{ c.short }}</a>{% endfor %}
 </nav>
-{% for k, c in topics.items() %}
+{% for k, c in topics.items() if k in dash %}
 <section id="d-{{ k }}" class="block t-{{ k }}">
   <header class="sec"><span class="idx">{{ '%02d' % loop.index }}</span><h2>{{ c.label }}</h2></header>
   <div class="split even">

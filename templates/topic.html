@@ -1,7 +1,22 @@
 {% extends "base.html" %}
 {% block title %}{{ tcfg.label }} · {{ cfg.SITE_TITLE }}{% endblock %}
-{% block bodyclass %}t-{{ key }}{% endblock %}
+{% block bodyclass %}t-{{ key }}{% if tcfg.kid %} kid{% endif %}{% endblock %}
 {% block body %}
+{# Which sections this topic has. Sections without content are skipped, and the numbers close up. #}
+{% set has_signal = t.news or t.videos or t.hn or tcfg.news_feeds or tcfg.video_feeds or tcfg.hn_query %}
+{% set has_tools = tcfg.github_queries %}
+{% set has_ref = has_sheet or quickref or resources %}
+{% set has_ideas = ideas or adjacent %}
+{% set order = [] %}
+{% if shelf %}{% set _ = order.append(('tonight', '🎲 Tonight')) %}{% endif %}
+{% if tcfg.kid and has_ideas %}{% set _ = order.append(('ideas', 'Projects')) %}{% endif %}
+{% if has_signal %}{% set _ = order.append(('signal', 'Signal')) %}{% endif %}
+{% if trynext %}{% set _ = order.append(('trynext', 'Try next')) %}{% endif %}
+{% if has_tools %}{% set _ = order.append(('tools', 'Tools')) %}{% endif %}
+{% if has_ref %}{% set _ = order.append(('reference', 'Reference')) %}{% endif %}
+{% if not tcfg.kid and has_ideas %}{% set _ = order.append(('ideas', 'Explore')) %}{% endif %}
+{% set num = {} %}{% for id, _ in order %}{% set _ = num.update({id: '%02d' % loop.index}) %}{% endfor %}
+
 <section class="hero topic">
   <p class="eyebrow"><a href="../index.html">Hub</a> / {{ tcfg.short }}</p>
   <h1><span class="ico">{{ tcfg.icon }}</span> {{ tcfg.label }}</h1>
@@ -25,14 +40,43 @@
 
 <nav class="subnav" aria-label="On this page">
   {% if apps %}<a href="#apps">★ Apps</a>{% endif %}
-  <a href="#signal">01 Signal</a>
-  <a href="#tools">02 Tools</a>
-  {% if has_sheet or quickref or resources %}<a href="#reference">03 Reference</a>{% endif %}
-  {% if ideas or adjacent %}<a href="#ideas">04 Explore</a>{% endif %}
+  {% for id, name in order %}<a href="#{{ id }}">{{ num[id] }} {{ name }}</a>{% endfor %}
 </nav>
 
+{% macro tonight_block() %}
+<section id="tonight" class="block">
+  <header class="sec"><span class="idx">{{ num['tonight'] }}</span><h2>What should we play tonight?</h2><p>Pick who's playing and how long you've got, then roll. It only picks from games on our shelf.</p></header>
+  <div class="picker panel glow" data-shelf='{{ shelf|tojson }}'>
+    <div class="picker-controls">
+      <div class="ctl">
+        <span class="label">Players</span>
+        <div class="stepper"><button type="button" class="step" data-d="-1" aria-label="Fewer players">−</button><output id="pc">4</output><button type="button" class="step" data-d="1" aria-label="More players">+</button></div>
+      </div>
+      <div class="ctl">
+        <span class="label">Time</span>
+        <div class="seg" role="radiogroup" aria-label="How long">
+          <button type="button" class="on" data-len="any">Any</button><button type="button" data-len="quick">Quick</button><button type="button" data-len="medium">Medium</button><button type="button" data-len="long">Long night</button>
+        </div>
+      </div>
+      <button type="button" class="btn roll">🎲 Roll for a game</button>
+    </div>
+    <div class="verdict" aria-live="polite">
+      <p class="v-name">Tap roll and let the dice decide.</p>
+      <p class="v-meta meta"></p>
+      <p class="v-win"></p>
+      <p class="v-links"></p>
+    </div>
+    <ul class="shelf">
+    {% for g in shelf %}<li data-i="{{ loop.index0 }}"><span class="ico">{{ g.icon }}</span>{{ g.name }}</li>{% endfor %}
+    </ul>
+    <p class="meta picker-foot">Faded games don't fit tonight's player count or time. No player count listed means "check the box". Edit content/shelf/{{ key }}.json to add a game.</p>
+  </div>
+</section>
+{% endmacro %}
+
+{% macro signal_block() %}
 <section id="signal" class="block">
-  <header class="sec"><span class="idx">01</span><h2>Signal</h2></header>
+  <header class="sec"><span class="idx">{{ num['signal'] }}</span><h2>Signal</h2>{% if tcfg.video_feeds %}<p>Fresh headlines, plus the newest videos from channels worth watching.</p>{% endif %}</header>
   <div class="split">
     <div class="panel">
       <h3 class="label">Latest news</h3>
@@ -40,8 +84,9 @@
       <ul class="stream">
       {% for n in t.news %}<li><span class="dot"></span><a href="{{ n.url }}">{{ n.title }}</a> <span class="meta">{{ n.source }}{% if n.date %} · <time data-ago datetime="{{ n.date }}">{{ n.date }}</time>{% endif %}</span></li>{% endfor %}
       </ul>
-      {% else %}<p class="muted">No news yet. It appears after the first scheduled refresh.</p>{% endif %}
+      {% else %}<p class="muted">No news yet. It appears after the next scheduled refresh.</p>{% endif %}
     </div>
+    {% if tcfg.hn_query %}
     <div class="panel">
       <h3 class="label">Hacker News</h3>
       {% if t.hn %}
@@ -50,11 +95,42 @@
       </ul>
       {% else %}<p class="muted">No Hacker News stories in the last two weeks.</p>{% endif %}
     </div>
+    {% elif tcfg.video_feeds %}
+    <div class="panel">
+      <h3 class="label">Watch</h3>
+      {% if t.videos %}
+      {% set v0 = t.videos[0] %}
+      <a class="vid-hero" href="{{ v0.url }}">{% if v0.thumb %}<img src="{{ v0.thumb }}" alt="" loading="lazy">{% endif %}<span class="play">▶</span></a>
+      <p class="vid-title"><a href="{{ v0.url }}">{{ v0.title }}</a> <span class="meta">{{ v0.source }}{% if v0.date %} · <time data-ago datetime="{{ v0.date }}">{{ v0.date }}</time>{% endif %}</span></p>
+      <ul class="vids">
+      {% for v in t.videos[1:] %}<li><a href="{{ v.url }}">{% if v.thumb %}<img src="{{ v.thumb }}" alt="" loading="lazy">{% endif %}<span>{{ v.title }}<span class="meta">{{ v.source }}{% if v.date %} · <time data-ago datetime="{{ v.date }}">{{ v.date }}</time>{% endif %}</span></span></a></li>{% endfor %}
+      </ul>
+      {% else %}<p class="muted">Videos appear after the next scheduled refresh.</p>{% endif %}
+    </div>
+    {% endif %}
   </div>
 </section>
+{% endmacro %}
 
+{% macro trynext_block() %}
+<section id="trynext" class="block">
+  <header class="sec"><span class="idx">{{ num['trynext'] }}</span><h2>If you like… try…</h2><p>Games next door to ones we already love. A new set every Saturday.</p></header>
+  <div class="cards">
+  {% for x in trynext %}
+    <article class="card next">
+      <p class="like">If you like <b>{{ x.like }}</b></p>
+      <h3><a href="{{ x.url }}">{{ x.title }}</a></h3>
+      <p>{{ x.why }}</p>
+      <p class="meta mono">{{ x.players }} players{% if x.time %} · {{ x.time }}{% endif %}</p>
+    </article>
+  {% endfor %}
+  </div>
+</section>
+{% endmacro %}
+
+{% macro tools_block() %}
 <section id="tools" class="block">
-  <header class="sec"><span class="idx">02</span><h2>Tool radar</h2><p>Repos active in the last {{ cfg.LOOKBACK_DAYS }} days, ranked by stars gained{% if radar_since %} since {{ radar_since }}{% endif %}. <span class="tag fresh">new</span> means created in the last year.</p></header>
+  <header class="sec"><span class="idx">{{ num['tools'] }}</span><h2>Tool radar</h2><p>Repos active in the last {{ cfg.LOOKBACK_DAYS }} days, ranked by stars gained{% if radar_since %} since {{ radar_since }}{% endif %}. <span class="tag fresh">new</span> means created in the last year.</p></header>
   <div class="cards">
   {% for r in radar %}
     <article class="card tool">
@@ -65,10 +141,11 @@
   {% else %}<p class="muted">No repos collected yet.</p>{% endfor %}
   </div>
 </section>
+{% endmacro %}
 
-{% if has_sheet or quickref or resources %}
+{% macro reference_block() %}
 <section id="reference" class="block">
-  <header class="sec"><span class="idx">03</span><h2>Reference</h2></header>
+  <header class="sec"><span class="idx">{{ num['reference'] }}</span><h2>Reference</h2></header>
   {% if has_sheet %}
   <div class="panel glow">
     <h3 class="label">Cheat sheet</h3>
@@ -94,24 +171,30 @@
   </div>
   {% endif %}
 </section>
-{% endif %}
+{% endmacro %}
 
-{% if ideas or adjacent %}
+{% macro ideas_block() %}
 <section id="ideas" class="block">
-  <header class="sec"><span class="idx">04</span><h2>Explore</h2><p>Project ideas, roughly easiest first{% if ideas_total > ideas|length %} ({{ ideas|length }} of {{ ideas_total }}, a new set every Saturday){% endif %}. <button type="button" id="surprise" class="btn ghost small" hidden>↻ Surprise me</button></p></header>
+  {% if tcfg.kid %}
+  <header class="sec"><span class="idx">{{ num['ideas'] }}</span><h2>This week's projects</h2><p>Easiest first{% if ideas_total > ideas|length %} ({{ ideas|length }} of {{ ideas_total }}, a new set every Saturday){% endif %}. Each one fits in a short session. <button type="button" id="surprise" class="btn ghost small" hidden>↻ Pick one for us</button></p></header>
+  {% else %}
+  <header class="sec"><span class="idx">{{ num['ideas'] }}</span><h2>Explore</h2><p>Project ideas, roughly easiest first{% if ideas_total > ideas|length %} ({{ ideas|length }} of {{ ideas_total }}, a new set every Saturday){% endif %}. <button type="button" id="surprise" class="btn ghost small" hidden>↻ Surprise me</button></p></header>
+  {% endif %}
   {% if ideas %}
   <div class="cards">
   {% for i in ideas %}
     <article class="card idea" id="idea-{{ loop.index }}">
       <h3>{{ i.title }}</h3>
       <p>{{ i.desc }}</p>
-      <p class="meta"><span class="tag lvl-{{ i.level|lower }}">{{ i.level }}</span> {{ i.time }} · needs: {{ i.needs }}</p>
+      {% if i.blocks %}<p class="blocks">{% for b in i.blocks %}<span class="blk blk-{{ b.c }}">{{ b.t }}</span>{% endfor %}</p>{% endif %}
+      {% if i.tip %}<p class="grownup"><b>Grown-up tip:</b> {{ i.tip }}</p>{% endif %}
+      <p class="meta"><span class="tag lvl-{{ i.level|lower }}">{{ i.level }}</span> {{ i.time }}{% if i.needs %} · needs: {{ i.needs }}{% endif %}{% if i.url %} · <a href="{{ i.url }}">step-by-step</a>{% endif %}</p>
     </article>
   {% endfor %}
   </div>
   {% endif %}
   {% if adjacent %}
-  <h3 id="explore" class="label spaced">🐇 Rabbit holes: next door to {{ tcfg.short }}</h3>
+  <h3 id="explore" class="label spaced">🐇 {% if tcfg.kid %}When you're ready for more{% else %}Rabbit holes: next door to {{ tcfg.short }}{% endif %}</h3>
   <div class="cards">
   {% for a in adjacent %}
     <article class="card hole">
@@ -123,5 +206,15 @@
   </div>
   {% endif %}
 </section>
+{% endmacro %}
+
+{% for id, _ in order %}
+{% if id == 'tonight' %}{{ tonight_block() }}
+{% elif id == 'signal' %}{{ signal_block() }}
+{% elif id == 'trynext' %}{{ trynext_block() }}
+{% elif id == 'tools' %}{{ tools_block() }}
+{% elif id == 'reference' %}{{ reference_block() }}
+{% elif id == 'ideas' %}{{ ideas_block() }}
 {% endif %}
+{% endfor %}
 {% endblock %}
