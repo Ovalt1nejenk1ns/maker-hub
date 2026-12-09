@@ -1,0 +1,44 @@
+[
+ {
+  "title": "Test your controller in the browser",
+  "level": "Beginner",
+  "time": "15 minutes",
+  "needs": "DualSense, USB-C cable, Chrome or Edge",
+  "desc": "Plug the DualSense into your PC and open the DualSense tester to watch every button, stick and trigger value live. Good for spotting stick drift."
+ },
+ {
+  "title": "Set up the Family app",
+  "level": "Beginner",
+  "time": "30 minutes",
+  "needs": "Your phone, the PlayStation Family app",
+  "desc": "Create a child account, set daily playtime limits and an age restriction, then approve extra-time requests from your phone."
+ },
+ {
+  "title": "Print a controller stand",
+  "level": "Beginner",
+  "time": "1 evening",
+  "needs": "Bambu P1S, PLA",
+  "desc": "Find a DualSense stand or wall mount on Printables or MakerWorld, print it in two colors with the AMS, and give the controllers a home."
+ },
+ {
+  "title": "Light bar mood lamp",
+  "level": "Beginner",
+  "time": "1 evening",
+  "needs": "Python, pydualsense, USB-C cable",
+  "desc": "Set the DualSense light bar from Python: green when it's sunny, blue when it's raining, using the same weather API as your weather alert system."
+ },
+ {
+  "title": "Print-done rumble",
+  "level": "Intermediate",
+  "time": "1 weekend",
+  "needs": "Python, pydualsense, Bambu MQTT",
+  "desc": "Make the controller rumble when the P1S finishes a print, so you know without walking to the printer."
+ },
+ {
+  "title": "Drive a robot with a DualSense",
+  "level": "Intermediate",
+  "time": "1 weekend",
+  "needs": "ESP32, Bluepad32, motor driver",
+  "desc": "Pair the DualSense to an ESP32 with Bluepad32 (hold PS + Create to pair) and map the sticks to motor speed for a couch-controlled robot."
+ }
+]

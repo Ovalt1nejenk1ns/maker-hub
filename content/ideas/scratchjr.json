@@ -1,0 +1,390 @@
+[
+ {
+  "title": "Say hello",
+  "level": "Beginner",
+  "time": "10 minutes",
+  "blocks": [
+   {
+    "t": "Start on Green Flag",
+    "c": "trig"
+   },
+   {
+    "t": "Say",
+    "c": "look"
+   }
+  ],
+  "desc": "Pick a character, snap Start on Green Flag to a Say block and type your child's name in the bubble. Tap the green flag and watch it talk.",
+  "tip": "Let them pick the character and the words. You can do the typing if spelling slows things down."
+ },
+ {
+  "title": "Drive across the city",
+  "level": "Beginner",
+  "time": "15 minutes",
+  "blocks": [
+   {
+    "t": "Start on Green Flag",
+    "c": "trig"
+   },
+   {
+    "t": "Move Right",
+    "c": "mot"
+   },
+   {
+    "t": "End",
+    "c": "end"
+   }
+  ],
+  "url": "https://www.scratchjr.org/teach/activities/drive-across-the-city",
+  "desc": "Choose the city background and a car, then use Move Right to drive it across the screen. Change the number to make it go farther.",
+  "tip": "Ask how many steps it takes to reach the edge, then test the guess. It's sneaky math practice."
+ },
+ {
+  "title": "Spin around",
+  "level": "Beginner",
+  "time": "10 minutes",
+  "blocks": [
+   {
+    "t": "Start on Tap",
+    "c": "trig"
+   },
+   {
+    "t": "Turn Right",
+    "c": "mot"
+   }
+  ],
+  "desc": "Make a character spin when you tap it. Turn Right 12 is one full circle, so try 6 for half a turn and 24 for two.",
+  "tip": "Have them stand up and spin the same amount before running it."
+ },
+ {
+  "title": "Tap the farm animals",
+  "level": "Beginner",
+  "time": "15 minutes",
+  "blocks": [
+   {
+    "t": "Start on Tap",
+    "c": "trig"
+   },
+   {
+    "t": "Play Recorded Sound",
+    "c": "snd"
+   }
+  ],
+  "desc": "Add a farm background and a few animals. Record your child making each animal's sound, then give each animal a Start on Tap script that plays it.",
+  "tip": "Recording their own voice is usually the moment it clicks. Expect giggles and a lot of re-recording."
+ },
+ {
+  "title": "Hop like a bunny",
+  "level": "Beginner",
+  "time": "15 minutes",
+  "blocks": [
+   {
+    "t": "Start on Green Flag",
+    "c": "trig"
+   },
+   {
+    "t": "Repeat",
+    "c": "ctl"
+   },
+   {
+    "t": "Hop",
+    "c": "mot"
+   }
+  ],
+  "desc": "Put a Hop block inside a Repeat block and set it to 5. Then make the bunny hop and move right at the same time.",
+  "tip": "Count the hops out loud together, then change the Repeat number and predict what happens."
+ },
+ {
+  "title": "Hide and seek",
+  "level": "Beginner",
+  "time": "15 minutes",
+  "blocks": [
+   {
+    "t": "Start on Tap",
+    "c": "trig"
+   },
+   {
+    "t": "Hide",
+    "c": "look"
+   },
+   {
+    "t": "Wait",
+    "c": "ctl"
+   },
+   {
+    "t": "Show",
+    "c": "look"
+   }
+  ],
+  "desc": "Tap a character to make it hide, wait, then pop back. Wait counts tenths of a second, so Wait 20 is two seconds.",
+  "tip": "Let them set the wait time and count along with it."
+ },
+ {
+  "title": "Sunset",
+  "level": "Beginner",
+  "time": "20 minutes",
+  "blocks": [
+   {
+    "t": "Start on Green Flag",
+    "c": "trig"
+   },
+   {
+    "t": "Move Down",
+    "c": "mot"
+   },
+   {
+    "t": "Hide",
+    "c": "look"
+   }
+  ],
+  "url": "https://www.scratchjr.org/teach/activities/sunset",
+  "desc": "Draw or pick a sun, then make it sink down the sky and fade away with Hide.",
+  "tip": "Slow it down with Set Speed so it looks like a real sunset."
+ },
+ {
+  "title": "Put your face on it",
+  "level": "Beginner",
+  "time": "20 minutes",
+  "blocks": [
+   {
+    "t": "Start on Green Flag",
+    "c": "trig"
+   },
+   {
+    "t": "Say",
+    "c": "look"
+   },
+   {
+    "t": "Grow",
+    "c": "look"
+   }
+  ],
+  "desc": "Open a character in the Paint Editor and use the camera tool to put your child's face on it. Then make it introduce itself and grow.",
+  "tip": "Photos stay in the project on your device unless you share it."
+ },
+ {
+  "title": "Grow a giant",
+  "level": "Beginner",
+  "time": "15 minutes",
+  "blocks": [
+   {
+    "t": "Start on Tap",
+    "c": "trig"
+   },
+   {
+    "t": "Repeat",
+    "c": "ctl"
+   },
+   {
+    "t": "Grow",
+    "c": "look"
+   },
+   {
+    "t": "Reset Size",
+    "c": "look"
+   }
+  ],
+  "desc": "Tap a character to make it grow and grow inside a Repeat, then shrink back with Reset Size.",
+  "tip": "Ask them to guess how many grows it takes to fill the screen."
+ },
+ {
+  "title": "Run a race",
+  "level": "Beginner",
+  "time": "20 minutes",
+  "blocks": [
+   {
+    "t": "Start on Green Flag",
+    "c": "trig"
+   },
+   {
+    "t": "Set Speed",
+    "c": "ctl"
+   },
+   {
+    "t": "Move Right",
+    "c": "mot"
+   }
+  ],
+  "url": "https://www.scratchjr.org/teach/activities/run-a-race",
+  "desc": "Put two characters at the starting line and give them different speeds with Set Speed. Who wins?",
+  "tip": "Have them pick a winner before tapping the flag, then swap speeds and race again."
+ },
+ {
+  "title": "Bump!",
+  "level": "Intermediate",
+  "time": "20 minutes",
+  "blocks": [
+   {
+    "t": "Start on Green Flag",
+    "c": "trig"
+   },
+   {
+    "t": "Move Right",
+    "c": "mot"
+   },
+   {
+    "t": "Start on Bump",
+    "c": "trig"
+   },
+   {
+    "t": "Say",
+    "c": "look"
+   }
+  ],
+  "desc": "Make one character walk into another. Give the second one a Start on Bump script that says Ouch! and hops away.",
+  "tip": "Let them invent what happens on the bump. The sillier the better."
+ },
+ {
+  "title": "Moonrise after sunset",
+  "level": "Intermediate",
+  "time": "25 minutes",
+  "blocks": [
+   {
+    "t": "Go to Page",
+    "c": "end"
+   },
+   {
+    "t": "Start on Green Flag",
+    "c": "trig"
+   },
+   {
+    "t": "Move Up",
+    "c": "mot"
+   }
+  ],
+  "url": "https://www.scratchjr.org/teach/activities/moonrise-after-sunset",
+  "desc": "Finish the Sunset project with Go to Page, then on page two make a moon rise into a night sky.",
+  "tip": "A project can have up to four pages, so this is the start of a short story."
+ },
+ {
+  "title": "Dribble a basketball",
+  "level": "Intermediate",
+  "time": "25 minutes",
+  "blocks": [
+   {
+    "t": "Start on Green Flag",
+    "c": "trig"
+   },
+   {
+    "t": "Repeat",
+    "c": "ctl"
+   },
+   {
+    "t": "Move Down",
+    "c": "mot"
+   },
+   {
+    "t": "Move Up",
+    "c": "mot"
+   }
+  ],
+  "url": "https://www.scratchjr.org/teach/activities/dribble-a-basketball",
+  "desc": "Use Repeat with Move Down and Move Up to bounce a ball next to a player.",
+  "tip": "Ask how to make the ball bounce faster: change the speed, or move fewer squares."
+ },
+ {
+  "title": "Dance party",
+  "level": "Intermediate",
+  "time": "25 minutes",
+  "blocks": [
+   {
+    "t": "Start on Green Flag",
+    "c": "trig"
+   },
+   {
+    "t": "Hop",
+    "c": "mot"
+   },
+   {
+    "t": "Turn Right",
+    "c": "mot"
+   },
+   {
+    "t": "Play Recorded Sound",
+    "c": "snd"
+   },
+   {
+    "t": "Repeat Forever",
+    "c": "end"
+   }
+  ],
+  "url": "https://www.scratchjr.org/teach/activities/dance-party",
+  "desc": "Give two or three characters their own dance moves and loop them forever with music you record together.",
+  "tip": "Ask them to make up a dance move, then work out together which blocks it needs."
+ },
+ {
+  "title": "Meet and greet",
+  "level": "Intermediate",
+  "time": "25 minutes",
+  "blocks": [
+   {
+    "t": "Start on Green Flag",
+    "c": "trig"
+   },
+   {
+    "t": "Say",
+    "c": "look"
+   },
+   {
+    "t": "Send Message",
+    "c": "trig"
+   },
+   {
+    "t": "Start on Message",
+    "c": "trig"
+   }
+  ],
+  "url": "https://www.scratchjr.org/teach/activities/meet-and-greet",
+  "desc": "One character says hello and sends a message, and the other character starts its reply when the message arrives.",
+  "tip": "Act it out first: one of you is the sender, the other waits for the envelope."
+ },
+ {
+  "title": "Rocket countdown",
+  "level": "Intermediate",
+  "time": "25 minutes",
+  "blocks": [
+   {
+    "t": "Start on Green Flag",
+    "c": "trig"
+   },
+   {
+    "t": "Play Recorded Sound",
+    "c": "snd"
+   },
+   {
+    "t": "Wait",
+    "c": "ctl"
+   },
+   {
+    "t": "Set Speed",
+    "c": "ctl"
+   },
+   {
+    "t": "Move Up",
+    "c": "mot"
+   }
+  ],
+  "desc": "Record your child counting 3, 2, 1, blast off, then wait and launch a rocket off the top of the screen at top speed.",
+  "tip": "Try different Wait numbers until the launch lines up with the 'blast off'."
+ },
+ {
+  "title": "Three-page story",
+  "level": "Intermediate",
+  "time": "30 minutes",
+  "blocks": [
+   {
+    "t": "Start on Green Flag",
+    "c": "trig"
+   },
+   {
+    "t": "Say",
+    "c": "look"
+   },
+   {
+    "t": "Go to Page",
+    "c": "end"
+   }
+  ],
+  "desc": "Tell a beginning, middle and end on three pages. Each page ends with Go to Page to turn to the next.",
+  "tip": "Sketch the three scenes on paper first. Then let them be the director while you help with blocks."
+ }
+]
