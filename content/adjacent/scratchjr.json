@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Scratch",
+  "why": "The next step after ScratchJr, made by the same MIT group, for ages 8 to 16. It runs in a web browser.",
+  "url": "https://scratch.mit.edu/",
+  "how": "Try it together in a browser"
+ },
+ {
+  "title": "Seymour Papert",
+  "why": "The MIT mathematician who believed kids learn best by building things, and whose ideas led to Logo and Scratch.",
+  "url": "https://en.wikipedia.org/wiki/Seymour_Papert",
+  "how": "Short read for you"
+ },
+ {
+  "title": "Turtle graphics",
+  "why": "The 1960s 'turtle' that kids steered with code is the grandparent of ScratchJr's motion blocks.",
+  "url": "https://en.wikipedia.org/wiki/Turtle_graphics",
+  "how": "Short read for you"
+ },
+ {
+  "title": "Coding as Another Language",
+  "why": "ScratchJr's official curriculum treats coding like learning to read and write.",
+  "url": "https://sites.bc.edu/codingasanotherlanguage/",
+  "how": "Browse the lessons"
+ },
+ {
+  "title": "ScratchJr Connect",
+  "why": "A free, curated library of ScratchJr lessons and projects shared by teachers.",
+  "url": "https://connect.scratchjr.org/",
+  "how": "Find a project to remix"
+ }
+]
