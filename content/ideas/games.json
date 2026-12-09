@@ -1,0 +1,191 @@
+[
+ {
+  "title": "Teach a 6-year-old Flip 7",
+  "level": "Beginner",
+  "time": "1 evening",
+  "needs": "Flip 7, a pencil",
+  "desc": "Play open-handed with the number cards only, then add the modifier and action cards once the bust rule clicks."
+ },
+ {
+  "title": "Game night bracket",
+  "level": "Beginner",
+  "time": "1 evening",
+  "needs": "Paper, 4 games from the shelf",
+  "desc": "Run a family tournament: four games, points for each finish, a printed bracket on the fridge and a winner's crown."
+ },
+ {
+  "title": "Score-night stats in pandas",
+  "level": "Beginner",
+  "time": "1 evening",
+  "needs": "Your league CSVs, pandas",
+  "desc": "Load every Phase 10 and Skip-Bo CSV into one DataFrame and find who wins most, average hands per game and the hardest phase."
+ },
+ {
+  "title": "Shuffle test",
+  "level": "Beginner",
+  "time": "1 evening",
+  "needs": "A deck of cards, Python",
+  "desc": "Record the card order after 1, 3 and 7 riffles and measure how many cards stay next to their old neighbors."
+ },
+ {
+  "title": "Card holder for small hands",
+  "level": "Beginner",
+  "time": "1 weekend",
+  "needs": "3D printer",
+  "desc": "Print a slotted card holder so younger players can see a 13-card Five Crowns hand without dropping it."
+ },
+ {
+  "title": "Five Crowns league",
+  "level": "Intermediate",
+  "time": "1 weekend",
+  "needs": "The Phase 10 League repo as a template",
+  "desc": "Give Five Crowns the same treatment as Phase 10 and Skip-Bo: CSV export plus a Python builder for results pages."
+ },
+ {
+  "title": "Phase 10 odds simulator",
+  "level": "Intermediate",
+  "time": "1 weekend",
+  "needs": "Python, random, collections.Counter",
+  "desc": "Deal a million 10-card hands and estimate how often each phase is complete on the deal, before any draws."
+ },
+ {
+  "title": "Scorekeeper hub page",
+  "level": "Intermediate",
+  "time": "1 evening",
+  "needs": "HTML, your three apps",
+  "desc": "One home screen icon that opens a launcher for all three scorekeepers, with each game's current leader pulled from localStorage."
+ },
+ {
+  "title": "Print-and-play night",
+  "level": "Beginner",
+  "time": "1 evening",
+  "needs": "Printer, card sleeves, scissors",
+  "desc": "Print a free print-and-play game, sleeve the cards with old playing cards behind them, and try it before buying anything."
+ },
+ {
+  "title": "Custom box insert",
+  "level": "Beginner",
+  "time": "1 weekend",
+  "needs": "Foam core and glue, or a 3D printer",
+  "desc": "Measure a game box and build trays so setup takes two minutes instead of ten."
+ },
+ {
+  "title": "Design an 18-card microgame",
+  "level": "Intermediate",
+  "time": "2 weekends",
+  "needs": "Index cards, pencil",
+  "desc": "Limit yourself to 18 cards. Playtest with blank cards first and change one rule at a time."
+ },
+ {
+  "title": "Score tracker web page",
+  "level": "Beginner",
+  "time": "1 weekend",
+  "needs": "HTML, a little JavaScript or Python",
+  "desc": "Build a simple score pad for a favourite game that adds up totals and remembers past games."
+ },
+ {
+  "title": "Dice probability explorer",
+  "level": "Beginner",
+  "time": "1 evening",
+  "needs": "Python, collections.Counter",
+  "desc": "Simulate thousands of rolls to see why 7 is the most common total of two dice, then test the odds in a game you own."
+ },
+ {
+  "title": "Design a roll-and-write",
+  "level": "Beginner",
+  "time": "1 weekend",
+  "needs": "Paper, dice, pencils",
+  "desc": "Design a game that fits on one sheet and plays with two dice. Test it at the next game night."
+ },
+ {
+  "title": "Where do you land in Monopoly?",
+  "level": "Intermediate",
+  "time": "1 evening",
+  "needs": "Python, random",
+  "desc": "Simulate a million turns and find which squares get landed on most. Jail changes everything."
+ },
+ {
+  "title": "House rules booklet",
+  "level": "Beginner",
+  "time": "1 evening",
+  "needs": "A word processor",
+  "desc": "Write down the house rules your group actually uses and print them as a small booklet."
+ },
+ {
+  "title": "Game night log",
+  "level": "Beginner",
+  "time": "1 evening",
+  "needs": "A spreadsheet",
+  "desc": "Record who played what and who won. After a few months, chart the standings."
+ },
+ {
+  "title": "Dice tower",
+  "level": "Intermediate",
+  "time": "1 weekend",
+  "needs": "Thin plywood or a 3D printer",
+  "desc": "Build a tower with baffles inside that tumbles the dice into a tray."
+ },
+ {
+  "title": "Redesign a player aid",
+  "level": "Beginner",
+  "time": "1 evening",
+  "needs": "Any layout tool",
+  "desc": "Take the game your group finds hardest to remember and fit a turn summary on one card."
+ },
+ {
+  "title": "Write a solo variant",
+  "level": "Intermediate",
+  "time": "1 weekend",
+  "needs": "A game you own, index cards",
+  "desc": "Invent an automatic opponent driven by a small deck of cards, and play against it."
+ },
+ {
+  "title": "Unbeatable noughts and crosses",
+  "level": "Intermediate",
+  "time": "1 evening",
+  "needs": "Python",
+  "desc": "Write a minimax player that never loses, then make it explain each move."
+ },
+ {
+  "title": "Custom meeples",
+  "level": "Beginner",
+  "time": "1 weekend",
+  "needs": "3D printer or a scroll saw",
+  "desc": "Replace the plain pieces in a favourite game with ones that fit its theme."
+ },
+ {
+  "title": "Card game from a spreadsheet",
+  "level": "Intermediate",
+  "time": "1 weekend",
+  "needs": "Python, Pillow",
+  "desc": "Generate a deck of printable cards from a spreadsheet, so rebalancing takes one edit."
+ },
+ {
+  "title": "Five-minute teach",
+  "level": "Beginner",
+  "time": "1 evening",
+  "needs": "A game you know well",
+  "desc": "Write and rehearse a script that teaches a game in five minutes. Harder than it sounds."
+ },
+ {
+  "title": "Make an ancient game",
+  "level": "Intermediate",
+  "time": "1 weekend",
+  "needs": "Wood, or card and paint",
+  "desc": "Build a board for the Royal Game of Ur or Hnefatafl and learn the reconstructed rules."
+ },
+ {
+  "title": "Campaign journal",
+  "level": "Beginner",
+  "time": "Ongoing",
+  "needs": "A notebook",
+  "desc": "Keep an in-character diary of a campaign or legacy game. It is fun to read back a year later."
+ },
+ {
+  "title": "Connect Four bot",
+  "level": "Advanced",
+  "time": "2 weekends",
+  "needs": "Python",
+  "desc": "Write a player that looks several moves ahead with alpha-beta pruning, and try to beat it."
+ }
+]

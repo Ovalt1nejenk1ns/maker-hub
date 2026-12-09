@@ -1,0 +1,149 @@
+[
+ {
+  "name": "Flip 7",
+  "icon": "7️⃣",
+  "players": [
+   3,
+   18
+  ],
+  "age": "8+",
+  "length": "quick",
+  "minutes": "about 20 min",
+  "vibe": "Push your luck",
+  "win": "First to 200 points. Seven different numbers in one round = +15 bonus, but a duplicate busts you.",
+  "sheet": "flip-7"
+ },
+ {
+  "name": "Uno",
+  "icon": "🔴",
+  "players": [
+   2,
+   10
+  ],
+  "age": "7+",
+  "length": "quick",
+  "vibe": "Classic chaos",
+  "win": "Empty your hand first. First to 500 points takes the game.",
+  "sheet": "uno"
+ },
+ {
+  "name": "DOS",
+  "icon": "2️⃣",
+  "players": [
+   2,
+   4
+  ],
+  "age": "7+",
+  "length": "quick",
+  "vibe": "Uno's math cousin",
+  "win": "Match a center card's number with one card, or two cards that add up to it."
+ },
+ {
+  "name": "Karma",
+  "icon": "☯️",
+  "players": [
+   2,
+   6
+  ],
+  "age": "8+",
+  "length": "quick",
+  "vibe": "Shedding",
+  "win": "Get rid of every card before anyone else."
+ },
+ {
+  "name": "Skip-Bo",
+  "icon": "🏁",
+  "players": [
+   2,
+   6
+  ],
+  "age": "7+",
+  "length": "medium",
+  "vibe": "Race to empty your stock",
+  "win": "Empty your stock pile first. House league: first to 500.",
+  "sheet": "skip-bo",
+  "app": "https://ovalt1nejenk1ns.github.io/skipbo-league/"
+ },
+ {
+  "name": "Five Crowns",
+  "icon": "👑",
+  "players": [
+   1,
+   7
+  ],
+  "age": "8+",
+  "length": "medium",
+  "minutes": "about 45 min",
+  "vibe": "Rummy with a twist",
+  "win": "Lowest score after 11 rounds. The wild rank changes every round.",
+  "sheet": "five-crowns",
+  "app": "https://ovalt1nejenk1ns.github.io/5CrownsScorekeeper/"
+ },
+ {
+  "name": "Wordspiel",
+  "icon": "🔤",
+  "players": [
+   2,
+   6
+  ],
+  "age": "8+",
+  "length": "medium",
+  "minutes": "about 45 min",
+  "vibe": "Word game with a timer",
+  "win": "Word-building card game played against a digital timer."
+ },
+ {
+  "name": "Splendor Duel",
+  "icon": "💎",
+  "players": [
+   2,
+   2
+  ],
+  "age": "10+",
+  "length": "medium",
+  "minutes": "about 30 min",
+  "vibe": "Head-to-head gem engine",
+  "win": "20 prestige points, 10 crowns, or 10 points in one color.",
+  "sheet": "splendor-duel"
+ },
+ {
+  "name": "Phase 10",
+  "icon": "🔟",
+  "players": [
+   2,
+   6
+  ],
+  "age": "7+",
+  "length": "long",
+  "vibe": "Sets and runs, ten phases",
+  "win": "First to finish Phase 10. Ties go to the lower score.",
+  "sheet": "phase-10",
+  "app": "https://ovalt1nejenk1ns.github.io/phase10-league/"
+ },
+ {
+  "name": "Canasta",
+  "icon": "🃏",
+  "players": [
+   2,
+   6
+  ],
+  "length": "long",
+  "vibe": "Partnership melding",
+  "win": "Classic Hoyle: first side to 5,000. Four players play as two teams.",
+  "sheet": "canasta"
+ },
+ {
+  "name": "Bold",
+  "icon": "⚡",
+  "players": null,
+  "length": "any",
+  "vibe": "On our shelf"
+ },
+ {
+  "name": "Clubs Trump",
+  "icon": "♣️",
+  "players": null,
+  "length": "any",
+  "vibe": "Family favorite"
+ }
+]

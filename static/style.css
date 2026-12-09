@@ -255,3 +255,58 @@ footer{display:flex;justify-content:center;align-items:center;gap:10px;color:var
 .app{display:flex;flex-direction:column;border-color:color-mix(in srgb,var(--tc) 35%,transparent)}
 .app h3 .ico{filter:drop-shadow(0 0 10px var(--tc))}
 .app-links{margin-top:auto!important;padding-top:6px;display:flex;gap:8px}.app-links .btn.small{margin-left:0}
+
+/* ---- Game night picker (topic pages with content/shelf/<topic>.json) ---- */
+.picker{display:grid;gap:16px}
+.picker-controls{display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px 22px}
+.picker .ctl .label{display:block;margin-bottom:6px}
+.stepper{display:inline-flex;align-items:center;border:1px solid var(--line-hi);border-radius:10px;overflow:hidden}
+.stepper output{min-width:2.4em;text-align:center;font:600 1.15rem var(--mono);color:var(--tc)}
+.step{background:rgba(255,255,255,.04);color:var(--text);border:0;width:38px;height:36px;font-size:1.2rem;cursor:pointer}
+.step:hover{background:color-mix(in srgb,var(--tc) 18%,transparent)}
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px}
+.seg button{background:transparent;color:var(--soft);border:1px solid var(--line);border-radius:8px;padding:7px 11px;font:.82rem var(--mono);cursor:pointer}
+.seg button.on,.seg button:hover{color:var(--text);border-color:var(--tc);background:color-mix(in srgb,var(--tc) 12%,transparent)}
+.btn.roll{font-size:1rem;padding:10px 18px}
+.btn.roll.rolling{animation:shake .25s infinite}
+@keyframes shake{25%{transform:rotate(-2deg)}75%{transform:rotate(2deg)}}
+.verdict{border:1px dashed color-mix(in srgb,var(--tc) 40%,transparent);border-radius:12px;padding:14px 18px;min-height:96px}
+.verdict p{margin:2px 0}
+.v-name{font-size:1.6rem;font-weight:700;letter-spacing:-.01em}
+.verdict.done .v-name{color:var(--tc);text-shadow:0 0 22px color-mix(in srgb,var(--tc) 60%,transparent);animation:pop .35s both}
+@keyframes pop{from{transform:scale(.9);opacity:.3}}
+.v-win{color:var(--soft)}
+.v-links a{color:var(--tc);margin-right:14px;font:.85rem var(--mono)}
+.shelf{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.shelf li{padding:5px 10px;border:1px solid var(--line);border-radius:999px;font-size:.85rem;color:var(--soft);transition:all .2s}
+.shelf li .ico{margin-right:6px}
+.shelf li.out{opacity:.3}
+.shelf li.hit{color:var(--text);border-color:var(--tc);box-shadow:0 0 16px -4px var(--tc)}
+.picker-foot{margin:0}
+
+/* ---- Video panel ---- */
+.vid-hero{position:relative;display:block;border-radius:10px;overflow:hidden;aspect-ratio:16/9;background:#000;border:1px solid var(--line)}
+.vid-hero img{width:100%;height:100%;object-fit:cover;opacity:.85;transition:opacity .2s,transform .3s}
+.vid-hero:hover img{opacity:1;transform:scale(1.03)}
+.vid-hero .play{position:absolute;inset:auto auto 10px 10px;background:var(--tc);color:#03050a;border-radius:999px;padding:4px 12px;font-weight:700}
+.vid-title{margin:10px 0 6px;font-weight:600;line-height:1.35}
+.vids{list-style:none;margin:0;padding:0}
+.vids li{border-top:1px solid var(--line);padding:8px 0}
+.vids a{display:grid;grid-template-columns:96px 1fr;gap:10px;align-items:start;font-size:.9rem;line-height:1.3}
+.vids img{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+
+/* ---- If you like... try... ---- */
+.next .like{font:.72rem var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 4px}
+.next .like b{color:var(--tc);font-weight:600}
+.next h3 a{color:var(--text)}.next h3 a:hover{color:var(--tc)}
+
+/* ---- ScratchJr: block chips in the app's own colors, friendlier cards ---- */
+.blocks{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0!important}
+.blk{font:600 .72rem var(--sans);padding:3px 9px;border-radius:7px 7px 7px 2px;color:#111}
+.blk-trig{background:#ffd447}.blk-mot{background:#4fa8ff}.blk-look{background:#b98cff}
+.blk-snd{background:#5fd97a}.blk-ctl{background:#ffa53d}.blk-end{background:#ff6b6b}
+.grownup{font-size:.86rem!important;color:var(--soft);border-left:2px solid var(--tc);padding-left:10px}
+.grownup b{color:var(--tc)}
+.idea .meta a{color:var(--tc)}
+body.kid .card.idea{border-radius:18px}
+body.kid .card.idea h3{font-size:1.12rem}

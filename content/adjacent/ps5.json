@@ -1,0 +1,32 @@
+[
+ {
+  "title": "How the PS5 came to be",
+  "why": "The design, the custom SSD and the launch-year shortages.",
+  "url": "https://en.wikipedia.org/wiki/PlayStation_5",
+  "how": "Medium read"
+ },
+ {
+  "title": "Ken Kutaragi",
+  "why": "The Sony engineer who pushed the company into games and is called the father of the PlayStation.",
+  "url": "https://en.wikipedia.org/wiki/Ken_Kutaragi",
+  "how": "Short read"
+ },
+ {
+  "title": "The first PlayStation",
+  "why": "It started as a CD add-on for Nintendo's Super NES before the deal fell apart.",
+  "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+  "how": "Medium read"
+ },
+ {
+  "title": "Haptics",
+  "why": "The science behind the DualSense's rumble you can feel as rain or footsteps.",
+  "url": "https://en.wikipedia.org/wiki/Haptic_technology",
+  "how": "Short read"
+ },
+ {
+  "title": "DualShock to DualSense",
+  "why": "Every PlayStation controller from 1997's DualShock to today's DualSense.",
+  "url": "https://en.wikipedia.org/wiki/DualShock",
+  "how": "Short read"
+ }
+]

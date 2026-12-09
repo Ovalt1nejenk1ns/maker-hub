@@ -129,6 +129,7 @@ def main():
     feed = json.loads((ROOT / "data/feed.json").read_text(encoding="utf-8"))
     for key in config.TOPICS:               # a topic added since the last refresh: empty until collect.py runs
         feed["topics"].setdefault(key, {"repos": [], "hn": [], "news": []})
+        feed["topics"][key].setdefault("videos", [])
     hist = defaultdict(lambda: defaultdict(list))  # topic -> repo -> [(date, stars)]
     hp = ROOT / "data/history.csv"
     if hp.exists():
@@ -160,6 +161,8 @@ def main():
         apps = load_json(f"content/apps/{key}.json", [])            # my own apps for this topic
         app_counts[key] = len(apps)
         holes_pool = load_json(f"content/adjacent/{key}.json", [])
+        shelf = load_json(f"content/shelf/{key}.json", [])           # games I own -> "what should we play?" picker
+        trynext = this_week(load_json(f"content/trynext/{key}.json", []), n=6)   # "if you like X, try Y"
         ideas = sorted(this_week(ideas_pool), key=lambda i: LEVELS.get(i["level"], 1))
         adjacent = this_week(holes_pool)
         sheet_html, sheet_toc = md_toc(f"content/cheatsheets/{key}.md")
@@ -176,6 +179,7 @@ def main():
                resources=resources, has_sheet=has_sheet, quickref=quickref, apps=apps,
                quickref_toc=quickref_toc, sheet_toc=sheet_toc, radar=radar, radar_since=radar_since,
                ideas=ideas, adjacent=adjacent, ideas_total=len(ideas_pool),
+               shelf=shelf, trynext=trynext,
                holes_total=len(holes_pool), **{**common, "page_tips": tips or site_tips})
         if has_sheet:
             render("cheatsheet.html", f"{key}/cheatsheet/index.html", "../../",
@@ -192,6 +196,12 @@ def main():
             add(f'{r["name"]}: {r.get("desc") or ""}'.rstrip(": "), r["url"], "Repo", key)
         for s in t.get("hn", []):
             add(s["title"], s["url"], "Hacker News", key)
+        for v in t.get("videos", []):
+            add(v["title"], v["url"], "Video", key)
+        for g in shelf:
+            add(f'{g["name"]}: {g.get("win") or g.get("vibe", "")}'.rstrip(": "), f"{key}/index.html#tonight", "On my shelf", key)
+        for x in load_json(f"content/trynext/{key}.json", []):
+            add(f'{x["title"]}: {x["why"]}', x["url"], "Try next", key)
         for g in resources:
             for r in g["items"]:
                 add(f'{r["title"]}: {r.get("note", "")}'.rstrip(": "), r["url"], "Resource", key)
@@ -212,6 +222,8 @@ def main():
 
     dash = {}
     for key, cfg in config.TOPICS.items():
+        if not cfg.get("github_queries"):          # no repo radar for this topic, so nothing to chart
+            continue
         repos = feed["topics"][key]["repos"]
         langs = Counter(r["language"] for r in repos if r["language"] != "—")
         # repos with >=2 snapshots can be drawn as a trend line

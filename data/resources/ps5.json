@@ -1,0 +1,102 @@
+[
+ {
+  "group": "News",
+  "items": [
+   {
+    "title": "PlayStation Blog",
+    "url": "https://blog.playstation.com/",
+    "note": "Official announcements, release dates and the monthly PS Plus lineup."
+   },
+   {
+    "title": "Push Square",
+    "url": "https://www.pushsquare.com/",
+    "note": "PlayStation news, reviews and guides."
+   },
+   {
+    "title": "PlayStation LifeStyle",
+    "url": "https://www.playstationlifestyle.net/",
+    "note": "News, deals and the weekly PlayStation Store update."
+   },
+   {
+    "title": "What's new on PS Plus",
+    "url": "https://www.playstation.com/en-us/ps-plus/whats-new/",
+    "note": "This month's PS Plus games, trials and discounts."
+   }
+  ]
+ },
+ {
+  "group": "For the family",
+  "items": [
+   {
+    "title": "PlayStation Family app",
+    "url": "https://www.playstation.com/en-us/ps-family-app/",
+    "note": "Daily playtime limits, age restrictions and spending limits from your phone."
+   },
+   {
+    "title": "Set up a family account",
+    "url": "https://www.playstation.com/en-us/support/account/playstation-family-account-set-up/",
+    "note": "Child accounts for the kids, managed by you."
+   },
+   {
+    "title": "Parental controls on PS5",
+    "url": "https://www.playstation.com/en-us/support/account/ps5-parental-controls-spending-limits/",
+    "note": "Step-by-step console settings."
+   },
+   {
+    "title": "Best PS4 & PS5 games for kids and families",
+    "url": "https://www.playstation.com/en-us/editorial/great-ps4-games-for-kids-and-families/",
+    "note": "PlayStation's own family picks."
+   },
+   {
+    "title": "Best kids and family games on PS Plus",
+    "url": "https://www.playstation.com/en-us/editorial/best-games-for-kids-and-families-on-game-catalog/",
+    "note": "Family games already in the PS Plus catalog."
+   },
+   {
+    "title": "ESRB ratings",
+    "url": "https://www.esrb.org/",
+    "note": "Look up a game's age rating and content notes before buying."
+   }
+  ]
+ },
+ {
+  "group": "Console help",
+  "items": [
+   {
+    "title": "PS5 support hub",
+    "url": "https://www.playstation.com/en-us/support/hardware/ps5/",
+    "note": "Setup, storage, controllers and troubleshooting."
+   },
+   {
+    "title": "Update PS5 system software",
+    "url": "https://www.playstation.com/en-us/support/hardware/ps5/system-software/",
+    "note": "Latest firmware version and how to update."
+   },
+   {
+    "title": "DualSense controller",
+    "url": "https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/",
+    "note": "Features: haptics, adaptive triggers, built-in mic."
+   }
+  ]
+ },
+ {
+  "group": "DualSense for makers",
+  "items": [
+   {
+    "title": "Bluepad32",
+    "url": "https://github.com/ricardoquesada/bluepad32",
+    "note": "Bluetooth gamepad support, DualSense included, for ESP32 and Pico W."
+   },
+   {
+    "title": "pydualsense",
+    "url": "https://github.com/flok/pydualsense",
+    "note": "Control a DualSense from Python: buttons, light bar, rumble."
+   },
+   {
+    "title": "DualSense tester",
+    "url": "https://github.com/daidr/dualsense-tester",
+    "note": "Test buttons, sticks and triggers in the browser."
+   }
+  ]
+ }
+]

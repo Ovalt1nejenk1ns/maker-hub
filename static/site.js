@@ -87,6 +87,62 @@
     });
   }
 
+  /* Game night picker: filter the shelf by players and time, then "roll" for a game */
+  [].forEach.call(document.querySelectorAll(".picker"), function (box) {
+    var shelf = JSON.parse(box.getAttribute("data-shelf") || "[]");
+    var chips = [].slice.call(box.querySelectorAll(".shelf li"));
+    var out = box.querySelector("#pc"), players = 4, len = "any", last = -1;
+    var fits = function (g) {
+      var p = g.players, okP = !p || (players >= p[0] && players <= p[1]);
+      var okL = len === "any" || !g.length || g.length === "any" || g.length === len;
+      return okP && okL;
+    };
+    var refresh = function () {
+      out.textContent = players;
+      chips.forEach(function (c) { c.classList.toggle("out", !fits(shelf[+c.getAttribute("data-i")])); });
+    };
+    [].forEach.call(box.querySelectorAll(".step"), function (b) {
+      b.addEventListener("click", function () { players = Math.max(1, Math.min(18, players + +b.getAttribute("data-d"))); refresh(); });
+    });
+    [].forEach.call(box.querySelectorAll(".seg button"), function (b) {
+      b.addEventListener("click", function () {
+        [].forEach.call(box.querySelectorAll(".seg button"), function (x) { x.classList.remove("on"); });
+        b.classList.add("on"); len = b.getAttribute("data-len"); refresh();
+      });
+    });
+    var v = box.querySelector(".verdict"), roll = box.querySelector(".roll");
+    var show = function (i) {
+      var g = shelf[i];
+      v.querySelector(".v-name").textContent = g.icon + " " + g.name;
+      var meta = [];
+      if (g.players) meta.push(g.players[0] === g.players[1] ? g.players[0] + " players" : g.players[0] + "–" + g.players[1] + " players");
+      if (g.age) meta.push("ages " + g.age);
+      if (g.minutes) meta.push(g.minutes);
+      if (g.vibe) meta.push(g.vibe);
+      v.querySelector(".v-meta").textContent = meta.join(" · ");
+      v.querySelector(".v-win").textContent = g.win ? "How to win: " + g.win : "";
+      var links = v.querySelector(".v-links"); links.textContent = "";
+      if (g.sheet) { var a = el("a", "", "Rules & scoring →"); a.href = "cheatsheet/index.html#" + g.sheet; links.appendChild(a); }
+      if (g.app) { var b = el("a", "", "▶ Open the scorekeeper"); b.href = g.app; links.appendChild(b); }
+      chips.forEach(function (c) { c.classList.toggle("hit", +c.getAttribute("data-i") === i); });
+    };
+    if (roll) roll.addEventListener("click", function () {
+      var pool = shelf.map(function (g, i) { return i; }).filter(function (i) { return fits(shelf[i]); });
+      if (!pool.length) { v.classList.remove("done"); v.querySelector(".v-name").textContent = "Nothing on the shelf fits. Try another player count."; v.querySelector(".v-meta").textContent = ""; v.querySelector(".v-win").textContent = ""; v.querySelector(".v-links").textContent = ""; return; }
+      var target = pick(pool);
+      if (pool.length > 1) while (target === last) target = pick(pool);
+      last = target;
+      var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var ticks = still ? 0 : 12, n = 0;
+      v.classList.remove("done"); roll.classList.add("rolling"); roll.disabled = true;
+      (function spin() {
+        if (n++ < ticks) { show(pick(pool)); setTimeout(spin, 50 + n * 12); return; }
+        show(target); v.classList.add("done"); roll.classList.remove("rolling"); roll.disabled = false;
+      })();
+    });
+    refresh();
+  });
+
   /* "2026-11-20" -> "yesterday" / "3d ago", computed in the browser so it stays true between weekly builds */
   [].forEach.call(document.querySelectorAll("time[data-ago]"), function (t) {
     var d = new Date(t.getAttribute("datetime") + "T12:00:00");

@@ -68,36 +68,52 @@ TOPICS = {
         "hn_query": "data analysis",
         "news_feeds": [("KDnuggets", "https://www.kdnuggets.com/feed")],
     },
-    "board-games": {
+    "games": {
         "short": "Games",          # compact label for nav chips
         "color": "#ff5fd2",       # accent used for this topic across the site
-        "label": "Board Games",
+        "label": "Game Night",
         "icon": "🎲",
-        "blurb": "New releases, reviews and tools for the table.",
-        "github_queries": [
-            "topic:board-game pushed:>{since} stars:>20",
-            "topic:boardgame pushed:>{since} stars:>20",
-        ],
-        "hn_query": "board game",
-        "news_feeds": [("Board Game Quest", "https://boardgamequest.com/feed/")],
+        "blurb": "Board and card games: what to play tonight, new releases, reviews, rules and my scorekeepers.",
+        "github_queries": [],      # no repo radar here: game news and videos are more useful
+        "hn_query": None,          # Hacker News isn't a good source for tabletop games
+        "news_feeds": [("BoardGameWire", "https://boardgamewire.com/index.php/feed/"),
+                       ("Board Game Quest", "https://boardgamequest.com/feed/"),
+                       ("Meeple Mountain", "https://www.meeplemountain.com/feed/"),
+                       ("The Board Game Family", "https://www.theboardgamefamily.com/feed/")],
+        "video_feeds": [("Watch It Played", "https://www.youtube.com/feeds/videos.xml?channel_id=UCGK9n7svoIjuaQfRIBJXkqQ"),
+                        ("Shut Up & Sit Down", "https://www.youtube.com/feeds/videos.xml?channel_id=UCyRhIGDUKdIOw07Pd8pHxCw"),
+                        ("The Dice Tower", "https://www.youtube.com/feeds/videos.xml?channel_id=UCiwBbXQlljGjKtKhcdMliRA"),
+                        ("Board Game Hangover", "https://www.youtube.com/feeds/videos.xml?channel_id=UCbZD84iCEOi1fGV9gJ_UyjA")],
     },
-    "card-games": {
-        "short": "Cards",          # compact label for nav chips
-        "color": "#ff6b6b",       # accent used for this topic across the site
-        "label": "Card Games",
-        "icon": "🃏",
-        "blurb": "Family card games, scoring rules and my ScoreKeepers apps.",
-        "github_queries": [
-            "topic:card-game pushed:>{since} stars:>50",
-            "topic:cardgame pushed:>{since} stars:>20",
-        ],
-        "hn_query": "card game",
-        "news_feeds": [("The Board Game Family", "https://www.theboardgamefamily.com/category/card-games/feed/"),
-                       ("Denexa Games", "https://www.denexa.com/feed/")],
+    "ps5": {
+        "short": "PS5",
+        "color": "#4d8dff",
+        "label": "PlayStation 5",
+        "icon": "🎮",
+        "blurb": "PS5 news, new games and trailers, family settings, and DualSense maker projects.",
+        "github_queries": ["topic:dualsense pushed:>{since} stars:>20"],
+        "exclude": r"jailbreak|exploit|kernel|payload|homebrew|cheat|bypass|crack|piracy",
+        "hn_query": None,
+        "news_feeds": [("PlayStation Blog", "https://blog.playstation.com/feed/"),
+                       ("Push Square", "https://www.pushsquare.com/feeds/latest"),
+                       ("PlayStation LifeStyle", "https://www.playstationlifestyle.net/feed/")],
+        "video_feeds": [("PlayStation", "https://www.youtube.com/feeds/videos.xml?channel_id=UC-2Y8dQb0S6DtpxNgAKoJKA"),
+                        ("Push Square", "https://www.youtube.com/feeds/videos.xml?channel_id=UCbI-X9F07inmxYvQKDBOU7Q")],
+    },
+    "scratchjr": {
+        "short": "ScratchJr",
+        "color": "#ffc23d",
+        "label": "ScratchJr with my kid",
+        "icon": "🧩",
+        "blurb": "Short, simple ScratchJr projects to build together, a block cheat sheet and tips for coding with a young child.",
+        "github_queries": [],
+        "hn_query": None,
+        "news_feeds": [],
+        "kid": True,               # friendlier layout: projects first, no news panels
     },
 }
 
 LOOKBACK_DAYS = 30       # "recent" window for GitHub searches
 ITEMS_PER_TOPIC = 8
 SITE_TITLE = "Maker Hub"
-SITE_TAGLINE = "My hub for Python, 3D printing, woodworking, robotics, data, board games and card games — news, cheat sheets and resources."
+SITE_TAGLINE = "My hub for Python, 3D printing, woodworking, robotics, data, game night, PS5 and ScratchJr with my kid — news, cheat sheets and resources."

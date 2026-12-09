@@ -27,7 +27,8 @@ def get_json(url):
 
 def github_repos(topic_cfg, since):
     seen, repos = set(), []
-    for q in topic_cfg["github_queries"]:
+    exclude = re.compile(topic_cfg["exclude"], re.I) if topic_cfg.get("exclude") else None
+    for q in topic_cfg.get("github_queries", []):
         params = urllib.parse.urlencode(
             {"q": q.format(since=since), "sort": "stars", "order": "desc", "per_page": 10})
         try:
@@ -38,6 +39,8 @@ def github_repos(topic_cfg, since):
         for it in items:
             if it["full_name"] in seen or it.get("archived"):
                 continue
+            if exclude and exclude.search(f'{it["full_name"]} {it["description"] or ""}'):
+                continue                                  # e.g. keep console exploit repos off the PS5 page
             seen.add(it["full_name"])
             repos.append({
                 "name": it["full_name"],
@@ -112,6 +115,33 @@ def fetch_news(feeds, limit=8):
     return items[:limit]
 
 
+def fetch_videos(feeds, per_feed=3, limit=8):
+    """YouTube channel feeds (Atom + media:thumbnail). Newest few per channel, so one busy channel can't crowd out the rest."""
+    atom, media = "{http://www.w3.org/2005/Atom}", "{http://search.yahoo.com/mrss/}"
+    items, ok = [], False
+    for source, url in feeds:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "maker-hub-collector"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                root = ET.fromstring(r.read())
+        except Exception as e:
+            print(f"  video feed failed ({source}): {e}", file=sys.stderr)
+            continue
+        ok = True
+        for en in list(root.iter(atom + "entry"))[:per_feed]:
+            link, thumb = en.find(atom + "link"), en.find(f"{media}group/{media}thumbnail")
+            items.append({"title": _text(en, atom + "title"),
+                          "url": link.get("href") if link is not None else "",
+                          "date": _parse_date(_text(en, atom + "published")),
+                          "thumb": thumb.get("url") if thumb is not None else "",
+                          "source": source})
+    if not ok:
+        return None
+    items = [i for i in items if i["title"] and i["url"].startswith("http")]
+    items.sort(key=lambda i: i["date"], reverse=True)
+    return items[:limit]
+
+
 def main():
     today = date.today()
     since = (today - timedelta(days=config.LOOKBACK_DAYS)).isoformat()
@@ -127,13 +157,15 @@ def main():
     for key, cfg in config.TOPICS.items():
         print(f"{key}…")
         repos = github_repos(cfg, since)
-        hn = hn_stories(cfg["hn_query"], since_ts)
+        hn = hn_stories(cfg["hn_query"], since_ts) if cfg.get("hn_query") else []   # None = topic opts out of HN
         news = fetch_news(cfg.get("news_feeds", []))
+        videos = fetch_videos(cfg.get("video_feeds", []))
         prev = old.get("topics", {}).get(key, {})
         feed["topics"][key] = {
-            "repos": repos or prev.get("repos", []),   # keep last good data on failure
+            "repos": repos or (prev.get("repos", []) if cfg.get("github_queries") else []),   # keep last good data on failure
             "hn": hn if hn is not None else prev.get("hn", []),
             "news": news if news is not None else prev.get("news", []),
+            "videos": videos if videos is not None else prev.get("videos", []),
         }
         snapshots += [(today.isoformat(), key, r["name"], r["stars"]) for r in repos]
 
