@@ -1,0 +1,114 @@
+[
+ {
+  "like": "Flip 7",
+  "title": "Can't Stop",
+  "url": "https://en.wikipedia.org/wiki/Can%27t_Stop_(board_game)",
+  "why": "The original push-your-luck dice game: keep rolling to climb columns, or stop before you lose the round's progress.",
+  "players": "2–4",
+  "time": "about 30 min"
+ },
+ {
+  "like": "Phase 10",
+  "title": "Rummikub",
+  "url": "https://en.wikipedia.org/wiki/Rummikub",
+  "why": "Sets and runs again, but with tiles, and you can rearrange everything already on the table.",
+  "players": "2–4",
+  "time": "about 45 min"
+ },
+ {
+  "like": "Uno",
+  "title": "Sushi Go!",
+  "url": "https://en.wikipedia.org/wiki/Sushi_Go!",
+  "why": "Pick a card, pass the hand, chase combos. Quick to teach and easy for kids to follow.",
+  "players": "2–5",
+  "time": "about 15 min"
+ },
+ {
+  "like": "Splendor Duel",
+  "title": "Lost Cities",
+  "url": "https://en.wikipedia.org/wiki/Lost_Cities",
+  "why": "Another tight two-player game: start expeditions in colored runs, but a half-finished one costs you points.",
+  "players": "2",
+  "time": "about 30 min"
+ },
+ {
+  "like": "Splendor Duel",
+  "title": "Patchwork",
+  "url": "https://en.wikipedia.org/wiki/Patchwork_(board_game)",
+  "why": "A two-player quilt puzzle with buttons for money. Calm, clever and short.",
+  "players": "2",
+  "time": "about 30 min"
+ },
+ {
+  "like": "Five Crowns",
+  "title": "Oh Hell",
+  "url": "https://en.wikipedia.org/wiki/Oh_Hell",
+  "why": "Bid exactly how many tricks you'll take each round, and hands grow and shrink like Five Crowns. Needs only a standard deck.",
+  "players": "3–7",
+  "time": "about 45 min"
+ },
+ {
+  "like": "Wordspiel",
+  "title": "Bananagrams",
+  "url": "https://en.wikipedia.org/wiki/Bananagrams",
+  "why": "Race to build your own crossword grid from letter tiles. No board, no turns.",
+  "players": "1–8",
+  "time": "about 15 min"
+ },
+ {
+  "like": "Karma",
+  "title": "The Crew",
+  "url": "https://en.wikipedia.org/wiki/The_Crew_(card_game)",
+  "why": "Trick-taking, but everyone is on the same team, working through 50 short missions.",
+  "players": "2–5",
+  "time": "about 20 min"
+ },
+ {
+  "like": "Skip-Bo",
+  "title": "Ticket to Ride",
+  "url": "https://en.wikipedia.org/wiki/Ticket_to_Ride_(board_game)",
+  "why": "Collect colored train cards and claim routes across a map. A modern family classic.",
+  "players": "2–5",
+  "time": "about 45 min"
+ },
+ {
+  "like": "Splendor Duel",
+  "title": "Kingdomino",
+  "url": "https://en.wikipedia.org/wiki/Kingdomino",
+  "why": "Pick domino tiles and build a little kingdom. Short enough for a weeknight and simple for younger players.",
+  "players": "2–4",
+  "time": "about 15 min"
+ },
+ {
+  "like": "Canasta",
+  "title": "Cascadia",
+  "url": "https://en.wikipedia.org/wiki/Cascadia_(board_game)",
+  "why": "Build a habitat of tiles and wildlife tokens. A gentle puzzle with no direct attacks.",
+  "players": "1–4",
+  "time": "about 40 min"
+ },
+ {
+  "like": "Uno",
+  "title": "Just One",
+  "url": "https://en.wikipedia.org/wiki/Just_One_(board_game)",
+  "why": "A cooperative word-clue party game: everyone writes one clue, but matching clues get erased.",
+  "players": "3–7",
+  "time": "about 20 min"
+ },
+ {
+  "like": "Splendor Duel",
+  "title": "Sky Team",
+  "url": "https://en.wikipedia.org/wiki/Sky_Team_(board_game)",
+  "why": "Two players land a plane together, rolling dice and placing them without talking.",
+  "players": "2",
+  "time": "about 15 min"
+ },
+ {
+  "like": "Flip 7",
+  "title": "Dobble / Spot It!",
+  "url": "https://en.wikipedia.org/wiki/Dobble",
+  "why": "Any two cards share exactly one symbol. Speed matters, not age, so kids can beat adults.",
+  "players": "2–8",
+  "time": "about 15 min"
+ }
+]
