@@ -8,7 +8,7 @@
           "url": "https://github.com/apache/superset",
           "desc": "Apache Superset is a Data Visualization and Data Exploration Platform",
           "language": "Python",
-          "stars": 75900,
+          "stars": 75904,
           "created": "2015-07-21",
           "pushed": "2026-12-12"
         },
@@ -26,7 +26,7 @@
           "url": "https://github.com/sansan0/TrendRadar",
           "desc": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
           "language": "TypeScript",
-          "stars": 64334,
+          "stars": 64341,
           "created": "2025-04-28",
           "pushed": "2026-12-06"
         },
@@ -35,7 +35,7 @@
           "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
           "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
           "language": "Python",
-          "stars": 60336,
+          "stars": 60359,
           "created": "2025-10-19",
           "pushed": "2026-12-07"
         },
@@ -44,7 +44,7 @@
           "url": "https://github.com/metabase/metabase",
           "desc": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
           "language": "Clojure",
-          "stars": 50899,
+          "stars": 50900,
           "created": "2015-02-02",
           "pushed": "2026-12-12"
         },
@@ -53,7 +53,7 @@
           "url": "https://github.com/pandas-dev/pandas",
           "desc": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
           "language": "Python",
-          "stars": 50749,
+          "stars": 50751,
           "created": "2010-08-24",
           "pushed": "2026-12-11"
         },
@@ -71,7 +71,7 @@
           "url": "https://github.com/gradio-app/gradio",
           "desc": "Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work!",
           "language": "Python",
-          "stars": 44283,
+          "stars": 44286,
           "created": "2018-12-19",
           "pushed": "2026-12-11"
         }
@@ -82,12 +82,6 @@
           "points": 733,
           "url": "https://astral.sh/blog/ty-1.0",
           "hn_url": "https://news.ycombinator.com/item?id=50717444"
-        },
-        {
-          "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-          "points": 351,
-          "url": "https://github.com/weavon/weavon",
-          "hn_url": "https://news.ycombinator.com/item?id=50762625"
         },
         {
           "title": "I'm Done Playing with My Python",
@@ -106,6 +100,12 @@
           "points": 6,
           "url": "https://utcc.utoronto.ca/~cks/space/blog/python/TypeHintsDifferentCode",
           "hn_url": "https://news.ycombinator.com/item?id=50842854"
+        },
+        {
+          "title": "Show HN: ExoJIT: define and run fused kernels in Python",
+          "points": 6,
+          "url": "https://xdsl.dev/blog/2026/11/22/exojit/",
+          "hn_url": "https://news.ycombinator.com/item?id=50788308"
         }
       ],
       "news": [
@@ -116,45 +116,45 @@
           "source": "Planet Python"
         },
         {
-          "title": "Quiz: Building Serverless Python Apps Using AWS Chalice",
-          "url": "https://realpython.com/quizzes/aws-chalice-serverless-python/",
+          "title": "Playing and Recording Sound in Python",
+          "url": "https://realpython.com/playing-and-recording-sound-python/",
           "date": "2026-12-12",
           "source": "Real Python"
         },
         {
-          "title": "Talk Python to Me: #572: Stario - Real-Time Hypermedia Apps in Python",
-          "url": "https://talkpython.fm/episodes/show/572/stario-real-time-hypermedia-apps-in-python",
-          "date": "2026-12-11",
-          "source": "Planet Python"
-        },
-        {
-          "title": "How to Work With a PDF in Python",
-          "url": "https://realpython.com/pdf-python/",
-          "date": "2026-12-11",
+          "title": "np.linspace(): Create Evenly or Non-Evenly Spaced Arrays",
+          "url": "https://realpython.com/np-linspace-numpy/",
+          "date": "2026-12-12",
           "source": "Real Python"
         },
         {
-          "title": "Defining Main Functions in Python",
-          "url": "https://realpython.com/python-main-function/",
-          "date": "2026-12-11",
+          "title": "A Beginner's Guide to the Python time Module",
+          "url": "https://realpython.com/python-time-module/",
+          "date": "2026-12-12",
           "source": "Real Python"
         },
         {
-          "title": "How to Use sorted() and .sort() in Python",
-          "url": "https://realpython.com/python-sort/",
-          "date": "2026-12-11",
+          "title": "How to Get the Most Out of PyCon US",
+          "url": "https://realpython.com/pycon-guide/",
+          "date": "2026-12-12",
           "source": "Real Python"
         },
         {
-          "title": "Python Modulo Operator (%): How to Use Mod in Python",
-          "url": "https://realpython.com/python-modulo-operator/",
-          "date": "2026-12-11",
+          "title": "Unicode & Character Encodings in Python: A Painless Guide",
+          "url": "https://realpython.com/python-encodings-guide/",
+          "date": "2026-12-12",
           "source": "Real Python"
         },
         {
-          "title": "Run Python Versions in Docker: How to Try the Latest Python Release",
-          "url": "https://realpython.com/python-versions-docker/",
-          "date": "2026-12-11",
+          "title": "Build a Recommendation Engine With Collaborative Filtering",
+          "url": "https://realpython.com/build-recommendation-engine-collaborative-filtering/",
+          "date": "2026-12-12",
+          "source": "Real Python"
+        },
+        {
+          "title": "Python and PyQt: Creating Menus, Toolbars, and Status Bars",
+          "url": "https://realpython.com/python-menus-toolbars/",
+          "date": "2026-12-12",
           "source": "Real Python"
         }
       ],
@@ -167,7 +167,7 @@
           "url": "https://github.com/FreeCAD/FreeCAD",
           "desc": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
           "language": "C++",
-          "stars": 36482,
+          "stars": 36488,
           "created": "2012-09-09",
           "pushed": "2026-12-12"
         },
@@ -176,7 +176,7 @@
           "url": "https://github.com/MarlinFirmware/Marlin",
           "desc": "Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers.  Marlin supports all common platforms.   Many commercial 3D printers come with Marlin installed.  Check with your vendor if you need source code for your specific machine.",
           "language": "C++",
-          "stars": 17709,
+          "stars": 17708,
           "created": "2011-08-13",
           "pushed": "2026-12-11"
         },
@@ -185,7 +185,7 @@
           "url": "https://github.com/OrcaSlicer/OrcaSlicer",
           "desc": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
           "language": "C++",
-          "stars": 16874,
+          "stars": 16876,
           "created": "2022-07-16",
           "pushed": "2026-12-12"
         },
@@ -194,7 +194,7 @@
           "url": "https://github.com/makerspet/oomwoo",
           "desc": "Open-source vacuum robot cleaner",
           "language": "Python",
-          "stars": 13369,
+          "stars": 13371,
           "created": "2026-06-10",
           "pushed": "2026-12-12"
         },
@@ -203,7 +203,7 @@
           "url": "https://github.com/openscad/openscad",
           "desc": "OpenSCAD - The Programmers Solid 3D CAD Modeller",
           "language": "C++",
-          "stars": 10879,
+          "stars": 10882,
           "created": "2010-11-03",
           "pushed": "2026-12-12"
         },
@@ -212,7 +212,7 @@
           "url": "https://github.com/Ultimaker/Cura",
           "desc": "3D printer / slicing GUI built on top of the Uranium framework",
           "language": "Python",
-          "stars": 7101,
+          "stars": 7103,
           "created": "2014-06-16",
           "pushed": "2026-12-10"
         },
@@ -221,9 +221,9 @@
           "url": "https://github.com/build123d/build123d",
           "desc": "A python CAD programming library",
           "language": "Python",
-          "stars": 4081,
+          "stars": 4086,
           "created": "2022-07-05",
-          "pushed": "2026-12-11"
+          "pushed": "2026-12-12"
         },
         {
           "name": "Keychron/Keychron-Keyboards-Hardware-Design",
@@ -238,15 +238,9 @@
       "hn": [
         {
           "title": "Show HN: I built a retro game console for my kids",
-          "points": 309,
+          "points": 359,
           "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
           "hn_url": "https://news.ycombinator.com/item?id=50838363"
-        },
-        {
-          "title": "Show HN: A Blender-style 3D editor that runs in the browser",
-          "points": 7,
-          "url": "https://www.3d-editor.com",
-          "hn_url": "https://news.ycombinator.com/item?id=50680096"
         },
         {
           "title": "Hiroshima scientists crack the code for 3D printing tungsten carbide",
@@ -332,7 +326,7 @@
           "url": "https://github.com/microsoft/maker.js",
           "desc": "📐⚙ 2D vector line drawing and shape modeling for CNC and laser cutters.",
           "language": "TypeScript",
-          "stars": 2073,
+          "stars": 2077,
           "created": "2015-05-08",
           "pushed": "2026-12-11"
         },
@@ -350,7 +344,7 @@
           "url": "https://github.com/GridSpace/grid-apps",
           "desc": "Browser-based Slicer for 3D Printing, CAM, Laser (Kiri:Moto) and mesh editor (Mesh:Tool)",
           "language": "JavaScript",
-          "stars": 950,
+          "stars": 951,
           "created": "2017-04-18",
           "pushed": "2026-12-09"
         },
@@ -442,7 +436,7 @@
           "url": "https://github.com/arendst/Tasmota",
           "desc": "Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at",
           "language": "C",
-          "stars": 25077,
+          "stars": 25078,
           "created": "2017-01-28",
           "pushed": "2026-12-11"
         },
@@ -451,7 +445,7 @@
           "url": "https://github.com/tinygo-org/tinygo",
           "desc": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
           "language": "Go",
-          "stars": 18226,
+          "stars": 18227,
           "created": "2018-06-07",
           "pushed": "2026-12-12"
         },
@@ -460,7 +454,7 @@
           "url": "https://github.com/espressif/arduino-esp32",
           "desc": "Arduino core for the ESP32 family of SoCs",
           "language": "C++",
-          "stars": 17978,
+          "stars": 17979,
           "created": "2016-10-06",
           "pushed": "2026-12-12"
         },
@@ -469,7 +463,7 @@
           "url": "https://github.com/MarlinFirmware/Marlin",
           "desc": "Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers.  Marlin supports all common platforms.   Many commercial 3D printers come with Marlin installed.  Check with your vendor if you need source code for your specific machine.",
           "language": "C++",
-          "stars": 17709,
+          "stars": 17708,
           "created": "2011-08-13",
           "pushed": "2026-12-11"
         },
@@ -478,7 +472,7 @@
           "url": "https://github.com/justcallmekoko/ESP32Marauder",
           "desc": "A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32",
           "language": "C++",
-          "stars": 13400,
+          "stars": 13402,
           "created": "2019-09-13",
           "pushed": "2026-12-07"
         },
@@ -487,7 +481,7 @@
           "url": "https://github.com/makerspet/oomwoo",
           "desc": "Open-source vacuum robot cleaner",
           "language": "Python",
-          "stars": 13369,
+          "stars": 13371,
           "created": "2026-06-10",
           "pushed": "2026-12-12"
         },
@@ -496,7 +490,7 @@
           "url": "https://github.com/platformio/platformio-core",
           "desc": "Your Gateway to Embedded Software Development Excellence :alien:",
           "language": "Python",
-          "stars": 9681,
+          "stars": 9682,
           "created": "2014-05-09",
           "pushed": "2026-12-12"
         },
@@ -544,6 +538,18 @@
       ],
       "news": [
         {
+          "title": "Building an RC 1:12 Scale SR.N4 Hovercraft to Carry RC Cars",
+          "url": "https://hackaday.com/2026/12/12/building-an-rc-112-scale-sr-n4-hovercraft-to-carry-rc-cars/",
+          "date": "2026-12-12",
+          "source": "Hackaday"
+        },
+        {
+          "title": "Raspberry Pi Zero W Now Speaks ESPNow",
+          "url": "https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/",
+          "date": "2026-12-12",
+          "source": "Hackaday"
+        },
+        {
           "title": "A Dreamy Underwater World, in a 97 kB HTML File",
           "url": "https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/",
           "date": "2026-12-12",
@@ -574,18 +580,6 @@
           "source": "Hackaday"
         },
         {
-          "title": "The MCA Card You Always Wanted",
-          "url": "https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/",
-          "date": "2026-12-11",
-          "source": "Hackaday"
-        },
-        {
-          "title": "Hackaday Podcast Episode 398: Nipkow Drum Wristwatch, Snooping on Status LEDs, and Praise for Test Points",
-          "url": "https://hackaday.com/2026/12/11/hackaday-podcast-episode-398-nipkow-drum-wristwatch-snooping-on-status-leds-and-praise-for-test-points/",
-          "date": "2026-12-11",
-          "source": "Hackaday"
-        },
-        {
           "title": "Four makers, one board, and the real limits of edge AI",
           "url": "https://blog.arduino.cc/2026/12/11/four-makers-one-board-and-the-real-limits-of-edge-ai/",
           "date": "2026-12-11",
@@ -601,16 +595,16 @@
           "url": "https://github.com/d3/d3",
           "desc": "Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:",
           "language": "Shell",
-          "stars": 114122,
+          "stars": 114123,
           "created": "2010-09-27",
-          "pushed": "2026-11-23"
+          "pushed": "2026-12-12"
         },
         {
           "name": "netdata/netdata",
           "url": "https://github.com/netdata/netdata",
           "desc": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
           "language": "Go",
-          "stars": 81875,
+          "stars": 81877,
           "created": "2013-06-17",
           "pushed": "2026-12-12"
         },
@@ -619,16 +613,16 @@
           "url": "https://github.com/cathrynlavery/diagram-design",
           "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
           "language": "HTML",
-          "stars": 81655,
+          "stars": 81692,
           "created": "2026-04-16",
-          "pushed": "2026-12-11"
+          "pushed": "2026-12-12"
         },
         {
           "name": "grafana/grafana",
           "url": "https://github.com/grafana/grafana",
           "desc": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
           "language": "Go",
-          "stars": 78505,
+          "stars": 78507,
           "created": "2013-12-11",
           "pushed": "2026-12-12"
         },
@@ -637,7 +631,7 @@
           "url": "https://github.com/apache/superset",
           "desc": "Apache Superset is a Data Visualization and Data Exploration Platform",
           "language": "Python",
-          "stars": 75900,
+          "stars": 75904,
           "created": "2015-07-21",
           "pushed": "2026-12-12"
         },
@@ -646,7 +640,7 @@
           "url": "https://github.com/apache/echarts",
           "desc": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
           "language": "TypeScript",
-          "stars": 67933,
+          "stars": 67935,
           "created": "2013-04-03",
           "pushed": "2026-12-10"
         },
@@ -655,7 +649,7 @@
           "url": "https://github.com/metabase/metabase",
           "desc": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
           "language": "Clojure",
-          "stars": 50899,
+          "stars": 50900,
           "created": "2015-02-02",
           "pushed": "2026-12-12"
         },
@@ -664,12 +658,19 @@
           "url": "https://github.com/pandas-dev/pandas",
           "desc": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
           "language": "Python",
-          "stars": 50749,
+          "stars": 50751,
           "created": "2010-08-24",
           "pushed": "2026-12-11"
         }
       ],
-      "hn": [],
+      "hn": [
+        {
+          "title": "Ask HN: Losing hope of being employed again – is this our future now?",
+          "points": 18,
+          "url": "https://news.ycombinator.com/item?id=50812281",
+          "hn_url": "https://news.ycombinator.com/item?id=50812281"
+        }
+      ],
       "news": [
         {
           "title": "10 Skills, Plugins, and MCP Servers to Supercharge Claude Code",
@@ -727,6 +728,18 @@
       "hn": [],
       "news": [
         {
+          "title": "Mercurial Alchemia Game Review",
+          "url": "https://www.meeplemountain.com/reviews/mercurial-alchemia/",
+          "date": "2026-12-12",
+          "source": "Meeple Mountain"
+        },
+        {
+          "title": "Making Monsters Game Review",
+          "url": "https://www.meeplemountain.com/reviews/making-monsters/",
+          "date": "2026-12-12",
+          "source": "Meeple Mountain"
+        },
+        {
           "title": "Chaosium scraps $770,000 Old Ones Origins crowdfund following designer’s conviction for child sex offences",
           "url": "https://boardgamewire.com/index.php/2026/12/11/chaosium-scraps-770000-old-ones-origins-crowdfund-following-designers-conviction-for-child-sex-offences/",
           "date": "2026-12-11",
@@ -761,18 +774,6 @@
           "url": "https://boardgamewire.com/index.php/2026/12/09/pax-unplugged-hits-record-attendance-exhibitor-numbers-ahead-of-houston-expansion/",
           "date": "2026-12-09",
           "source": "BoardGameWire"
-        },
-        {
-          "title": "Harmonies: Crescendo Expansion Review",
-          "url": "https://www.boardgamequest.com/harmonies-crescendo-expansion-review/",
-          "date": "2026-12-09",
-          "source": "Board Game Quest"
-        },
-        {
-          "title": "Points for Everything Game Review",
-          "url": "https://www.meeplemountain.com/reviews/points-for-everything/",
-          "date": "2026-12-09",
-          "source": "Meeple Mountain"
         }
       ],
       "videos": [
@@ -841,7 +842,7 @@
           "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
           "desc": "BatteryHub - Rewritten in Rust",
           "language": "Rust",
-          "stars": 1923,
+          "stars": 1931,
           "created": "2026-11-22",
           "pushed": "2026-12-12"
         },
@@ -859,7 +860,7 @@
           "url": "https://github.com/daidr/dualsense-tester",
           "desc": "🎮 Test your DualSense (and Edge) or DualShock 4 in your browser!",
           "language": "Vue",
-          "stars": 621,
+          "stars": 622,
           "created": "2023-10-17",
           "pushed": "2026-12-02"
         },
@@ -868,7 +869,7 @@
           "url": "https://github.com/ReynArts/ApexSenseBridge",
           "desc": "Bring native PS5 DualSense adaptive triggers, haptics & touchpad features to Flydigi APEX 4, APEX 5 & APEX 6 Pro on Windows. 215+ games, Standalone + Playnite.",
           "language": "C++",
-          "stars": 371,
+          "stars": 372,
           "created": "2026-08-31",
           "pushed": "2026-12-11"
         },
@@ -886,7 +887,7 @@
           "url": "https://github.com/joeplenty/menyoo-dx12",
           "desc": "DirectX 12 overlay, trainer, and co-op mod menu for Windows — 4K UI, vehicle mods, 6-DOF spooner, Plugin SDK, and P2P multiplayer.",
           "language": "PowerShell",
-          "stars": 341,
+          "stars": 348,
           "created": "2026-11-28",
           "pushed": "2026-12-12"
         },
@@ -895,9 +896,9 @@
           "url": "https://github.com/oscarlosu-lab/USBAnywhere",
           "desc": "🌐 The Free, Open-Source VirtualHere Alternative for Windows & Linux — Connect unlimited USB devices over LAN, Wi-Fi & Internet (Low-Latency WSK, 1-Click Pi Setup, WHQL Drivers)",
           "language": "C#",
-          "stars": 199,
+          "stars": 200,
           "created": "2026-10-24",
-          "pushed": "2026-12-11"
+          "pushed": "2026-12-12"
         },
         {
           "name": "Re-TeRo17/ratchet-tod-recomp",
@@ -916,6 +917,18 @@
           "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
           "date": "2026-12-12",
           "source": "PlayStation Blog"
+        },
+        {
+          "title": "Poll: Are You Hyped for December's 9 New PS Plus Games?",
+          "url": "https://www.pushsquare.com/features/poll-are-you-hyped-for-decembers-9-new-ps-plus-games",
+          "date": "2026-12-12",
+          "source": "Push Square"
+        },
+        {
+          "title": "Until Dawn 2 Looks Like an Absolutely Essential PS5 Exclusive in New Gameplay",
+          "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-looks-like-an-absolutely-essential-ps5-exclusive-in-new-gameplay",
+          "date": "2026-12-12",
+          "source": "Push Square"
         },
         {
           "title": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (14th-20th December)",
@@ -946,21 +959,16 @@
           "url": "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/",
           "date": "2026-12-11",
           "source": "PlayStation Blog"
-        },
-        {
-          "title": "The Game Awards 2026 highlights: 32 games coming to PlayStation",
-          "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
-          "date": "2026-12-11",
-          "source": "PlayStation Blog"
-        },
-        {
-          "title": "[Asia] PlayStation Store: November 2026’s top downloads",
-          "url": "https://blog.playstation.com/2026/12/10/20261211-top/",
-          "date": "2026-12-11",
-          "source": "PlayStation Blog"
         }
       ],
       "videos": [
+        {
+          "title": "Fortnite x Sony Pictures Animation - Winterfest 2026 Cinematic Trailer | PS5 & PS4 Games",
+          "url": "https://www.youtube.com/watch?v=EMy3_dPvKus",
+          "date": "2026-12-12",
+          "thumb": "https://i2.ytimg.com/vi/EMy3_dPvKus/hqdefault.jpg",
+          "source": "PlayStation"
+        },
         {
           "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy - Story Trailer | PS5 Games",
           "url": "https://www.youtube.com/watch?v=aIUBZ6_AIZA",
@@ -973,13 +981,6 @@
           "url": "https://www.youtube.com/shorts/cHF7pogWNT8",
           "date": "2026-12-12",
           "thumb": "https://i4.ytimg.com/vi/cHF7pogWNT8/hqdefault.jpg",
-          "source": "PlayStation"
-        },
-        {
-          "title": "Until Dawn 2 LIVE : Cast and Game Preview :  Alamo Drafthouse Los Angeles",
-          "url": "https://www.youtube.com/watch?v=8HalYu8rDNo",
-          "date": "2026-12-12",
-          "thumb": "https://i1.ytimg.com/vi/8HalYu8rDNo/hqdefault.jpg",
           "source": "PlayStation"
         },
         {
