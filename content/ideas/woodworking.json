@@ -1,142 +1,233 @@
 [
   {
-    "title": "Edge-grain cutting board",
-    "level": "Beginner",
-    "time": "1 weekend",
-    "needs": "Hardwood, clamps, glue",
-    "desc": "Glue up strips of maple or walnut, flatten, sand and finish with food-safe mineral oil."
-  },
-  {
-    "title": "Bench hook and shooting board",
+    "title": "Bench hooks",
     "level": "Beginner",
     "time": "1 evening",
-    "needs": "Scrap plywood, saw",
-    "desc": "Two simple jigs that make hand sawing and trimming ends square much easier. Good first projects."
+    "kind": "hand",
+    "tools": "Backsaw, hand plane, square, drill",
+    "needs": "Hardwood scrap, glue, nails",
+    "desc": "A pair of small stops that hold a board still while you saw by hand. They sit on any table or bench and make every later hand-tool project easier.",
+    "learn": "Sawing to a line and planing a board flat and square",
+    "url": "https://www.popularwoodworking.com/projects/make-a-pair-of-bench-hooks/",
+    "plan": "Popular Woodworking"
+  },
+  {
+    "title": "One-board birdhouse",
+    "level": "Beginner",
+    "time": "1 afternoon",
+    "kind": "both",
+    "tools": "Hand saw, hammer, drill with 1½ in. bit, clamps",
+    "needs": "One cedar fence picket, nails, exterior adhesive",
+    "desc": "A bluebird nest box cut from a single cedar picket. You do the sawing and drilling; a kid can help measure, sand and tap nails.",
+    "learn": "Laying out several parts on one board",
+    "url": "https://growitbuildit.com/one-board-cedar-bluebird-house-easy-nest-box/",
+    "plan": "Grow It Build It",
+    "kid": true
+  },
+  {
+    "title": "First toolbox for a kid",
+    "level": "Beginner",
+    "time": "1 afternoon",
+    "kind": "both",
+    "tools": "See the plan's tool list",
+    "needs": "Short boards, plus a dowel or branch for the handle",
+    "desc": "A small open toolbox a kid can help build and then keep. The plan suggests using a real branch as the handle.",
+    "learn": "Simple box assembly",
+    "url": "https://www.leevalley.com/en-us/discover/projects/2020/march/kids-build-a-toolbox",
+    "plan": "Lee Valley",
+    "kid": true
   },
   {
     "title": "Simple step stool",
     "level": "Beginner",
-    "time": "1 weekend",
-    "needs": "Pine board, screws or dowels",
-    "desc": "A sturdy stool with angled sides. Practise accurate crosscuts and a strong joint."
+    "time": "1 evening",
+    "kind": "power",
+    "tools": "Drill, jigsaw, sander",
+    "needs": "32 in. of 1×10, 27 in. of 1×3, screws, glue",
+    "desc": "Five parts, two power tools, and something the house will use every day. A good first build with a drill and a jigsaw.",
+    "learn": "Cutting to a line with a jigsaw and pre-drilling screws",
+    "url": "https://www.ana-white.com/woodworking-projects/simple-step-stool-plans-straight-legs",
+    "plan": "Ana White",
+    "kid": true
   },
   {
-    "title": "Dovetailed keepsake box",
-    "level": "Intermediate",
-    "time": "2 weekends",
-    "needs": "Dovetail saw, chisels, marking gauge",
-    "desc": "Cut through dovetails by hand at the four corners. Expect the second box to look much better than the first."
+    "title": "Draw-and-discard card tray",
+    "level": "Beginner",
+    "time": "1 afternoon",
+    "kind": "power",
+    "tools": "Miter saw, circular or table saw, jigsaw, drill with 1½ in. hole saw, sander",
+    "needs": "¼ in. × 6 in. and ¼ in. × 3 in. project boards, glue",
+    "desc": "A tray that keeps the draw and discard piles in place on game night. The maker shows hers holding Phase 10 cards.",
+    "learn": "Clean cuts in thin stock",
+    "url": "https://housefulofhandmade.com/diy-playing-card-tray/",
+    "plan": "Houseful of Handmade"
+  },
+  {
+    "title": "Cedar planter box",
+    "level": "Beginner",
+    "time": "1 afternoon",
+    "kind": "power",
+    "tools": "Miter saw, brad nailer, sander",
+    "needs": "3 cedar fence pickets, 1×3 and 1×2 boards",
+    "desc": "A porch planter for the price of a few fence pickets. Ana White calls it her easiest planter to build.",
+    "learn": "Fast, repeatable cuts and nailed joints",
+    "url": "https://www.ana-white.com/woodworking-projects/easy-build-diy-planter-box-cedar-fence-pickets",
+    "plan": "Ana White"
+  },
+  {
+    "title": "Stackable sawhorses",
+    "level": "Beginner",
+    "time": "1 afternoon",
+    "kind": "power",
+    "tools": "Miter saw, hammer, clamps",
+    "needs": "2×3s and 2×4s, plywood scrap, glue, nails",
+    "desc": "A light, sturdy pair that stack out of the way. Build these early, because they hold up nearly everything you cut afterward.",
+    "learn": "Angled cuts and glue-and-nail joints",
+    "url": "https://woodgears.ca/sawhorse/build1.html",
+    "plan": "Woodgears"
+  },
+  {
+    "title": "First workbench",
+    "level": "Beginner",
+    "time": "1 day",
+    "kind": "power",
+    "tools": "Circular saw, drill, speed square",
+    "needs": "Five 10 ft 2×4s, a 2×4 ft sheet of ¾ in. plywood, screws",
+    "desc": "A solid bench built with just two power tools. Add casters if it has to share the garage.",
+    "learn": "Square crosscuts with a circular saw",
+    "url": "https://ana-white.com/woodworking-projects/build-your-first-workbench-free-beginners-guide-plans",
+    "plan": "Ana White"
+  },
+  {
+    "title": "Tool carrier",
+    "level": "Beginner",
+    "time": "1 day",
+    "kind": "both",
+    "tools": "Pull saw, block plane, drill or brace and bit",
+    "needs": "6 ft of 1×10 and 1×6 pine, 1¼ in. dowel, screws, glue",
+    "desc": "The classic open carrier with a dowel handle. The plan uses mostly hand tools, with a cordless drill for the screws.",
+    "learn": "Keeping a box square as you assemble it",
+    "url": "https://www.artofmanliness.com/articles/how-to-make-a-wooden-tool-carrier/",
+    "plan": "Art of Manliness"
   },
   {
     "title": "French cleat tool wall",
     "level": "Beginner",
     "time": "1 weekend",
-    "needs": "Plywood, table or circular saw",
-    "desc": "Rip plywood strips at 45 degrees and hang them on the wall, then build holders that can be rearranged at any time."
+    "kind": "power",
+    "tools": "Circular or table saw with a guide, miter saw, drill, level, stud finder",
+    "needs": "Two 4×8 sheets of ¾ in. plywood, screws",
+    "desc": "Strips ripped at 45 degrees let you hang and rearrange holders for every tool you own. Screw the backing into studs, since a loaded wall is heavy.",
+    "learn": "Ripping plywood at an angle",
+    "url": "https://sawsonskates.com/diy-french-cleat-tool-storage-wall/",
+    "plan": "Saws on Skates"
   },
   {
-    "title": "Mitred picture frame",
+    "title": "Striped cutting board",
     "level": "Beginner",
     "time": "1 weekend",
-    "needs": "Mitre saw or mitre box, clamps",
-    "desc": "Four mitres that have to close cleanly. A humbling and useful exercise in accuracy."
-  },
-  {
-    "title": "Floating shelf",
-    "level": "Beginner",
-    "time": "1 weekend",
-    "needs": "Drill, hidden bracket",
-    "desc": "A plain shelf with no visible support. Finding the studs is half the job."
-  },
-  {
-    "title": "Joiner's mallet",
-    "level": "Beginner",
-    "time": "1 weekend",
-    "needs": "Hardwood offcuts, saw, chisel",
-    "desc": "Make the tool you will use for every later project. The handle wedges into the head."
+    "kind": "power",
+    "tools": "Table saw, clamps, orbital sander, trim router or hand plane",
+    "needs": "Maple, walnut or cherry, water-resistant wood glue, mineral oil",
+    "desc": "Rip strips, glue them into a pattern, then flatten, sand and oil. No jointer or planer needed. It also makes a great gift.",
+    "learn": "Glue-ups and sanding through the grits",
+    "url": "https://instructables.com/Make-Cutting-Boards-With-Minimal-Tools",
+    "plan": "Instructables"
   },
   {
     "title": "Carved spoon",
     "level": "Beginner",
     "time": "1 weekend",
-    "needs": "Carving knife, hook knife, green wood",
-    "desc": "Carve a spoon from a freshly cut branch. No bench and no power tools needed."
+    "kind": "hand",
+    "tools": "Carving knife, hook knife, coping saw",
+    "needs": "Basswood or cherry, ¾ in. thick",
+    "desc": "Quiet work with two knives, no bench and no dust. Keep your other hand out of the blade's path and wear a cut-resistant glove on it.",
+    "learn": "Reading grain direction",
+    "url": "https://familyhandyman.com/project/how-to-hand-carve-a-wooden-spoon",
+    "plan": "Family Handyman"
   },
   {
-    "title": "Bird box",
-    "level": "Beginner",
+    "title": "Peg rail with shelf",
+    "level": "Intermediate",
+    "time": "1 weekend",
+    "kind": "power",
+    "tools": "Drill, pocket-hole jig, clamps",
+    "needs": "1×4 boards, ⅝ in. dowel, wood discs, glue",
+    "desc": "A modern take on the Shaker peg rail for coats and backpacks. Mount it into studs if it will carry real weight.",
+    "learn": "Evenly spaced holes and pocket-hole joints",
+    "url": "https://abeautifulmess.com/modern-peg-rail-shelf-diy/",
+    "plan": "A Beautiful Mess"
+  },
+  {
+    "title": "Shooting board",
+    "level": "Intermediate",
     "time": "1 evening",
-    "needs": "One fence board, saw, screws",
-    "desc": "A nest box cut from a single board. Look up the right hole size for your local birds."
+    "kind": "hand",
+    "tools": "Saw, chisel or router plane, hand plane",
+    "needs": "Flat plywood or hardwood scrap",
+    "desc": "Guides a hand plane so you can trim board ends perfectly square. This design doubles as a bench hook, and comes with a video and a drawing.",
+    "learn": "Housing joints and checking for square",
+    "url": "https://www.theenglishwoodworker.com/how-to-make-a-shooting-board-video/",
+    "plan": "The English Woodworker"
   },
   {
-    "title": "Cedar planter",
-    "level": "Beginner",
+    "title": "Dice tower, hand tools only",
+    "level": "Intermediate",
     "time": "1 weekend",
-    "needs": "Cedar boards, drill",
-    "desc": "A slatted planter box for the porch, with drainage and no finish needed."
+    "kind": "hand",
+    "tools": "Hand saw, hand plane, square, clamps",
+    "needs": "Thin hardwood boards, glue",
+    "desc": "A game-night dice tower made without a single power tool. Small parts make it good practice without much lumber.",
+    "learn": "Flattening and squaring small parts by hand",
+    "url": "https://www.instructables.com/Wooden-Dice-Tower-Hand-Tools-Only/",
+    "plan": "Instructables"
   },
   {
-    "title": "Pair of sawhorses",
-    "level": "Beginner",
+    "title": "Floating shelf",
+    "level": "Intermediate",
     "time": "1 weekend",
-    "needs": "Construction lumber, saw",
-    "desc": "Sturdy sawhorses that stack. Every later project gets easier with them."
+    "kind": "power",
+    "tools": "Circular saw with a guide, drill, brad nailer, sander, stud finder",
+    "needs": "½ in. oak plywood, iron-on or stick-on veneer, a 2×4 cleat",
+    "desc": "A hollow box that slides over a cleat screwed to the wall. The builders say theirs hold about 50 lb each when fixed to studs.",
+    "learn": "Guided saw cuts and edge veneer",
+    "url": "https://www.familyhandyman.com/project/how-to-build-floating-shelves-2/",
+    "plan": "Family Handyman"
   },
   {
-    "title": "Small bookshelf",
+    "title": "Joiner's mallet",
+    "level": "Intermediate",
+    "time": "1 weekend",
+    "kind": "hand",
+    "tools": "Saw, chisels, hand plane",
+    "needs": "Dense hardwood such as ash or beech",
+    "desc": "Make the tool you'll reach for on every chisel job. Watch Roy Underhill build one on The Woodwright's Shop.",
+    "learn": "Chopping a tapered through-mortise",
+    "url": "https://www.pbs.org/video/big-ash-mallet-jn5sfd",
+    "plan": "PBS video"
+  },
+  {
+    "title": "Small oak bookcase",
     "level": "Intermediate",
     "time": "2 weekends",
-    "needs": "Router or dado plane, clamps",
-    "desc": "Shelves housed in dados so that the joints carry the weight, not the screws."
+    "kind": "power",
+    "tools": "Circular saw, plunge router, doweling jig, drill, clamps",
+    "needs": "Oak 1×2s and 1×4s, a 2×4 ft sheet of ¾ in. plywood",
+    "desc": "Real furniture with a circular saw and a router, no table saw needed. Shelves sit in routed slots, so the joints carry the load.",
+    "learn": "Dadoes with a router and shop-made jig",
+    "url": "https://www.woodworkersjournal.com/video-building-classic-bookcase/",
+    "plan": "Woodworker's Journal"
   },
   {
-    "title": "End-grain coasters",
-    "level": "Beginner",
-    "time": "1 evening",
-    "needs": "Offcuts, saw, sandpaper",
-    "desc": "Slice and glue offcuts into coasters. A quick way to practise sanding and finishing."
-  },
-  {
-    "title": "Serving tray",
-    "level": "Intermediate",
-    "time": "1 weekend",
-    "needs": "Router or chisels",
-    "desc": "A tray with cut-out handles and a rebated base. A good first gift project."
-  },
-  {
-    "title": "Basic workbench",
-    "level": "Intermediate",
-    "time": "2 weekends",
-    "needs": "Construction lumber, bolts",
-    "desc": "A heavy, flat bench from ordinary timber. Flatten the top by hand as practice."
-  },
-  {
-    "title": "Marking gauge",
-    "level": "Intermediate",
-    "time": "1 weekend",
-    "needs": "Hardwood offcut, a small blade",
-    "desc": "A shop-made gauge with a wedge lock. Tools you make yourself get used the most."
-  },
-  {
-    "title": "Shaker peg rail",
-    "level": "Beginner",
-    "time": "1 evening",
-    "needs": "Drill, dowel or bought pegs",
-    "desc": "A long rail of pegs for coats and bags, as plain as the originals."
-  },
-  {
-    "title": "Tool tote",
-    "level": "Beginner",
-    "time": "1 weekend",
-    "needs": "Pine boards, dowel, nails",
-    "desc": "The classic open toolbox with a dowel handle. Try nailed rebates at the corners."
-  },
-  {
-    "title": "Chessboard",
+    "title": "Hand-cut dovetail box",
     "level": "Advanced",
     "time": "2 weekends",
-    "needs": "Two contrasting hardwoods, clamps",
-    "desc": "Glue up strips, cross-cut, flip every other strip and glue again. Accuracy matters at every step."
+    "kind": "hand",
+    "tools": "Dovetail saw, chisels, marking gauge, marking knife",
+    "needs": "½ in. poplar or pine",
+    "desc": "Learn the joint from this walkthrough, then cut four corners and you have a box. Expect the second one to look much better than the first.",
+    "learn": "The through dovetail",
+    "url": "https://anneofalltrades.squarespace.com/blog/2019/5/1/learn-to-cut-dovetails-by-hand",
+    "plan": "Anne of All Trades"
   }
 ]
