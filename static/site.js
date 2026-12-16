@@ -77,13 +77,28 @@
   if (sb) {
     sb.hidden = false;
     sb.addEventListener("click", function () {
-      var cards = [].slice.call(document.querySelectorAll(".idea"));
+      var cards = [].slice.call(document.querySelectorAll(".idea:not([hidden])"));
       if (!cards.length) return;
       var cur = document.querySelector(".idea.pick"), c = pick(cards);
       if (cards.length > 1) while (c === cur) c = pick(cards);
       if (cur) cur.classList.remove("pick");
       c.classList.add("pick");
       c.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  }
+
+  /* Project filters (wood page): hand tools, power tools, quick, with a kid */
+  var pf = document.querySelector(".proj-filter");
+  if (pf) {
+    pf.hidden = false;
+    pf.addEventListener("click", function (e) {
+      var b = e.target.closest("button");
+      if (!b) return;
+      [].forEach.call(pf.children, function (x) { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); });
+      var f = b.getAttribute("data-f");
+      [].forEach.call(document.querySelectorAll(".idea[data-f]"), function (c) {
+        c.hidden = !!f && c.getAttribute("data-f").split(" ").indexOf(f) < 0;
+      });
     });
   }
 
