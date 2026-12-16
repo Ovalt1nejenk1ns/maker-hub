@@ -120,7 +120,7 @@
       <span class="name">{{ c.label }}</span>
       <span class="blurb">{{ c.blurb }}</span>
       {% if t.news %}<span class="latest"><em>Latest</em> {{ t.news[0].title|truncate(70) }}</span>{% endif %}
-      {% set parts = [] %}{% if app_counts[k] %}{% set _ = parts.append('★ %d of my apps' % app_counts[k]) %}{% endif %}{% if c.news_feeds %}{% set _ = parts.append('%d news' % (t.news|length)) %}{% endif %}{% if c.video_feeds %}{% set _ = parts.append('%d videos' % (t.videos|default([])|length)) %}{% endif %}{% if c.github_queries %}{% set _ = parts.append('%d tools' % (t.repos|length)) %}{% endif %}{% if c.hn_query %}{% set _ = parts.append('%d HN' % (t.hn|length)) %}{% endif %}{% if c.kid %}{% set _ = parts.append('projects to build together') %}{% endif %}
+      {% set parts = [] %}{% if app_counts[k] %}{% set _ = parts.append('★ %d of my apps' % app_counts[k]) %}{% endif %}{% if c.news_feeds %}{% set _ = parts.append('%d news' % (t.news|length)) %}{% endif %}{% if c.video_feeds %}{% set _ = parts.append('%d videos' % (t.videos|default([])|length)) %}{% endif %}{% if c.github_queries %}{% set _ = parts.append('%d tools' % (t.repos|length)) %}{% endif %}{% if c.hn_query %}{% set _ = parts.append('%d HN' % (t.hn|length)) %}{% endif %}{% if c.projects %}{% set _ = parts.append('projects with plans') %}{% endif %}{% if c.kid %}{% set _ = parts.append('projects to build together') %}{% endif %}
       <span class="counts">{{ parts|join(' · ') }}</span>
     </a>
   {% endfor %}

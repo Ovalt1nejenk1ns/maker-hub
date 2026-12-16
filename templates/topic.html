@@ -9,12 +9,12 @@
 {% set has_ideas = ideas or adjacent %}
 {% set order = [] %}
 {% if shelf %}{% set _ = order.append(('tonight', '🎲 Tonight')) %}{% endif %}
-{% if tcfg.kid and has_ideas %}{% set _ = order.append(('ideas', 'Projects')) %}{% endif %}
+{% if (tcfg.kid or tcfg.projects) and has_ideas %}{% set _ = order.append(('ideas', 'Projects')) %}{% endif %}
 {% if has_signal %}{% set _ = order.append(('signal', 'Signal')) %}{% endif %}
 {% if trynext %}{% set _ = order.append(('trynext', 'Try next')) %}{% endif %}
 {% if has_tools %}{% set _ = order.append(('tools', 'Tools')) %}{% endif %}
 {% if has_ref %}{% set _ = order.append(('reference', 'Reference')) %}{% endif %}
-{% if not tcfg.kid and has_ideas %}{% set _ = order.append(('ideas', 'Explore')) %}{% endif %}
+{% if not (tcfg.kid or tcfg.projects) and has_ideas %}{% set _ = order.append(('ideas', 'Explore')) %}{% endif %}
 {% set num = {} %}{% for id, _ in order %}{% set _ = num.update({id: '%02d' % loop.index}) %}{% endfor %}
 
 <section class="hero topic">
@@ -177,18 +177,29 @@
 <section id="ideas" class="block">
   {% if tcfg.kid %}
   <header class="sec"><span class="idx">{{ num['ideas'] }}</span><h2>This week's projects</h2><p>Easiest first{% if ideas_total > ideas|length %} ({{ ideas|length }} of {{ ideas_total }}, a new set every Saturday){% endif %}. Each one fits in a short session. <button type="button" id="surprise" class="btn ghost small" hidden>↻ Pick one for us</button></p></header>
+  {% elif tcfg.projects %}
+  <header class="sec"><span class="idx">{{ num['ideas'] }}</span><h2>Build something</h2><p>{{ ideas|length }} projects, easiest first, each with a full plan or walkthrough. <button type="button" id="surprise" class="btn ghost small" hidden>↻ Pick one for me</button></p></header>
+  <div class="seg proj-filter" role="group" aria-label="Filter projects" hidden>
+    <button type="button" class="on" data-f="" aria-pressed="true">All</button><button type="button" data-f="hand" aria-pressed="false">🪚 Hand tools</button><button type="button" data-f="power" aria-pressed="false">🔌 Power tools</button><button type="button" data-f="quick" aria-pressed="false">⏱ A day or less</button><button type="button" data-f="kid" aria-pressed="false">🧒 With a kid</button>
+  </div>
   {% else %}
   <header class="sec"><span class="idx">{{ num['ideas'] }}</span><h2>Explore</h2><p>Project ideas, roughly easiest first{% if ideas_total > ideas|length %} ({{ ideas|length }} of {{ ideas_total }}, a new set every Saturday){% endif %}. <button type="button" id="surprise" class="btn ghost small" hidden>↻ Surprise me</button></p></header>
   {% endif %}
   {% if ideas %}
   <div class="cards">
   {% for i in ideas %}
-    <article class="card idea" id="idea-{{ loop.index }}">
+    <article class="card idea" id="idea-{{ loop.index }}"{% if i.kind %} data-f="{{ 'hand power' if i.kind == 'both' else i.kind }}{% if i.kid %} kid{% endif %}{% if 'weekend' not in i.time %} quick{% endif %}"{% endif %}>
       <h3>{{ i.title }}</h3>
       <p>{{ i.desc }}</p>
       {% if i.blocks %}<p class="blocks">{% for b in i.blocks %}<span class="blk blk-{{ b.c }}">{{ b.t }}</span>{% endfor %}</p>{% endif %}
       {% if i.tip %}<p class="grownup"><b>Grown-up tip:</b> {{ i.tip }}</p>{% endif %}
+      {% if i.tools %}
+      <dl class="spec"><dt>Tools</dt><dd>{{ i.tools }}</dd><dt>Wood</dt><dd>{{ i.needs }}</dd><dt>Teaches</dt><dd>{{ i.learn }}</dd></dl>
+      <p class="proj-foot"><span class="tag lvl-{{ i.level|lower }}">{{ i.level }}</span> <span class="tag">{{ {'hand': '🪚 Hand tools', 'power': '🔌 Power tools', 'both': '🪚 + 🔌 Either'}[i.kind] }}</span> <span class="meta-in">{{ i.time }}</span></p>
+      <p class="proj-plan"><a class="btn small" href="{{ i.url }}">Open the plan →</a> <span class="meta-in">{{ i.plan }}</span></p>
+      {% else %}
       <p class="meta"><span class="tag lvl-{{ i.level|lower }}">{{ i.level }}</span> {{ i.time }}{% if i.needs %} · needs: {{ i.needs }}{% endif %}{% if i.url %} · <a href="{{ i.url }}">step-by-step</a>{% endif %}</p>
+      {% endif %}
     </article>
   {% endfor %}
   </div>
