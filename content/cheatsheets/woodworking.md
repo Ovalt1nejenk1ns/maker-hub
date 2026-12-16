@@ -18,6 +18,20 @@ Plan your cuts from actual dimensions. Check with a tape measure; plywood is oft
 Board feet = thickness (in) × width (in) × length (in) ÷ 144.
 Example: a 1" × 6" × 96" board = 1 × 6 × 96 ÷ 144 = 4 board feet. (For rough-sawn lumber, thickness is quoted in quarters: 4/4 = 1", 8/4 = 2".)
 
+## Which tool for which cut
+
+| Job | Hand tool | Power tool |
+|---|---|---|
+| Cut a board to length (crosscut) | Pull saw or crosscut saw with a bench hook | Miter saw, or a circular saw against a speed square |
+| Cut along the grain (rip) | Rip saw | Table saw with fence, or a circular saw against a clamped straightedge |
+| Break down plywood | Not worth it by hand | Circular saw and straightedge, sheet fully supported on foam or scrap 2×4s |
+| Cut a curve | Coping saw | Jigsaw |
+| Flatten or square an edge | Hand plane | Table saw, or a router with a straightedge |
+| Cut a slot (dado) | Saw, chisel, router plane | Router with a straight bit |
+| Smooth a surface | Smoothing plane, card scraper | Random orbit sander |
+
+**Straighter circular saw cuts.** Clamp a straight board to the work for the saw's base to ride against. Set the blade about ¼" deeper than the wood is thick, and support the board so the cut can't close up and pinch the blade, because that is what causes kickback.
+
 ## Common joints
 
 | Joint | Good for | Notes |
