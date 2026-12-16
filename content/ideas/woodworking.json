@@ -1,5 +1,30 @@
 [
   {
+    "title": "Koala family puzzle",
+    "level": "Beginner",
+    "time": "1 evening",
+    "kind": "power",
+    "tools": "Scroll saw, sander",
+    "needs": "Scrap hardwood or pine, about ¾ in. thick",
+    "desc": "A free-standing animal puzzle cut from one block with the scroll saw. The free pattern comes from a book of puzzles made to be cut in about 20 minutes. You cut; a kid can sand, paint and take it apart forever.",
+    "learn": "Following a curved line and turning tight corners",
+    "url": "https://news.foxchapelpublishing.com/scroll-saw/free-scroll-saw-pattern-koala-animal-puzzle.html/page/2/?et_blog",
+    "plan": "Fox Chapel, free pattern",
+    "kid": true
+  },
+  {
+    "title": "Scroll saw Christmas ornaments",
+    "level": "Beginner",
+    "time": "1 evening",
+    "kind": "power",
+    "tools": "Scroll saw, drill with a small bit, sandpaper",
+    "needs": "Thin hardwood or plywood scraps",
+    "desc": "Five free patterns from Steve Good. Glue the pattern on, drill a starter hole, thread the blade through and cut the inside shapes first.",
+    "learn": "Inside cuts on a scroll saw",
+    "url": "https://scrollsawworkshop.blogspot.com/2025_11_13_archive.html",
+    "plan": "Scrollsaw Workshop, free pattern"
+  },
+  {
     "title": "Bench hooks",
     "level": "Beginner",
     "time": "1 evening",
@@ -9,7 +34,8 @@
     "desc": "A pair of small stops that hold a board still while you saw by hand. They sit on any table or bench and make every later hand-tool project easier.",
     "learn": "Sawing to a line and planing a board flat and square",
     "url": "https://www.popularwoodworking.com/projects/make-a-pair-of-bench-hooks/",
-    "plan": "Popular Woodworking"
+    "plan": "Popular Woodworking",
+    "extra": "Hand plane"
   },
   {
     "title": "One-board birdhouse",
@@ -35,7 +61,8 @@
     "learn": "Simple box assembly",
     "url": "https://www.leevalley.com/en-us/discover/projects/2020/march/kids-build-a-toolbox",
     "plan": "Lee Valley",
-    "kid": true
+    "kid": true,
+    "extra": "Check the plan first"
   },
   {
     "title": "Simple step stool",
@@ -67,7 +94,7 @@
     "level": "Beginner",
     "time": "1 afternoon",
     "kind": "power",
-    "tools": "Miter saw, brad nailer, sander",
+    "tools": "Miter saw, sander, brad nailer (or a hammer)",
     "needs": "3 cedar fence pickets, 1×3 and 1×2 boards",
     "desc": "A porch planter for the price of a few fence pickets. Ana White calls it her easiest planter to build.",
     "learn": "Fast, repeatable cuts and nailed joints",
@@ -144,7 +171,72 @@
     "desc": "Quiet work with two knives, no bench and no dust. Keep your other hand out of the blade's path and wear a cut-resistant glove on it.",
     "learn": "Reading grain direction",
     "url": "https://familyhandyman.com/project/how-to-hand-carve-a-wooden-spoon",
-    "plan": "Family Handyman"
+    "plan": "Family Handyman",
+    "extra": "Carving knife and hook knife"
+  },
+  {
+    "title": "Table saw crosscut sled",
+    "level": "Intermediate",
+    "time": "1 day",
+    "kind": "power",
+    "tools": "Table saw, drill, try square",
+    "needs": "¾ in. MDF and Baltic birch plywood, miter sliders, T-track",
+    "desc": "The best upgrade you can make for a table saw. It carries the board past the blade, so crosscuts come out square and small pieces stay under control. Keep your hands clear of the spot where the blade exits the back fence.",
+    "learn": "Squaring a fence to the blade",
+    "url": "https://www.familyhandyman.com/project/crosscuts-with-a-table-saw-sled/",
+    "plan": "Family Handyman",
+    "extra": "Dado blade for the T-track slots"
+  },
+  {
+    "title": "Maple and walnut chessboard",
+    "level": "Intermediate",
+    "time": "1 weekend",
+    "kind": "power",
+    "tools": "Table saw, miter saw, sander, clamps",
+    "needs": "5 × 36 in. boards of maple and walnut, glue, polyurethane",
+    "desc": "Glue up stripes, crosscut them, flip every other strip and glue again. It looks far harder than it is, and it's a fine thing to leave out on game night. Use a crosscut sled for the second round of cuts.",
+    "learn": "Accurate repeat cuts and two-stage glue-ups",
+    "url": "https://www.instructables.com/Chess-Board-3",
+    "plan": "Instructables"
+  },
+  {
+    "title": "Rolling miter saw stand",
+    "level": "Intermediate",
+    "time": "1 weekend",
+    "kind": "power",
+    "tools": "Miter saw, table or circular saw, drill, brad nailer",
+    "needs": "2×4s, 2×6s, plywood or MDF, casters",
+    "desc": "Gives your miter saw a permanent home, with support on both sides for long boards. The stand and bench plans are both free to print.",
+    "learn": "Building square, sturdy frames",
+    "url": "https://www.shanty-2-chic.com/how-to-build-a-miter-saw-stand/",
+    "plan": "Shanty 2 Chic",
+    "extra": "Pocket-hole jig"
+  },
+  {
+    "title": "Splined keepsake box",
+    "level": "Intermediate",
+    "time": "1 weekend",
+    "kind": "power",
+    "tools": "Miter saw, router with a rabbeting bit, sander, drill",
+    "needs": "Poplar, walnut scraps, ¼ in. plywood, ⅛ in. glass, hinges",
+    "desc": "A mitered box with contrasting splines in the corners and a picture frame for a lid. The splines look fancy, but their real job is to make a weak corner strong.",
+    "learn": "Tight miters and spline joints",
+    "url": "https://www.woodshopdiaries.com/diy-wooden-keepsake-box-splines/",
+    "plan": "Woodshop Diaries",
+    "extra": "Chisel and a frame clamp"
+  },
+  {
+    "title": "Walnut serving tray",
+    "level": "Intermediate",
+    "time": "1 weekend",
+    "kind": "power",
+    "tools": "Table saw, miter saw, router with a flush-trim bit, jigsaw, drill",
+    "needs": "½ in. walnut, pine and plywood for the jigs",
+    "desc": "Box-jointed corners and handles routed from a template. You build two jigs along the way that you'll use again.",
+    "learn": "Box joints and template routing",
+    "url": "https://www.thisoldhouse.com/woodworking/diy-serving-tray",
+    "plan": "This Old House",
+    "extra": "Dado blade set"
   },
   {
     "title": "Peg rail with shelf",
@@ -156,7 +248,8 @@
     "desc": "A modern take on the Shaker peg rail for coats and backpacks. Mount it into studs if it will carry real weight.",
     "learn": "Evenly spaced holes and pocket-hole joints",
     "url": "https://abeautifulmess.com/modern-peg-rail-shelf-diy/",
-    "plan": "A Beautiful Mess"
+    "plan": "A Beautiful Mess",
+    "extra": "Pocket-hole jig"
   },
   {
     "title": "Shooting board",
@@ -168,7 +261,8 @@
     "desc": "Guides a hand plane so you can trim board ends perfectly square. This design doubles as a bench hook, and comes with a video and a drawing.",
     "learn": "Housing joints and checking for square",
     "url": "https://www.theenglishwoodworker.com/how-to-make-a-shooting-board-video/",
-    "plan": "The English Woodworker"
+    "plan": "The English Woodworker",
+    "extra": "Hand plane"
   },
   {
     "title": "Dice tower, hand tools only",
@@ -180,14 +274,15 @@
     "desc": "A game-night dice tower made without a single power tool. Small parts make it good practice without much lumber.",
     "learn": "Flattening and squaring small parts by hand",
     "url": "https://www.instructables.com/Wooden-Dice-Tower-Hand-Tools-Only/",
-    "plan": "Instructables"
+    "plan": "Instructables",
+    "extra": "Hand plane"
   },
   {
     "title": "Floating shelf",
     "level": "Intermediate",
     "time": "1 weekend",
     "kind": "power",
-    "tools": "Circular saw with a guide, drill, brad nailer, sander, stud finder",
+    "tools": "Circular saw with a guide, drill, sander, stud finder, brad nailer (or a hammer)",
     "needs": "½ in. oak plywood, iron-on or stick-on veneer, a 2×4 cleat",
     "desc": "A hollow box that slides over a cleat screwed to the wall. The builders say theirs hold about 50 lb each when fixed to studs.",
     "learn": "Guided saw cuts and edge veneer",
@@ -204,7 +299,8 @@
     "desc": "Make the tool you'll reach for on every chisel job. Watch Roy Underhill build one on The Woodwright's Shop.",
     "learn": "Chopping a tapered through-mortise",
     "url": "https://www.pbs.org/video/big-ash-mallet-jn5sfd",
-    "plan": "PBS video"
+    "plan": "PBS video",
+    "extra": "Chisels and a hand plane"
   },
   {
     "title": "Small oak bookcase",
@@ -216,7 +312,8 @@
     "desc": "Real furniture with a circular saw and a router, no table saw needed. Shelves sit in routed slots, so the joints carry the load.",
     "learn": "Dadoes with a router and shop-made jig",
     "url": "https://www.woodworkersjournal.com/video-building-classic-bookcase/",
-    "plan": "Woodworker's Journal"
+    "plan": "Woodworker's Journal",
+    "extra": "Doweling jig"
   },
   {
     "title": "Hand-cut dovetail box",
@@ -228,6 +325,7 @@
     "desc": "Learn the joint from this walkthrough, then cut four corners and you have a box. Expect the second one to look much better than the first.",
     "learn": "The through dovetail",
     "url": "https://anneofalltrades.squarespace.com/blog/2019/5/1/learn-to-cut-dovetails-by-hand",
-    "plan": "Anne of All Trades"
+    "plan": "Anne of All Trades",
+    "extra": "Dovetail saw, chisels, marking gauge"
   }
 ]
