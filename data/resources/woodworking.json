@@ -1,5 +1,30 @@
 [
   {
+    "group": "Free plans",
+    "items": [
+      {
+        "title": "Ana White plan catalog",
+        "url": "https://www.ana-white.com/plans",
+        "note": "Over 1,700 free plans, mostly for a drill, a saw and store-bought lumber."
+      },
+      {
+        "title": "Woodgears",
+        "url": "https://woodgears.ca/",
+        "note": "Matthias Wandel's builds, jigs and shop-made machines."
+      },
+      {
+        "title": "Common Woodworking",
+        "url": "https://commonwoodworking.com/",
+        "note": "Paul Sellers' beginner hand-tool lessons and projects."
+      },
+      {
+        "title": "Saws on Skates",
+        "url": "https://sawsonskates.com/",
+        "note": "Beginner projects and shop storage with a few power tools."
+      }
+    ]
+  },
+  {
     "group": "Reading",
     "items": [
       {
