@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% set active = 'trends' %}
+{% block title %}Trends · {{ cfg.SITE_TITLE }}{% endblock %}
+{% block body %}
+<section class="hero topic">
+  <p class="eyebrow"><a href="../index.html">Hub</a> / Trends · refreshed <time data-ago datetime="{{ trends.updated }}">{{ trends.updated }}</time></p>
+  <h1>⚡ <span class="grad">Trends</span></h1>
+  <p class="lede">Hand-picked projects, releases and deals for my gear and hobbies. New picks every Tuesday and Friday.</p>
+</section>
+
+<section class="tops" aria-label="Top stories">{% for t in trends.tiles %}{% include "_top_story.html" %}{% endfor %}</section>
+
+<nav class="subnav" aria-label="Trends sections">
+  {% for s in trends.sections %}<a href="#{{ s.id }}">{{ s.icon }} {{ s.short }}</a>{% endfor %}
+</nav>
+
+{% if trends.owned %}
+<p class="gearbar"><button type="button" id="gear" class="btn ghost" aria-pressed="false" hidden>★ Only gear I own ({{ trends.owned }})</button></p>
+{% endif %}
+
+{% for s in trends.sections %}
+<section id="{{ s.id }}" class="block trend-sec" style="--tc:var({{ s.accent }})">
+  <header class="sec"><span class="idx">{{ '%02d' % loop.index }}</span><h2>{{ s.icon }} {{ s.name }}</h2></header>
+  {% if s.type == 'links' %}
+  <div class="jumps">{% for l in s["items"] %}<a href="{{ l.url }}">{{ l.icon }} {{ l.text }}</a>{% endfor %}</div>
+  {% else %}
+  <div class="cards">
+  {% for c in s["items"] %}
+    <article class="card trend{% if c.own %} own{% endif %}" id="{{ c.id }}">
+      <h3><span class="ico">{{ c.icon }}</span> {% if c.links %}<a href="{{ c.links[0].url }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h3>
+      {% if c.sub %}<p class="meta">{{ c.sub }}</p>{% endif %}
+      <p>{{ c.desc }}</p>
+      <div class="trend-foot">
+        {% if c.stats %}<p class="facts">{% for x in c.stats %}<span class="fact{% if x.hot %} hot{% endif %}">{{ x.text }}</span>{% endfor %}</p>{% endif %}
+        {% if c.links %}<p class="trend-links">{% for l in c.links %}<a href="{{ l.url }}">{{ l.text }} →</a>{% endfor %}</p>{% endif %}
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+  {% endif %}
+</section>
+{% endfor %}
+{% endblock %}

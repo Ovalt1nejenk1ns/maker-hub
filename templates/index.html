@@ -14,6 +14,14 @@
   </div>
 </section>
 
+{% if trends %}
+<section id="trends" class="block">
+  <header class="sec"><span class="idx">★</span><h2>Top stories</h2><p>Picked for my gear and hobbies · refreshed <time data-ago datetime="{{ trends.updated }}">{{ trends.updated }}</time></p></header>
+  <div class="tops">{% for t in trends.tiles %}{% include "_top_story.html" %}{% endfor %}</div>
+  <p class="more"><a class="btn" href="trends/index.html">See all {{ trends.count }} picks →</a></p>
+</section>
+{% endif %}
+
 <section id="signal" class="block">
   <header class="sec"><span class="idx">01</span><h2>Signal</h2><p>The newest news across every topic, plus what Hacker News is saying about the tech ones.</p></header>
   <div class="split">
