@@ -9,25 +9,29 @@ window.TRENDS = {
       "icon": "📊",
       "label": "Power BI Drops Python Visuals",
       "text": "Python and R visuals stop working in published reports in May 2027",
-      "color": "amber"
+      "color": "amber",
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#power-bi-is-retiring-python-and-r-visuals"
     },
     {
       "icon": "🗺️",
       "label": "A Family Game for Your CYD",
       "text": "ECHO//SEEK puts story quests and radio hide and seek on the Cheap Yellow Display",
-      "color": "cyan"
+      "color": "cyan",
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#jheinrichk-echo-seek-cyd"
     },
     {
       "icon": "🐉",
       "label": "Spyro Returns Apr 2",
       "text": "The Game Awards also showed The Simpsons: Hit & Run and It Takes Another Two",
-      "color": "purple"
+      "color": "purple",
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#spyro-simpsons-and-more-at-the-game-awards"
     },
     {
       "icon": "🏷️",
       "label": "Maker Deals Ending Soon",
       "text": "Adafruit 15% off to Dec 20; Arduino kits and robots on sale to Dec 30",
-      "color": "green"
+      "color": "green",
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#s-deals-on-your-gear"
     }
   ],
   "sections": [
