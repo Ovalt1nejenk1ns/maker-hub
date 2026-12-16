@@ -32,13 +32,18 @@ TOPICS = {
         "color": "#e0b36a",       # accent used for this topic across the site
         "label": "Woodworking",
         "icon": "🪵",
-        "blurb": "CAD/CAM, CNC, joinery tools and shop projects.",
-        "github_queries": [
-            "topic:woodworking pushed:>{since} stars:>10",
-            "topic:cnc pushed:>{since} stars:>100",
-        ],
-        "hn_query": "woodworking",
-        "news_feeds": [("Lost Art Press", "https://blog.lostartpress.com/feed/"), ("Wood and Shop", "https://woodandshop.com/feed/")],
+        "blurb": "Projects to build with hand tools and power tools, with plans, how-to videos and shop basics.",
+        "projects": True,          # projects come first, all of them, with tool filters
+        "github_queries": [],      # GitHub's woodworking repos are nearly all CNC software
+        "hn_query": None,
+        "skip": r"\bcnc\b|laser|xtool|giveaway",   # headlines and videos to leave out
+        "news_feeds": [("Wood and Shop", "https://woodandshop.com/feed/"), ("Saws on Skates", "https://sawsonskates.com/feed/"),
+                       ("Lost Art Press", "https://blog.lostartpress.com/feed/")],
+        "video_feeds": [("Paul Sellers", "https://www.youtube.com/feeds/videos.xml?channel_id=UCc3EpWncNq5QL0QhwUNQb7w"),
+                        ("Rex Krueger", "https://www.youtube.com/feeds/videos.xml?channel_id=UCj4SLNED1DiNPHComZTCbzw"),
+                        ("Wood By Wright", "https://www.youtube.com/feeds/videos.xml?channel_id=UCQNFJVAUF-qWtK0dawxcOaQ"),
+                        ("DIY Montreal", "https://www.youtube.com/feeds/videos.xml?channel_id=UCCvA0z4c_gJnlbCzvGtTX5w"),
+                        ("Bourbon Moth", "https://www.youtube.com/feeds/videos.xml?channel_id=UCQ_bmgSrYsQS0LboA_tZpEw")],
     },
     "robotics": {
         "short": "Robotics",          # compact label for nav chips
