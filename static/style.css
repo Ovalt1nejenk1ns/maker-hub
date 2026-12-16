@@ -310,3 +310,26 @@ footer{display:flex;justify-content:center;align-items:center;gap:10px;color:var
 .idea .meta a{color:var(--tc)}
 body.kid .card.idea{border-radius:18px}
 body.kid .card.idea h3{font-size:1.12rem}
+
+/* ---- Trends (trends.js -> templates/trends.html) ---- */
+.tops{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:8px 0 14px}
+.top-story{display:flex;flex-direction:column;gap:4px;padding:18px 20px;border:1px solid color-mix(in srgb,var(--tc) 35%,transparent);border-radius:var(--r);background:linear-gradient(160deg,color-mix(in srgb,var(--tc) 11%,transparent),transparent 60%),var(--panel);transition:all .2s}
+.top-story:hover{border-color:var(--tc);box-shadow:0 0 34px -14px var(--tc);transform:translateY(-2px);color:var(--text)}
+.top-story .ico{font-size:1.6rem}
+.top-story .name{font-weight:600;font-size:1.08rem;line-height:1.25}
+.top-story .blurb{color:var(--soft);font-size:.9rem}
+.more{margin:0}
+.gearbar{margin:10px 0 0}
+.gearbar .btn[aria-pressed=true]{background:var(--tc);color:#03050a}
+.trend{display:flex;flex-direction:column;border-top:2px solid color-mix(in srgb,var(--tc) 55%,transparent);scroll-margin-top:130px}
+.trend:target{border-color:var(--tc);box-shadow:0 0 30px -10px var(--tc)}
+.trend.own{border-color:color-mix(in srgb,var(--up) 55%,transparent)}
+.trend-foot{margin-top:auto;padding-top:6px}
+.trend .facts{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 8px}
+.fact{font:.72rem var(--mono);padding:2px 8px;border-radius:6px;background:rgba(255,255,255,.05);color:var(--soft)}
+.fact.hot{background:color-mix(in srgb,var(--tc) 14%,transparent);color:var(--tc)}
+.trend.own .fact.hot:first-child{background:rgba(124,255,155,.14);color:var(--up)}
+.trend-links{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0!important;font:.8rem var(--mono)}
+.trend-links a{color:var(--tc)}.trend-links a:hover{color:var(--text)}
+.gear-only .trend:not(.own),.gear-only .trend-sec:not(:has(.own)){display:none}
+@media(max-width:720px){.tops{grid-template-columns:1fr}.trend{scroll-margin-top:160px}}

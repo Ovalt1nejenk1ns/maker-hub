@@ -87,6 +87,16 @@
     });
   }
 
+  /* Trends: show only cards for gear I own */
+  var gear = document.getElementById("gear");
+  if (gear) {
+    gear.hidden = false;
+    gear.addEventListener("click", function () {
+      var on = document.body.classList.toggle("gear-only");
+      gear.setAttribute("aria-pressed", on);
+    });
+  }
+
   /* Game night picker: filter the shelf by players and time, then "roll" for a game */
   [].forEach.call(document.querySelectorAll(".picker"), function (box) {
     var shelf = JSON.parse(box.getAttribute("data-shelf") || "[]");
