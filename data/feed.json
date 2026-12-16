@@ -17,7 +17,7 @@
           "url": "https://github.com/scikit-learn/scikit-learn",
           "desc": "scikit-learn: machine learning in Python",
           "language": "Python",
-          "stars": 68543,
+          "stars": 68544,
           "created": "2010-08-17",
           "pushed": "2026-12-16"
         },
@@ -35,7 +35,7 @@
           "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
           "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
           "language": "Python",
-          "stars": 60737,
+          "stars": 60739,
           "created": "2025-10-19",
           "pushed": "2026-12-14"
         },
@@ -44,7 +44,7 @@
           "url": "https://github.com/metabase/metabase",
           "desc": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
           "language": "Clojure",
-          "stars": 50970,
+          "stars": 50971,
           "created": "2015-02-02",
           "pushed": "2026-12-16"
         },
@@ -53,7 +53,7 @@
           "url": "https://github.com/pandas-dev/pandas",
           "desc": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
           "language": "Python",
-          "stars": 50795,
+          "stars": 50796,
           "created": "2010-08-24",
           "pushed": "2026-12-16"
         },
@@ -62,7 +62,7 @@
           "url": "https://github.com/streamlit/streamlit",
           "desc": "Streamlit — The agent-native framework for data apps and dashboards.",
           "language": "Python",
-          "stars": 46790,
+          "stars": 46793,
           "created": "2019-08-24",
           "pushed": "2026-12-16"
         },
@@ -167,7 +167,7 @@
           "url": "https://github.com/FreeCAD/FreeCAD",
           "desc": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
           "language": "C++",
-          "stars": 36624,
+          "stars": 36625,
           "created": "2012-09-09",
           "pushed": "2026-12-16"
         },
@@ -308,100 +308,26 @@
       "videos": []
     },
     "woodworking": {
-      "repos": [
-        {
-          "name": "cncjs/cncjs",
-          "url": "https://github.com/cncjs/cncjs",
-          "desc": "A web-based interface for CNC milling controller running Grbl, Marlin, Smoothieware, or TinyG.",
-          "language": "JavaScript",
-          "stars": 2677,
-          "created": "2015-08-21",
-          "pushed": "2026-12-14"
-        },
-        {
-          "name": "winder/Universal-G-Code-Sender",
-          "url": "https://github.com/winder/Universal-G-Code-Sender",
-          "desc": "A cross-platform G-Code sender for GRBL, Smoothieware, TinyG and G2core.",
-          "language": "Java",
-          "stars": 2298,
-          "created": "2012-06-26",
-          "pushed": "2026-12-05"
-        },
-        {
-          "name": "microsoft/maker.js",
-          "url": "https://github.com/microsoft/maker.js",
-          "desc": "📐⚙ 2D vector line drawing and shape modeling for CNC and laser cutters.",
-          "language": "TypeScript",
-          "stars": 2081,
-          "created": "2015-05-08",
-          "pushed": "2026-12-11"
-        },
-        {
-          "name": "luc-github/ESP3D",
-          "url": "https://github.com/luc-github/ESP3D",
-          "desc": "FW for ESP8266/ESP8285/ESP32 used with 3D printer",
-          "language": "C",
-          "stars": 2018,
-          "created": "2015-04-16",
-          "pushed": "2026-12-14"
-        },
-        {
-          "name": "GridSpace/grid-apps",
-          "url": "https://github.com/GridSpace/grid-apps",
-          "desc": "Browser-based Slicer for 3D Printing, CAM, Laser (Kiri:Moto) and mesh editor (Mesh:Tool)",
-          "language": "JavaScript",
-          "stars": 957,
-          "created": "2017-04-18",
-          "pushed": "2026-12-09"
-        },
-        {
-          "name": "LaserWeb/LaserWeb4",
-          "url": "https://github.com/LaserWeb/LaserWeb4",
-          "desc": "Collaborative effort on the next version of LaserWeb / CNCWeb",
-          "language": "JavaScript",
-          "stars": 810,
-          "created": "2016-08-29",
-          "pushed": "2026-12-08"
-        },
-        {
-          "name": "synthetos/g2",
-          "url": "https://github.com/synthetos/g2",
-          "desc": "g2core - The Next Generation",
-          "language": "C++",
-          "stars": 680,
-          "created": "2013-03-09",
-          "pushed": "2026-12-10"
-        },
-        {
-          "name": "OpenTS-Developers/OpenTS",
-          "url": "https://github.com/OpenTS-Developers/OpenTS",
-          "desc": "A modern and faithful open source rebuild of the Tiberian Sun engine.",
-          "language": "C++",
-          "stars": 670,
-          "created": "2026-06-28",
-          "pushed": "2026-12-16"
-        }
-      ],
-      "hn": [
-        {
-          "title": "Francis Fukuyama: Against the Grain – Building Furniture",
-          "points": 7,
-          "url": "https://www.aarp.org/family-relationships/furniture-woodworking-fukuyama/",
-          "hn_url": "https://news.ycombinator.com/item?id=50912673"
-        }
-      ],
+      "repos": [],
+      "hn": [],
       "news": [
-        {
-          "title": "The Making of the Cover of ‘Axis Mundi’",
-          "url": "https://blog.lostartpress.com/2026/12/14/the-making-of-the-cover-of-axis-mundi/",
-          "date": "2026-12-14",
-          "source": "Lost Art Press"
-        },
         {
           "title": "Woodworking Classes for Christmas!",
           "url": "https://woodandshop.com/woodworking-classes-for-christmas-2027-schedule/",
           "date": "2026-12-14",
           "source": "Wood and Shop"
+        },
+        {
+          "title": "Why Polycrylic Sticks Together (and How to Prevent It)",
+          "url": "https://sawsonskates.com/polycrylic-sticking/",
+          "date": "2026-12-14",
+          "source": "Saws on Skates"
+        },
+        {
+          "title": "The Making of the Cover of ‘Axis Mundi’",
+          "url": "https://blog.lostartpress.com/2026/12/14/the-making-of-the-cover-of-axis-mundi/",
+          "date": "2026-12-14",
+          "source": "Lost Art Press"
         },
         {
           "title": "LAP Open Wire, Dec. 12, 2026",
@@ -432,15 +358,66 @@
           "url": "https://blog.lostartpress.com/2026/12/06/excerpt-spoon-rack-from-smalls/",
           "date": "2026-12-06",
           "source": "Lost Art Press"
-        },
-        {
-          "title": "CRAZY EASY way to Make a Rabbet Joint with a Rabbet Plane",
-          "url": "https://woodandshop.com/make-a-rabbet-joint-with-rabbet-plane/",
-          "date": "2026-12-03",
-          "source": "Wood and Shop"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "title": "Use this old trick to get your boards flat.",
+          "url": "https://www.youtube.com/shorts/t89omwQWpbY",
+          "date": "2026-12-15",
+          "thumb": "https://i1.ytimg.com/vi/t89omwQWpbY/hqdefault.jpg",
+          "source": "Rex Krueger"
+        },
+        {
+          "title": "Finishing the Hope Chest! LITERALY!!!",
+          "url": "https://www.youtube.com/shorts/cD0Hqga3la0",
+          "date": "2026-12-14",
+          "thumb": "https://i4.ytimg.com/vi/cD0Hqga3la0/hqdefault.jpg",
+          "source": "Wood By Wright"
+        },
+        {
+          "title": "I Messed Up On The Hope Chest | Part 6",
+          "url": "https://www.youtube.com/watch?v=35VUF3hTPPM",
+          "date": "2026-12-12",
+          "thumb": "https://i4.ytimg.com/vi/35VUF3hTPPM/hqdefault.jpg",
+          "source": "Wood By Wright"
+        },
+        {
+          "title": "Woodshop Upgrade || Ultimate Small Shop Workbench",
+          "url": "https://www.youtube.com/watch?v=0WIyybfmjeU",
+          "date": "2026-12-12",
+          "thumb": "https://i1.ytimg.com/vi/0WIyybfmjeU/hqdefault.jpg",
+          "source": "Bourbon Moth"
+        },
+        {
+          "title": "Christmas Gift Guide | Paul Sellers",
+          "url": "https://www.youtube.com/watch?v=KGqjgjDUbDk",
+          "date": "2026-12-11",
+          "thumb": "https://i4.ytimg.com/vi/KGqjgjDUbDk/hqdefault.jpg",
+          "source": "Paul Sellers"
+        },
+        {
+          "title": "Even better than a marking knife.",
+          "url": "https://www.youtube.com/shorts/pgUbBZCexxk",
+          "date": "2026-12-10",
+          "thumb": "https://i1.ytimg.com/vi/pgUbBZCexxk/hqdefault.jpg",
+          "source": "Rex Krueger"
+        },
+        {
+          "title": "A New Way To Learn Hand tools",
+          "url": "https://www.youtube.com/watch?v=JZssqlvgXuA",
+          "date": "2026-12-10",
+          "thumb": "https://i3.ytimg.com/vi/JZssqlvgXuA/hqdefault.jpg",
+          "source": "Wood By Wright"
+        },
+        {
+          "title": "Timber Framers Know How to Build a Sawhorse",
+          "url": "https://www.youtube.com/watch?v=aCHuMKHP6AY",
+          "date": "2026-12-09",
+          "thumb": "https://i2.ytimg.com/vi/aCHuMKHP6AY/hqdefault.jpg",
+          "source": "Rex Krueger"
+        }
+      ]
     },
     "robotics": {
       "repos": [
@@ -485,7 +462,7 @@
           "url": "https://github.com/justcallmekoko/ESP32Marauder",
           "desc": "A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32",
           "language": "C++",
-          "stars": 13454,
+          "stars": 13453,
           "created": "2019-09-13",
           "pushed": "2026-12-16"
         },
@@ -617,7 +594,7 @@
           "url": "https://github.com/cathrynlavery/diagram-design",
           "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
           "language": "HTML",
-          "stars": 82480,
+          "stars": 82487,
           "created": "2026-04-16",
           "pushed": "2026-12-16"
         },
@@ -626,7 +603,7 @@
           "url": "https://github.com/netdata/netdata",
           "desc": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
           "language": "Go",
-          "stars": 81930,
+          "stars": 81931,
           "created": "2013-06-17",
           "pushed": "2026-12-16"
         },
@@ -653,7 +630,7 @@
           "url": "https://github.com/apache/echarts",
           "desc": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
           "language": "TypeScript",
-          "stars": 67964,
+          "stars": 67965,
           "created": "2013-04-03",
           "pushed": "2026-12-15"
         },
@@ -662,7 +639,7 @@
           "url": "https://github.com/metabase/metabase",
           "desc": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
           "language": "Clojure",
-          "stars": 50970,
+          "stars": 50971,
           "created": "2015-02-02",
           "pushed": "2026-12-16"
         },
@@ -671,7 +648,7 @@
           "url": "https://github.com/pandas-dev/pandas",
           "desc": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
           "language": "Python",
-          "stars": 50795,
+          "stars": 50796,
           "created": "2010-08-24",
           "pushed": "2026-12-16"
         }
@@ -791,6 +768,13 @@
       ],
       "videos": [
         {
+          "title": "Look Back - 12/16/26",
+          "url": "https://www.youtube.com/watch?v=3kRHXVJzI6o",
+          "date": "2026-12-16",
+          "thumb": "https://i4.ytimg.com/vi/3kRHXVJzI6o/hqdefault.jpg",
+          "source": "The Dice Tower"
+        },
+        {
           "title": "Don't skip Parks Europe just because you've played the original!",
           "url": "https://www.youtube.com/shorts/117rTM8XYYM",
           "date": "2026-12-16",
@@ -802,13 +786,6 @@
           "url": "https://www.youtube.com/watch?v=JfwPkUu-JxY",
           "date": "2026-12-16",
           "thumb": "https://i3.ytimg.com/vi/JfwPkUu-JxY/hqdefault.jpg",
-          "source": "The Dice Tower"
-        },
-        {
-          "title": "Audience HOT Takes: Keep Rulebooks OUT of Boxes!",
-          "url": "https://www.youtube.com/watch?v=LDQWG6OBpIo",
-          "date": "2026-12-16",
-          "thumb": "https://i1.ytimg.com/vi/LDQWG6OBpIo/hqdefault.jpg",
           "source": "The Dice Tower"
         },
         {
@@ -855,7 +832,7 @@
           "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
           "desc": "BatteryHub - Rewritten in Rust",
           "language": "Rust",
-          "stars": 2145,
+          "stars": 2148,
           "created": "2026-11-22",
           "pushed": "2026-12-15"
         },
@@ -932,6 +909,12 @@
           "source": "PlayStation Blog"
         },
         {
+          "title": "Silver Palace Tops 11 Million Downloads, Showers Players in Free Pulls",
+          "url": "https://www.pushsquare.com/news/2026/12/silver-palace-tops-11-million-downloads-showers-players-in-free-pulls",
+          "date": "2026-12-16",
+          "source": "Push Square"
+        },
+        {
           "title": "Review: Professor Layton and the New World of Steam (PS5) - An Uneven But Enjoyable Puzzler",
           "url": "https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam",
           "date": "2026-12-16",
@@ -964,12 +947,6 @@
         {
           "title": "EA to Merge with Saudi Arabia's Savvy Games Group",
           "url": "https://www.pushsquare.com/news/2026/12/ea-to-merge-with-saudi-arabias-savvy-games-group",
-          "date": "2026-12-16",
-          "source": "Push Square"
-        },
-        {
-          "title": "Review: Queen's Domain (PS5) - A Good Reign Marred by Puzzling Decisions",
-          "url": "https://www.pushsquare.com/reviews/ps5/queens-domain",
           "date": "2026-12-16",
           "source": "Push Square"
         }
