@@ -26,7 +26,7 @@
           "url": "https://github.com/sansan0/TrendRadar",
           "desc": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
           "language": "TypeScript",
-          "stars": 64434,
+          "stars": 64435,
           "created": "2025-04-28",
           "pushed": "2026-12-06"
         },
@@ -35,7 +35,7 @@
           "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
           "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
           "language": "Python",
-          "stars": 60734,
+          "stars": 60737,
           "created": "2025-10-19",
           "pushed": "2026-12-14"
         },
@@ -62,7 +62,7 @@
           "url": "https://github.com/streamlit/streamlit",
           "desc": "Streamlit — The agent-native framework for data apps and dashboards.",
           "language": "Python",
-          "stars": 46788,
+          "stars": 46790,
           "created": "2019-08-24",
           "pushed": "2026-12-16"
         },
@@ -467,7 +467,7 @@
           "url": "https://github.com/espressif/arduino-esp32",
           "desc": "Arduino core for the ESP32 family of SoCs",
           "language": "C++",
-          "stars": 18009,
+          "stars": 18008,
           "created": "2016-10-06",
           "pushed": "2026-12-16"
         },
@@ -485,7 +485,7 @@
           "url": "https://github.com/justcallmekoko/ESP32Marauder",
           "desc": "A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32",
           "language": "C++",
-          "stars": 13455,
+          "stars": 13454,
           "created": "2019-09-13",
           "pushed": "2026-12-16"
         },
@@ -617,7 +617,7 @@
           "url": "https://github.com/cathrynlavery/diagram-design",
           "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
           "language": "HTML",
-          "stars": 82478,
+          "stars": 82480,
           "created": "2026-04-16",
           "pushed": "2026-12-16"
         },
@@ -932,6 +932,12 @@
           "source": "PlayStation Blog"
         },
         {
+          "title": "Review: Professor Layton and the New World of Steam (PS5) - An Uneven But Enjoyable Puzzler",
+          "url": "https://www.pushsquare.com/reviews/ps5/professor-layton-and-the-new-world-of-steam",
+          "date": "2026-12-16",
+          "source": "Push Square"
+        },
+        {
           "title": "Festive Cards from PS Studios and Beyond Bring Some Cheerful Holiday Spirit",
           "url": "https://www.pushsquare.com/news/2026/12/festive-cards-from-ps-studios-and-beyond-bring-some-cheerful-holiday-spirit",
           "date": "2026-12-16",
@@ -966,15 +972,16 @@
           "url": "https://www.pushsquare.com/reviews/ps5/queens-domain",
           "date": "2026-12-16",
           "source": "Push Square"
-        },
-        {
-          "title": "PS5 Fan Favourite Pragmata Reaches Another Sales Milestone",
-          "url": "https://www.pushsquare.com/news/2026/12/ps5-fan-favourite-pragmata-reaches-another-sales-milestone",
-          "date": "2026-12-16",
-          "source": "Push Square"
         }
       ],
       "videos": [
+        {
+          "title": "Armatus - Launch Trailer | PS5 Games",
+          "url": "https://www.youtube.com/watch?v=7iblWufbAPI",
+          "date": "2026-12-16",
+          "thumb": "https://i4.ytimg.com/vi/7iblWufbAPI/hqdefault.jpg",
+          "source": "PlayStation"
+        },
         {
           "title": "Rideshare \"Stimulator\" - Stimulation Depth Trailer | PS5 Games",
           "url": "https://www.youtube.com/watch?v=p9BF8Tq3sx4",
@@ -987,13 +994,6 @@
           "url": "https://www.youtube.com/watch?v=GokXWUoo9nk",
           "date": "2026-12-16",
           "thumb": "https://i4.ytimg.com/vi/GokXWUoo9nk/hqdefault.jpg",
-          "source": "PlayStation"
-        },
-        {
-          "title": "Where Winds Meet: Beyond - Jiangnan Expansion Gameplay Trailer | PS5 Games",
-          "url": "https://www.youtube.com/watch?v=8wonJxyZZVw",
-          "date": "2026-12-16",
-          "thumb": "https://i1.ytimg.com/vi/8wonJxyZZVw/hqdefault.jpg",
           "source": "PlayStation"
         },
         {
