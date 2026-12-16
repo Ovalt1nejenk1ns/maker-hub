@@ -96,7 +96,7 @@ def build_digest(feed, hist):
     if len(dates) >= 2:
         latest, since = dates[-1], dates[-2]
         for key, repos in hist.items():
-            if key not in config.TOPICS:
+            if not config.TOPICS.get(key, {}).get("github_queries"):
                 continue
             for name, pts in repos.items():
                 by_date = dict(pts)                      # one value per date, last wins
@@ -183,6 +183,10 @@ def main():
     for key in config.TOPICS:               # a topic added since the last refresh: empty until collect.py runs
         feed["topics"].setdefault(key, {"repos": [], "hn": [], "news": []})
         feed["topics"][key].setdefault("videos", [])
+        if not config.TOPICS[key].get("github_queries"):     # topic has no repo radar: ignore repos from older data
+            feed["topics"][key]["repos"] = []
+        if not config.TOPICS[key].get("hn_query"):
+            feed["topics"][key]["hn"] = []
     hist = defaultdict(lambda: defaultdict(list))  # topic -> repo -> [(date, stars)]
     hp = ROOT / "data/history.csv"
     if hp.exists():
@@ -227,7 +231,7 @@ def main():
         holes_pool = load_json(f"content/adjacent/{key}.json", [])
         shelf = load_json(f"content/shelf/{key}.json", [])           # games I own -> "what should we play?" picker
         trynext = this_week(load_json(f"content/trynext/{key}.json", []), n=6)   # "if you like X, try Y"
-        ideas = sorted(this_week(ideas_pool), key=lambda i: LEVELS.get(i["level"], 1))
+        ideas = sorted(ideas_pool if cfg.get("projects") else this_week(ideas_pool), key=lambda i: LEVELS.get(i["level"], 1))
         adjacent = this_week(holes_pool)
         sheet_html, sheet_toc = md_toc(f"content/cheatsheets/{key}.md")
         has_sheet = bool(sheet_html)

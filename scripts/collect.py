@@ -86,7 +86,7 @@ def _parse_date(raw):
         return raw[:10] if re.match(r"\d{4}-\d{2}-\d{2}", raw or "") else ""
 
 
-def fetch_news(feeds, limit=8):
+def fetch_news(feeds, limit=8, skip=None):
     """Parse RSS 2.0 and Atom feeds with the stdlib. Returns None if every feed failed."""
     items, ok = [], False
     atom = "{http://www.w3.org/2005/Atom}"
@@ -111,11 +111,13 @@ def fetch_news(feeds, limit=8):
     if not ok:
         return None
     items = [i for i in items if i["title"] and i["url"].startswith("http")]
+    if skip:                                             # e.g. no CNC or laser posts on the wood page
+        items = [i for i in items if not re.search(skip, i["title"], re.I)]
     items.sort(key=lambda i: i["date"], reverse=True)
     return items[:limit]
 
 
-def fetch_videos(feeds, per_feed=3, limit=8):
+def fetch_videos(feeds, per_feed=3, limit=8, skip=None):
     """YouTube channel feeds (Atom + media:thumbnail). Newest few per channel, so one busy channel can't crowd out the rest."""
     atom, media = "{http://www.w3.org/2005/Atom}", "{http://search.yahoo.com/mrss/}"
     items, ok = [], False
@@ -128,7 +130,9 @@ def fetch_videos(feeds, per_feed=3, limit=8):
             print(f"  video feed failed ({source}): {e}", file=sys.stderr)
             continue
         ok = True
-        for en in list(root.iter(atom + "entry"))[:per_feed]:
+        entries = [en for en in root.iter(atom + "entry")
+                   if not (skip and re.search(skip, _text(en, atom + "title"), re.I))]
+        for en in entries[:per_feed]:
             link, thumb = en.find(atom + "link"), en.find(f"{media}group/{media}thumbnail")
             items.append({"title": _text(en, atom + "title"),
                           "url": link.get("href") if link is not None else "",
@@ -158,8 +162,8 @@ def main():
         print(f"{key}…")
         repos = github_repos(cfg, since)
         hn = hn_stories(cfg["hn_query"], since_ts) if cfg.get("hn_query") else []   # None = topic opts out of HN
-        news = fetch_news(cfg.get("news_feeds", []))
-        videos = fetch_videos(cfg.get("video_feeds", []))
+        news = fetch_news(cfg.get("news_feeds", []), skip=cfg.get("skip"))
+        videos = fetch_videos(cfg.get("video_feeds", []), skip=cfg.get("skip"))
         prev = old.get("topics", {}).get(key, {})
         feed["topics"][key] = {
             "repos": repos or (prev.get("repos", []) if cfg.get("github_queries") else []),   # keep last good data on failure
