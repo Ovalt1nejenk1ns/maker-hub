@@ -1,5 +1,5 @@
 """data/*.json|csv + content/ + templates/ -> site/ (plain static HTML). Run: python scripts/build.py"""
-import csv, json, shutil, sys
+import csv, json, re, shutil, sys
 import markdown
 from collections import Counter, defaultdict
 from datetime import date
@@ -125,6 +125,59 @@ def build_digest(feed, hist):
     return {"gainers": gainers[:6], "since": since, "news": news[:10], "hn": hn[:5]}
 
 
+# trends.js color names -> CSS variables in static/style.css
+ACCENTS = {"green": "--up", "amber": "--warn", "purple": "--accent2", "pink": "--hot", "cyan": "--accent"}
+
+
+def slug(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def load_trends():
+    """trends.js (written by the Tue/Fri refresh) -> dict ready for trends.html, or None if there's no file.
+
+    The file is `window.TRENDS = {...};` around plain JSON, so json can read it once the wrapper is off.
+    A broken file raises: the deploy stops and the last good site stays up.
+    """
+    p = ROOT / "trends.js"
+    if not p.exists():
+        return None
+    m = re.search(r"^window\.TRENDS\s*=\s*(\{.*\})\s*;?\s*$", p.read_text(encoding="utf-8"), re.M | re.S)
+    if not m:
+        raise ValueError("trends.js: no `window.TRENDS = {...};` found")
+    trends = json.loads(m[1])
+    trends["owned"] = trends["count"] = 0
+    used = Counter()
+    for t in trends["tiles"]:
+        t["accent"] = ACCENTS.get(t.get("color"), "--accent")
+        check_url(t.get("url"))
+    for s in trends["sections"]:
+        icon, _, name = s["title"].partition(" ")          # "🔥 GitHub Trending — December 16, 2026"
+        s["icon"], s["name"] = icon, name
+        s["short"] = name.split(" — ")[0]
+        s["id"] = "s-" + slug(s["short"])
+        s["accent"] = ACCENTS.get(s.get("color"), "--accent")
+        for c in s["items"]:
+            if s["type"] == "links":
+                check_url(c["url"])
+                continue
+            base = slug(c["title"])
+            used[base] += 1
+            c["id"] = base if used[base] == 1 else f"{base}-{used[base]}"
+            c["own"] = any(x["text"] == "You own this" for x in c.get("stats", []))
+            for l in c.get("links", []):
+                check_url(l["url"])
+            trends["owned"] += c["own"]
+            trends["count"] += 1
+    return trends
+
+
+def check_url(url):
+    """Trend links come from the web, so allow only http(s): never javascript: and friends."""
+    if url and not re.match(r"https?://", url):
+        raise ValueError(f"trends.js: bad link {url!r}")
+
+
 def main():
     feed = json.loads((ROOT / "data/feed.json").read_text(encoding="utf-8"))
     for key in config.TOPICS:               # a topic added since the last refresh: empty until collect.py runs
@@ -144,7 +197,8 @@ def main():
     all_tips = load_json("content/tips.json", {})
     label = {k: f'{c["icon"]} {c["label"]}' for k, c in config.TOPICS.items()}
     site_tips = [{"t": t, "s": label[k]} for k in config.TOPICS for t in all_tips.get(k, [])]
-    common = dict(updated=feed["updated"], page_tips=site_tips)
+    trends = load_trends()
+    common = dict(updated=feed["updated"], page_tips=site_tips, trends=trends)
     search = []      # site-wide search index: t=title, u=url, k=kind, s=topic
     home_ideas, home_holes = [], []
     app_counts = {}
@@ -153,6 +207,16 @@ def main():
     def add(title, url, kind, key):
         if title and url:
             search.append({"t": title, "u": url, "k": kind, "s": label[key]})
+
+    if trends:
+        render("trends.html", "trends/index.html", "../", **common)
+        search.append({"t": "Trends: this week's picks", "u": "trends/index.html", "k": "Page", "s": "⚡ Trends"})
+        for s in trends["sections"]:
+            if s["type"] == "links":
+                continue
+            for c in s["items"]:
+                search.append({"t": f'{c["title"]}: {c["desc"]}', "u": f'trends/index.html#{c["id"]}',
+                               "k": "Trend", "s": f'{s["icon"]} {s["short"]}'})
 
     for key, cfg in config.TOPICS.items():
         t = feed["topics"][key]
