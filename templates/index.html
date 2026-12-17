@@ -134,9 +134,10 @@
   {% if items %}
   <section class="panel roller" data-items='{{ items|tojson }}'>
     <h3 class="label">{{ title }}</h3>
-    <p><a class="idea-title" href="{{ items[0].u }}">{{ items[0].t }}</a></p>
+    <p><a class="idea-title" href="{{ items[0].c }}" target="_blank" rel="noopener">{{ items[0].t }}</a></p>
     <p class="idea-desc">{{ items[0].d }}</p>
     <p class="idea-meta meta">{{ items[0].s }} · {{ items[0].m }}</p>
+    <p class="roll-links"><a class="btn small idea-demo" href="{{ items[0].c }}" target="_blank" rel="noopener">▶ Try a demo in Claude</a> <a class="idea-more" href="{{ items[0].u }}">{{ items[0].l }} →</a></p>
     <button type="button" class="btn ghost" hidden>{{ label }}</button>
   </section>
   {% endif %}
