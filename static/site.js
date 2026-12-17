@@ -87,6 +87,13 @@
     });
   }
 
+  /* Claude demo links: also copy the prompt, in case Claude opens with an empty box */
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest(".demo, .idea-demo, .idea-title");
+    if (!a || a.hostname !== "claude.ai" || !navigator.clipboard) return;
+    navigator.clipboard.writeText(new URL(a.href).searchParams.get("q") || "").catch(function () {});
+  });
+
   /* Project filters (wood page): hand tools, power tools, quick, with a kid */
   var pf = document.querySelector(".proj-filter");
   if (pf) {
@@ -203,7 +210,10 @@
       if (items.length > 1) while (i === shown) i = pick(items);
       shown = i;
       var a = box.querySelector(".idea-title");
-      a.textContent = i.t; a.href = href(i.u);
+      a.textContent = i.t; a.href = i.c;
+      box.querySelector(".idea-demo").href = i.c;
+      var more = box.querySelector(".idea-more");
+      more.href = href(i.u); more.textContent = i.l + " →";
       box.querySelector(".idea-desc").textContent = i.d;
       box.querySelector(".idea-meta").textContent = i.m ? i.s + " · " + i.m : i.s;
     };

@@ -343,3 +343,17 @@ body.kid .card.idea h3{font-size:1.12rem}
 .proj-foot{margin-top:auto!important}
 .meta-in{font-size:.8rem;color:var(--muted)}
 .proj-plan .btn.small{margin-left:0}
+
+/* ---- Click a card to open a Claude demo ---- */
+.go{position:relative;cursor:pointer;display:flex;flex-direction:column}
+.go h3 a{color:var(--text)}.go:hover h3 a{color:var(--tc)}
+.go .demo::after{content:"";position:absolute;inset:0;border-radius:inherit}   /* the title link covers the whole card */
+.go .demo:focus-visible{outline:none}.go:has(.demo:focus-visible){outline:2px solid var(--tc);outline-offset:2px}
+.go a:not(.demo){position:relative;z-index:1}                                   /* other links stay clickable on top */
+.card-links{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:auto!important;padding-top:8px;font:.8rem var(--mono)}
+.try{color:var(--tc)}
+.card-links a{color:var(--muted)}.card-links a:hover{color:var(--text)}
+.proj-foot + .proj-plan{margin-bottom:0}.proj-plan + .card-links{margin-top:0!important}
+.hint{margin:-6px 0 12px;font-size:.9rem}
+.roll-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 14px}.roll-links .btn.small{margin:0}
+.idea-more{font:.8rem var(--mono);color:var(--muted)}
