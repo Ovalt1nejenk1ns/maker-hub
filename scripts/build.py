@@ -4,6 +4,7 @@ import markdown
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
+from urllib.parse import quote
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
@@ -70,6 +71,43 @@ def momentum(repos, hist_topic, updated):
         out.append(dict(r, gain=gain, fresh=r.get("created", "") >= year_ago))
     out.sort(key=lambda r: (r["gain"] if r["gain"] is not None else -1, r["stars"]), reverse=True)
     return out, prev
+
+
+def claude_link(prompt):
+    """Link that opens a new Claude chat with the prompt typed in, ready to send."""
+    return "https://claude.ai/new?q=" + quote(prompt, safe="")
+
+
+def demo_prompt(hole):
+    """Rabbit hole -> ask Claude for something to play with, not an essay."""
+    return (f'Build me an interactive demo of "{hole["title"]}" as an artifact I can play with right away.\n\n'
+            f'What caught my eye: {hole["why"]}\n\n'
+            "Make it hands-on: let me click, drag, type or turn dials and see (or hear) the result straight away. "
+            "Include 3 presets so there's something to try in the first ten seconds. If it's about sound, play real "
+            "audio in the browser. If it's a physical craft or a place, simulate the key idea behind it.\n\n"
+            "Above the demo, explain the idea in two plain sentences. After it, give me three things to try, "
+            f'and one next step if I want to do this for real. Starting point: {hole["url"]}')
+
+
+def project_prompt(idea, cfg):
+    """Project idea -> an interactive preview and plan. Wording depends on the kind of topic."""
+    facts = [f'Level: {idea["level"]}', f'Time: {idea["time"]}']
+    if idea.get("tools"):
+        facts.append(f'Tools: {idea["tools"]}')
+    if idea.get("needs"):
+        facts.append(f'Needs: {idea["needs"]}')
+    if idea.get("blocks"):
+        facts.append("Blocks: " + ", ".join(b["t"] for b in idea["blocks"]))
+    if cfg.get("kid"):
+        ask = ("Build an interactive preview as an artifact that a young child and a parent can play with together: "
+               "big colorful blocks to snap in order, a Go button, and a character that acts them out. "
+               "Then give me the steps to make it in the real ScratchJr app, and one way to make it sillier.")
+    else:
+        ask = ("First build an interactive preview as an artifact, so I can see how it works before I start: a simulation, "
+               "a diagram I can adjust, or a planner with sizes I can change, whichever suits it best. "
+               "Then give me a checklist of parts and tools, the steps in order, and the mistake beginners usually make. "
+               "Point out anything that could hurt me or damage the hardware. Ask what I already have before telling me to buy anything.")
+    return f'I want to try this project: "{idea["title"]}" ({cfg["label"]}).\n\n{idea["desc"]}\n' + "\n".join(facts) + f"\n\n{ask}"
 
 
 PER_WEEK = 5                                   # ideas / rabbit holes shown per topic page
@@ -232,6 +270,10 @@ def main():
         shelf = load_json(f"content/shelf/{key}.json", [])           # games I own -> "what should we play?" picker
         trynext = this_week(load_json(f"content/trynext/{key}.json", []), n=6)   # "if you like X, try Y"
         ideas = sorted(ideas_pool if cfg.get("projects") else this_week(ideas_pool), key=lambda i: LEVELS.get(i["level"], 1))
+        for a in holes_pool:
+            a["demo"] = claude_link(demo_prompt(a))
+        for i in ideas:
+            i["demo"] = claude_link(project_prompt(i, cfg))
         adjacent = this_week(holes_pool)
         sheet_html, sheet_toc = md_toc(f"content/cheatsheets/{key}.md")
         has_sheet = bool(sheet_html)
@@ -277,11 +319,11 @@ def main():
             url = f"{key}/index.html#idea-{i}"
             add(f'{idea["title"]}: {idea["desc"]}', url, "Project idea", key)
             home_ideas.append({"t": idea["title"], "d": idea["desc"], "s": label[key], "u": url,
-                               "m": f'{idea["level"]} · {idea["time"]}'})
+                               "m": f'{idea["level"]} · {idea["time"]}', "c": idea["demo"], "l": "Open the project"})
         for a in holes_pool:
             add(f'{a["title"]}: {a["why"]}', a["url"], "Rabbit hole", key)
             home_holes.append({"t": a["title"], "d": a["why"], "u": a["url"],
-                               "s": f"Next door to {label[key]}", "m": a.get("how", "")})
+                               "s": f"Next door to {label[key]}", "m": a.get("how", ""), "c": a["demo"], "l": "Visit the site"})
 
     fresh_tools.sort(key=lambda r: (r["gain"] or 0, r["stars"]), reverse=True)
     render("index.html", "index.html", "", feed=feed, digest=build_digest(feed, hist),
