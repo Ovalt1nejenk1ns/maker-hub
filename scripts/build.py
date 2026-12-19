@@ -98,7 +98,9 @@ def project_prompt(idea, cfg):
         facts.append(f'Needs: {idea["needs"]}')
     if idea.get("blocks"):
         facts.append("Blocks: " + ", ".join(b["t"] for b in idea["blocks"]))
-    if cfg.get("kid"):
+    if cfg.get("project_ask"):                 # topic-specific wording, e.g. Minecraft or LEGO
+        ask = cfg["project_ask"]
+    elif cfg.get("kid"):
         ask = ("Build an interactive preview as an artifact that a young child and a parent can play with together: "
                "big colorful blocks to snap in order, a Go button, and a character that acts them out. "
                "Then give me the steps to make it in the real ScratchJr app, and one way to make it sillier.")
