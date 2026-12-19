@@ -105,6 +105,49 @@ TOPICS = {
         "video_feeds": [("PlayStation", "https://www.youtube.com/feeds/videos.xml?channel_id=UC-2Y8dQb0S6DtpxNgAKoJKA"),
                         ("Push Square", "https://www.youtube.com/feeds/videos.xml?channel_id=UCbI-X9F07inmxYvQKDBOU7Q")],
     },
+    "minecraft": {
+        "short": "Minecraft",
+        "color": "#9ad14b",
+        "label": "Minecraft",
+        "icon": "⛏️",
+        "blurb": "Redstone builds, farms and coding projects to make together, plus Minecraft news and videos.",
+        "projects": True,          # projects first, all of them
+        "github_queries": [],      # Minecraft repos are mostly mods and servers
+        "hn_query": None,
+        "skip": r"hack|cheat|x-?ray|dupe|giveaway",
+        "project_ask": ("First build an interactive preview as an artifact so I can see how it works before I start: "
+                        "a layer-by-layer block plan I can step through, or a redstone circuit I can toggle, whichever suits it. "
+                        "Then give me the materials, the steps in order, and the mistake beginners usually make. "
+                        "I play Bedrock on a PS5, so tell me if anything works differently there than on Java. "
+                        "Keep it doable with a kid helping."),
+        "news_feeds": [("Minecraft.net", "https://www.minecraft.net/en-us/feeds/community-content/rss")],
+        "video_feeds": [("Minecraft", "https://www.youtube.com/feeds/videos.xml?channel_id=UC1sELGmy5jp5fQUugmuYlXQ"),
+                        ("Minecraft Education", "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XjBkW16jGLGSEF9vo4PDA"),
+                        ("Grian", "https://www.youtube.com/feeds/videos.xml?channel_id=UCR9Gcq0CMm6YgTzsDxAxjOQ"),
+                        ("Mumbo Jumbo", "https://www.youtube.com/feeds/videos.xml?channel_id=UChFur_NwVSbUozOcF_F2kMg")],
+    },
+    "lego": {
+        "short": "LEGO",
+        "color": "#ff5a4e",
+        "label": "LEGO",
+        "icon": "🧱",
+        "blurb": "Moving builds, marble runs and LEGO robots, plus custom bricks from the 3D printer and LEGO news.",
+        "projects": True,
+        "github_queries": [],
+        "hn_query": None,
+        "skip": r"giveaway|\bdeal(s)?\b|\bsale\b",
+        "project_ask": ("First build an interactive preview as an artifact so I can see how it works before I start: "
+                        "a simulation I can tweak (gear ratios, ramp angles, how far the band stretches) or a step-through "
+                        "build view, whichever suits it. Then give me a parts list using common pieces, the steps in order, "
+                        "and how to make it better on the second try. Keep it fun to build with a kid, and warn me about "
+                        "small parts or anything that could pinch fingers. Ask what parts I have before telling me to buy anything."),
+        "news_feeds": [("Brickset", "https://brickset.com/feed/"), ("The Brothers Brick", "https://www.brothers-brick.com/feed/")],
+        "video_feeds": [("LEGO", "https://www.youtube.com/feeds/videos.xml?channel_id=UCP-Ng5SXUEt0VE-TXqRdL6g"),
+                        ("Brick Experiment Channel", "https://www.youtube.com/feeds/videos.xml?channel_id=UClsFdM0HzTdF1JYoraQ0aUw"),
+                        ("JANGBRiCKS", "https://www.youtube.com/feeds/videos.xml?channel_id=UCH09uL3dLqsVsOh0XmapzLQ"),
+                        ("Beyond the Brick", "https://www.youtube.com/feeds/videos.xml?channel_id=UCkapkfGuO2LnDpIp8f_p7gA"),
+                        ("Pybricks", "https://www.youtube.com/feeds/videos.xml?channel_id=UCSwV2ARzefT4Fija9H4TC_w")],
+    },
     "scratchjr": {
         "short": "ScratchJr",
         "color": "#ffc23d",
@@ -121,4 +164,4 @@ TOPICS = {
 LOOKBACK_DAYS = 30       # "recent" window for GitHub searches
 ITEMS_PER_TOPIC = 8
 SITE_TITLE = "Maker Hub"
-SITE_TAGLINE = "My hub for Python, 3D printing, woodworking, robotics, data, game night, PS5 and ScratchJr with my kid — news, cheat sheets and resources."
+SITE_TAGLINE = "My hub for Python, 3D printing, woodworking, robotics, data, game night, PS5, Minecraft, LEGO and ScratchJr with my kid — news, cheat sheets and resources."
