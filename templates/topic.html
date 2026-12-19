@@ -187,6 +187,17 @@
   {% else %}
   <header class="sec"><span class="idx">{{ num['ideas'] }}</span><h2>Explore</h2><p>Project ideas, roughly easiest first{% if ideas_total > ideas|length %} ({{ ideas|length }} of {{ ideas_total }}, a new set every Saturday){% endif %}. Click a card and Claude builds you a preview. <button type="button" id="surprise" class="btn ghost small" hidden>↻ Surprise me</button></p></header>
   {% endif %}
+  {% if tcfg.story_ask %}
+  <div class="story-maker" data-ask="{{ tcfg.story_ask }}">
+    <h3>✨ Make your own build story</h3>
+    <p class="muted">Pick what to build, or type your own idea. Claude makes a step-by-step animation to follow along.</p>
+    <div class="story-picks" role="group" aria-label="What should we build?">
+      {% for icon, idea in tcfg.story_ideas %}<button type="button" data-idea="{{ idea }}" aria-pressed="false"><span aria-hidden="true">{{ icon }}</span> {{ idea[0]|upper }}{{ idea[1:] }}</button>{% endfor %}
+    </div>
+    <p class="story-own"><label for="story-idea">Or our own idea:</label> <input id="story-idea" type="text" maxlength="80" placeholder="a dragon house with a pool"></p>
+    <p><a class="demo btn story-go" href="#" target="_blank" rel="noopener" aria-disabled="true">▶ Make our animation</a> <span class="muted story-pick-hint">Pick one first.</span></p>
+  </div>
+  {% endif %}
   {% if ideas %}
   <div class="cards">
   {% for i in ideas %}
