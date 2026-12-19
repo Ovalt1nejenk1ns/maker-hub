@@ -135,7 +135,7 @@ TOPICS = {
         "projects": True,
         "github_queries": [],
         "hn_query": None,
-        "skip": r"giveaway|\bdeal(s)?\b|\bsale\b",
+        "skip": r"giveaway|advent calendar|\bdeal(s)?\b|\bsale\b",
         "project_ask": ("First build an interactive preview as an artifact so I can see how it works before I start: "
                         "a simulation I can tweak (gear ratios, ramp angles, how far the band stretches) or a step-through "
                         "build view, whichever suits it. Then give me a parts list using common pieces, the steps in order, "
