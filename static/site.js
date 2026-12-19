@@ -221,4 +221,18 @@
     var again = box.querySelector("button");
     if (again) { again.hidden = false; again.addEventListener("click", roll); }
   });
+
+  /* Topic chips: keep the current page's chip in view and fade the edge while more chips are hidden */
+  var nav = document.querySelector("nav.chips");
+  if (nav) {
+    var cur = nav.querySelector(".chip.on");
+    if (cur) {
+      var r = cur.getBoundingClientRect(), n = nav.getBoundingClientRect();
+      if (r.right > n.right) nav.scrollLeft += r.left - n.left - 40;
+    }
+    var edge = function () { nav.classList.toggle("more", nav.scrollLeft + nav.clientWidth < nav.scrollWidth - 4); };
+    nav.addEventListener("scroll", edge, { passive: true });
+    window.addEventListener("resize", edge);
+    edge();
+  }
 })();
