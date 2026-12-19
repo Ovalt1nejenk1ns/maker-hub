@@ -218,7 +218,91 @@ def check_url(url):
         raise ValueError(f"trends.js: bad link {url!r}")
 
 
+# Build Stories (static/build-stories): stories made from the kid's ideas live in stories.json.
+# A bad file stops the build, so the live page keeps its last good version.
+STORY_BLOCKS = {"grass", "dirt", "stone", "doorstone", "cobble", "planks", "log", "leaves", "glass", "white", "red", "blue",
+                "yellow", "green", "pink", "purple", "black", "orange", "gold", "diamond", "barn", "roof", "brick", "door",
+                "torch", "plate", "dust", "fence", "gate", "post", "ladder", "lantern", "hay", "water", "flagR", "flagB", "air"}
+STORY_ENTS = {"cow", "sheep", "pig", "boat", "trough", "cart"}
+STORY_FINALES = {"party", "enter", "night"}
+BUILTIN_STORIES = {"castle", "treehouse", "door", "coaster", "farm", "rocket", "bridge", "house"}
+
+
+def check_stories():
+    path = ROOT / "static/build-stories/stories.json"
+    if not path.exists():
+        return 0
+    stories = json.loads(path.read_text(encoding="utf-8"))
+    errs, ids = [], set(BUILTIN_STORIES)
+
+    def text(v, n, where):
+        if not isinstance(v, str) or not v.strip() or len(v) > n or re.search(r"[<>]|https?:|www\.", v):
+            errs.append(f"{where}: text missing, longer than {n} or not allowed")
+
+    def xy(x, y, where):
+        if not (isinstance(x, (int, float)) and isinstance(y, (int, float)) and 0 <= x <= 15 and 0 <= y <= 10):
+            errs.append(f"{where}: position {x},{y} is off the 16 x 11 grid")
+
+    if not isinstance(stories, list) or len(stories) > 60:
+        raise SystemExit("stories.json must be a list of at most 60 stories")
+    for n, st in enumerate(stories):
+        w = f"story {n + 1}"
+        sid = st.get("id", "")
+        if not re.fullmatch(r"[a-z0-9-]{2,40}", sid or "") or sid in ids:
+            errs.append(f"{w}: id must be a new lowercase slug")
+        ids.add(sid)
+        text(st.get("title"), 40, w + " title")
+        text(st.get("emoji"), 8, w + " emoji")
+        text(st.get("from"), 80, w + " from")
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(st.get("added", ""))):
+            errs.append(f"{w}: added must be YYYY-MM-DD")
+        if st.get("terrain", "grass") not in ("grass", "river"):
+            errs.append(f"{w}: terrain must be grass or river")
+        steps = st.get("steps") or []
+        if not 4 <= len(steps) <= 9:
+            errs.append(f"{w}: needs 4 to 9 steps")
+        cells = 0
+        for k, sp in enumerate(steps):
+            sw = f"{w} step {k + 1}"
+            text(sp.get("say"), 100, sw + " say")
+            text(sp.get("job"), 100, sw + " job")
+            last = k == len(steps) - 1
+            if last:
+                if sp.get("finale") not in STORY_FINALES:
+                    errs.append(f"{sw}: last step needs a finale: {sorted(STORY_FINALES)}")
+                for f in ("door", "pip"):
+                    if f in sp and not (isinstance(sp[f], (int, float)) and 0 <= sp[f] <= 15):
+                        errs.append(f"{sw}: {f} must be 0-15")
+                if sp.get("finale") == "enter" and "door" not in sp:
+                    errs.append(f"{sw}: the enter finale needs a door x")
+            elif "finale" in sp:
+                errs.append(f"{sw}: only the last step has a finale")
+            for c in sp.get("add", []):
+                if isinstance(c, list) and len(c) == 6 and c[0] == "R":
+                    _, x1, y1, x2, y2, t = c
+                    xy(x1, y1, sw); xy(x2, y2, sw)
+                    if isinstance(x1, int) and isinstance(x2, int) and isinstance(y1, int) and isinstance(y2, int):
+                        cells += max(0, x2 - x1 + 1) * max(0, y2 - y1 + 1)
+                elif isinstance(c, list) and len(c) == 3:
+                    x1, y1, t = c
+                    xy(x1, y1, sw); cells += 1
+                else:
+                    errs.append(f"{sw}: a block is [x, y, type] or [\"R\", x1, y1, x2, y2, type]"); continue
+                if t not in STORY_BLOCKS:
+                    errs.append(f"{sw}: unknown block type {t!r}")
+            for e in sp.get("ents", []):
+                if e.get("t") not in STORY_ENTS:
+                    errs.append(f"{sw}: unknown creature {e.get('t')!r}")
+                xy(e.get("x"), e.get("y"), sw)
+        if cells > 220:
+            errs.append(f"{w}: too many blocks ({cells}, max 220)")
+    if errs:
+        raise SystemExit("stories.json is not valid:\n  " + "\n  ".join(errs))
+    return len(stories)
+
+
 def main():
+    n_stories = check_stories()
     feed = json.loads((ROOT / "data/feed.json").read_text(encoding="utf-8"))
     for key in config.TOPICS:               # a topic added since the last refresh: empty until collect.py runs
         feed["topics"].setdefault(key, {"repos": [], "hn": [], "news": []})
