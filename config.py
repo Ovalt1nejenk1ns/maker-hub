@@ -115,11 +115,14 @@ TOPICS = {
         "github_queries": [],      # Minecraft repos are mostly mods and servers
         "hn_query": None,
         "skip": r"hack|cheat|x-?ray|dupe|giveaway",
-        "project_ask": ("First build an interactive preview as an artifact so I can see how it works before I start: "
-                        "a layer-by-layer block plan I can step through, or a redstone circuit I can toggle, whichever suits it. "
-                        "Then give me the materials, the steps in order, and the mistake beginners usually make. "
-                        "I play Bedrock on a PS5, so tell me if anything works differently there than on Java. "
-                        "Keep it doable with a kid helping."),
+        "project_ask": ("Turn it into an animated story artifact that a young kid can follow. An original little character "
+                        "(not Steve, Alex or any other existing character) builds it one piece per step, with one short sentence "
+                        "in big text per step and a small job for the kid, like \"You pick where it goes!\". "
+                        "Add Play, Back and Next, numbered step buttons, and a \"Read it to me\" button that reads each sentence "
+                        "out loud with the browser's speech voice. The last step shows the finished build working. "
+                        "Keep it simple and leave out optional parts. Below the animation, for me (the parent): the materials, "
+                        "the steps in order, the mistake beginners usually make, and anything that works differently in "
+                        "Bedrock on a PS5 than on Java."),
         "news_feeds": [("Minecraft.net", "https://www.minecraft.net/en-us/feeds/community-content/rss")],
         "video_feeds": [("Minecraft", "https://www.youtube.com/feeds/videos.xml?channel_id=UC1sELGmy5jp5fQUugmuYlXQ"),
                         ("Minecraft Education", "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XjBkW16jGLGSEF9vo4PDA"),
