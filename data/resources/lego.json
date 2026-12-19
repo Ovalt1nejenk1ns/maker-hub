@@ -1,0 +1,62 @@
+[
+ {
+  "group": "News",
+  "items": [
+   {
+    "title": "Brickset",
+    "url": "https://brickset.com/",
+    "note": "Set database, news and reviews."
+   },
+   {
+    "title": "The Brothers Brick",
+    "url": "https://www.brothers-brick.com/",
+    "note": "The best builds from fans around the world."
+   }
+  ]
+ },
+ {
+  "group": "Instructions and parts",
+  "items": [
+   {
+    "title": "LEGO building instructions",
+    "url": "https://www.lego.com/en-us/themes/classic/building-instructions",
+    "note": "Free instructions for the Classic boxes."
+   },
+   {
+    "title": "Rebrickable",
+    "url": "https://rebrickable.com/",
+    "note": "Track your collection and find new builds from parts you own."
+   },
+   {
+    "title": "Rebrickable API",
+    "url": "https://rebrickable.com/api/",
+    "note": "Your sets and parts as data."
+   }
+  ]
+ },
+ {
+  "group": "Code and print",
+  "items": [
+   {
+    "title": "Pybricks",
+    "url": "https://pybricks.com/learn",
+    "note": "Python for LEGO hubs, coded from the browser."
+   },
+   {
+    "title": "LEGO.scad",
+    "url": "https://github.com/cfinke/LEGO.scad",
+    "note": "Compatible bricks in OpenSCAD."
+   },
+   {
+    "title": "machineblocks",
+    "url": "https://github.com/pks5/machineblocks",
+    "note": "Parametric bricks, plates and Technic parts."
+   },
+   {
+    "title": "Ultimate brick customizer",
+    "url": "https://makerworld.com/en/models/479021-ultimate-brick-customizer-on-makerworld",
+    "note": "Make custom bricks on MakerWorld with no code."
+   }
+  ]
+ }
+]

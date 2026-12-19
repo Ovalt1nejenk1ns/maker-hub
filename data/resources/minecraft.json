@@ -1,0 +1,57 @@
+[
+ {
+  "group": "News",
+  "items": [
+   {
+    "title": "Minecraft.net",
+    "url": "https://www.minecraft.net/en-us",
+    "note": "Official news, updates and snapshots."
+   },
+   {
+    "title": "Minecraft Wiki",
+    "url": "https://minecraft.wiki/",
+    "note": "The community wiki: every block, mob and redstone tutorial."
+   }
+  ]
+ },
+ {
+  "group": "Learn and code",
+  "items": [
+   {
+    "title": "Minecraft Hour of Code",
+    "url": "https://code.org/minecraft",
+    "note": "Free coding puzzles in the browser, no license needed."
+   },
+   {
+    "title": "MakeCode with the Agent",
+    "url": "https://learn.microsoft.com/en-us/training/modules/introduce-coding-minecraft-education-edition/learn-to-code-microsoft-makecode-agent",
+    "note": "Microsoft's walkthrough for coding the Agent robot."
+   },
+   {
+    "title": "python-minecraft",
+    "url": "https://github.com/stoneskin/python-minecraft",
+    "note": "Lessons for coding Minecraft Java in Python with mcpi."
+   },
+   {
+    "title": "mcpi",
+    "url": "https://github.com/martinohanlon/mcpi",
+    "note": "The Python library for talking to a Minecraft server."
+   }
+  ]
+ },
+ {
+  "group": "Build and print",
+  "items": [
+   {
+    "title": "Redstone mechanisms",
+    "url": "https://minecraft.wiki/w/Tutorial:Mechanisms",
+    "note": "Doors, elevators, lights and more, with diagrams."
+   },
+   {
+    "title": "Mineways",
+    "url": "https://github.com/erich666/Mineways",
+    "note": "Export part of a Java world as a 3D model to print."
+   }
+  ]
+ }
+]
