@@ -100,7 +100,9 @@ def fetch_news(feeds, limit=8, skip=None):
             continue
         ok = True
         for it in root.iter("item"):                     # RSS
-            items.append({"title": _text(it, "title"), "url": _text(it, "link"),
+            alink = it.find(atom + "link")               # some feeds (minecraft.net) use <a10:link href=...>
+            url = _text(it, "link") or (alink.get("href", "") if alink is not None else "")
+            items.append({"title": _text(it, "title"), "url": url,
                           "date": _parse_date(_text(it, "pubDate")), "source": source})
         for en in root.iter(atom + "entry"):             # Atom
             link = en.find(atom + "link")
