@@ -1,1 +1,200 @@
-[]
+[
+ {
+  "id": "dragon-house-pool",
+  "emoji": "🐉",
+  "title": "A dragon house with a pool",
+  "from": "Dragon house with a pool",
+  "added": "2026-12-19",
+  "terrain": "grass",
+  "steps": [
+   {
+    "say": "Pip lays a black stone floor for the dragon house.",
+    "job": "Count the floor blocks with Pip!",
+    "add": [
+     [
+      "R",
+      1,
+      8,
+      8,
+      8,
+      "black"
+     ]
+    ]
+   },
+   {
+    "say": "Purple walls go up, with black corners.",
+    "job": "What color are the walls?",
+    "add": [
+     [
+      "R",
+      2,
+      4,
+      7,
+      7,
+      "purple"
+     ],
+     [
+      "R",
+      1,
+      4,
+      1,
+      7,
+      "black"
+     ],
+     [
+      "R",
+      8,
+      4,
+      8,
+      7,
+      "black"
+     ]
+    ]
+   },
+   {
+    "say": "A big door and two windows with gold around them.",
+    "job": "Knock, knock! Is a dragon home?",
+    "add": [
+     [
+      "R",
+      4,
+      6,
+      5,
+      7,
+      "door"
+     ],
+     [
+      2,
+      5,
+      "glass"
+     ],
+     [
+      7,
+      5,
+      "glass"
+     ],
+     [
+      2,
+      4,
+      "gold"
+     ],
+     [
+      7,
+      4,
+      "gold"
+     ],
+     [
+      3,
+      5,
+      "gold"
+     ],
+     [
+      6,
+      5,
+      "gold"
+     ]
+    ]
+   },
+   {
+    "say": "A pointy roof with gold dragon spikes on top.",
+    "job": "Make dragon spikes with your fingers!",
+    "add": [
+     [
+      "R",
+      0,
+      3,
+      9,
+      3,
+      "black"
+     ],
+     [
+      "R",
+      2,
+      2,
+      7,
+      2,
+      "black"
+     ],
+     [
+      "R",
+      3,
+      1,
+      6,
+      1,
+      "purple"
+     ],
+     [
+      3,
+      0,
+      "gold"
+     ],
+     [
+      6,
+      0,
+      "gold"
+     ]
+    ]
+   },
+   {
+    "say": "Pip digs a hole and fills it with water. A pool!",
+    "job": "Splash! Pretend to swim!",
+    "add": [
+     [
+      "R",
+      10,
+      9,
+      14,
+      10,
+      "water"
+     ],
+     [
+      "R",
+      9,
+      9,
+      9,
+      10,
+      "stone"
+     ],
+     [
+      "R",
+      15,
+      9,
+      15,
+      10,
+      "stone"
+     ]
+    ]
+   },
+   {
+    "say": "A gold diving board and a lantern by the pool.",
+    "job": "Count down with Pip: 3, 2, 1, jump!",
+    "add": [
+     [
+      "R",
+      9,
+      7,
+      9,
+      8,
+      "gold"
+     ],
+     [
+      10,
+      7,
+      "planks"
+     ],
+     [
+      15,
+      8,
+      "lantern"
+     ]
+    ]
+   },
+   {
+    "say": "Ta-da! The dragon house has a pool! Pip jumps for joy!",
+    "job": "Roar like a happy dragon!",
+    "finale": "party",
+    "pip": 12
+   }
+  ]
+ }
+]
