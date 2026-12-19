@@ -1,0 +1,44 @@
+[
+ {
+  "title": "Redstone is a logic gate kit",
+  "why": "AND, OR and NOT gates are the same idea in redstone and in real chips. See them side by side.",
+  "url": "https://en.wikipedia.org/wiki/Logic_gate",
+  "how": "Short read"
+ },
+ {
+  "title": "How Minecraft makes terrain",
+  "why": "Perlin noise turns random numbers into hills, caves and coastlines.",
+  "url": "https://en.wikipedia.org/wiki/Perlin_noise",
+  "how": "Medium read"
+ },
+ {
+  "title": "Procedural generation",
+  "why": "The trick behind endless worlds, from Minecraft to No Man's Sky.",
+  "url": "https://en.wikipedia.org/wiki/Procedural_generation",
+  "how": "Medium read"
+ },
+ {
+  "title": "Wave function collapse",
+  "why": "Make whole towns from one small example picture, a favorite trick of game makers.",
+  "url": "https://github.com/mxgmn/WaveFunctionCollapse",
+  "how": "Repo with demos"
+ },
+ {
+  "title": "Voxels",
+  "why": "Why Minecraft is made of cubes, and where else 3D pixels turn up (medical scans, 3D printing).",
+  "url": "https://en.wikipedia.org/wiki/Voxel",
+  "how": "Short read"
+ },
+ {
+  "title": "Conway's Game of Life",
+  "why": "Four simple rules make patterns that move and grow. People have built it in redstone, too.",
+  "url": "https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life",
+  "how": "Medium read"
+ },
+ {
+  "title": "How Minecraft came to be",
+  "why": "From a one-person side project to the best-selling game ever.",
+  "url": "https://en.wikipedia.org/wiki/Minecraft",
+  "how": "Long read"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "title": "Gear trains",
+  "why": "Why a small gear driving a big one gives you torque, and the reverse gives you speed.",
+  "url": "https://en.wikipedia.org/wiki/Gear_train",
+  "how": "Medium read"
+ },
+ {
+  "title": "Rube Goldberg machines",
+  "why": "The overcomplicated chain reactions that marble runs grow into.",
+  "url": "https://en.wikipedia.org/wiki/Rube_Goldberg_machine",
+  "how": "Short read"
+ },
+ {
+  "title": "Kinetic art",
+  "why": "Sculptures that move. LEGO Technic is a cheap way in.",
+  "url": "https://en.wikipedia.org/wiki/Kinetic_art",
+  "how": "Short read"
+ },
+ {
+  "title": "LEGO Mindstorms",
+  "why": "The robot kit that got a generation into programming, and what replaced it.",
+  "url": "https://en.wikipedia.org/wiki/Lego_Mindstorms",
+  "how": "Medium read"
+ },
+ {
+  "title": "LDraw: LEGO as data",
+  "why": "A free parts library that describes every brick as a file, the basis of most digital building tools.",
+  "url": "https://en.wikipedia.org/wiki/LDraw",
+  "how": "Short read"
+ },
+ {
+  "title": "Polyominoes",
+  "why": "The maths of shapes made from squares, from Tetris to tiling a baseplate.",
+  "url": "https://en.wikipedia.org/wiki/Polyomino",
+  "how": "Medium read"
+ },
+ {
+  "title": "Lego Technic",
+  "why": "Beams, pins and gears: the engineering side of LEGO.",
+  "url": "https://en.wikipedia.org/wiki/Lego_Technic",
+  "how": "Medium read"
+ },
+ {
+  "title": "How LEGO came to be",
+  "why": "A carpenter's workshop, a wooden duck and the 1958 brick patent.",
+  "url": "https://en.wikipedia.org/wiki/Lego",
+  "how": "Long read"
+ }
+]
