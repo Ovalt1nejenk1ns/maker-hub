@@ -123,6 +123,17 @@ TOPICS = {
                         "Keep it simple and leave out optional parts. Below the animation, for me (the parent): the materials, "
                         "the steps in order, the mistake beginners usually make, and anything that works differently in "
                         "Bedrock on a PS5 than on Java."),
+        # "Make your own" box on the Minecraft page: a kid picks or types an idea, Claude builds the animated story
+        "story_ask": ("My kid wants to build {idea} in Minecraft. Make it an animated story artifact that a young kid can follow. "
+                      "An original little character (not Steve, Alex or any other existing character) builds it one piece per "
+                      "step, with one short sentence in big text per step and a small job for the kid, like \"You pick the color!\". "
+                      "Add Play, Back and Next, numbered step buttons, and a \"Read it to me\" button that reads each sentence "
+                      "out loud with the browser's speech voice. The last step shows the finished build, working if it has "
+                      "moving parts. Keep it small enough to build in one sitting, in Creative mode. Below the animation, for me "
+                      "(the parent): the blocks to gather, the steps in order, and anything that works differently in Bedrock "
+                      "on a PS5 than on Java."),
+        "story_ideas": [("🏰", "a castle"), ("🌳", "a treehouse"), ("🚪", "a secret door"), ("🎢", "a roller coaster"),
+                        ("🐄", "an animal farm"), ("🚀", "a rocket"), ("🌉", "a bridge"), ("🏠", "a cozy house")],
         "news_feeds": [("Minecraft.net", "https://www.minecraft.net/en-us/feeds/community-content/rss")],
         "video_feeds": [("Minecraft", "https://www.youtube.com/feeds/videos.xml?channel_id=UC1sELGmy5jp5fQUugmuYlXQ"),
                         ("Minecraft Education", "https://www.youtube.com/feeds/videos.xml?channel_id=UC2XjBkW16jGLGSEF9vo4PDA"),
