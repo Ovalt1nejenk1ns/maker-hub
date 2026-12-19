@@ -35,7 +35,7 @@
           "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
           "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
           "language": "Python",
-          "stars": 60932,
+          "stars": 60933,
           "created": "2025-10-19",
           "pushed": "2026-12-14"
         },
@@ -435,7 +435,7 @@
           "url": "https://github.com/tinygo-org/tinygo",
           "desc": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
           "language": "Go",
-          "stars": 18251,
+          "stars": 18250,
           "created": "2018-06-07",
           "pushed": "2026-12-18"
         },
@@ -444,7 +444,7 @@
           "url": "https://github.com/espressif/arduino-esp32",
           "desc": "Arduino core for the ESP32 family of SoCs",
           "language": "C++",
-          "stars": 18017,
+          "stars": 18016,
           "created": "2016-10-06",
           "pushed": "2026-12-19"
         },
@@ -497,7 +497,7 @@
       "hn": [
         {
           "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-          "points": 659,
+          "points": 660,
           "url": "https://github.com/jonathanmuller/NoModem",
           "hn_url": "https://news.ycombinator.com/item?id=50947421"
         },
@@ -603,7 +603,7 @@
           "url": "https://github.com/netdata/netdata",
           "desc": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
           "language": "Go",
-          "stars": 81949,
+          "stars": 81948,
           "created": "2013-06-17",
           "pushed": "2026-12-19"
         },
@@ -612,7 +612,7 @@
           "url": "https://github.com/grafana/grafana",
           "desc": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
           "language": "Go",
-          "stars": 78610,
+          "stars": 78609,
           "created": "2013-12-11",
           "pushed": "2026-12-19"
         },
@@ -870,6 +870,15 @@
           "pushed": "2026-12-18"
         },
         {
+          "name": "SundayMoments/DS5_Bridge",
+          "url": "https://github.com/SundayMoments/DS5_Bridge",
+          "desc": "Wireless DualSense and DualSense Edge bridge for Raspberry Pi Pico 2 W, with Windows companion app for tuning haptics, audio, triggers, lighting, and bridge settings.",
+          "language": "TypeScript",
+          "stars": 488,
+          "created": "2026-05-12",
+          "pushed": "2026-12-19"
+        },
+        {
           "name": "ReynArts/ApexSenseBridge",
           "url": "https://github.com/ReynArts/ApexSenseBridge",
           "desc": "Bring native PS5 DualSense adaptive triggers, haptics & touchpad features to Flydigi APEX 4, APEX 5 & APEX 6 Pro on Windows. 215+ games, Standalone + Playnite.",
@@ -895,15 +904,6 @@
           "stars": 214,
           "created": "2026-10-24",
           "pushed": "2026-12-16"
-        },
-        {
-          "name": "Midzer00/ds5-untethered",
-          "url": "https://github.com/Midzer00/ds5-untethered",
-          "desc": "DS5 Untethered: DualSense (PS5 controller) haptic feedback and adaptive triggers over Bluetooth on Windows PC. Free and open source, no cable and no special dongle.",
-          "language": "C#",
-          "stars": 198,
-          "created": "2026-11-09",
-          "pushed": "2026-12-18"
         }
       ],
       "hn": [],
@@ -999,6 +999,181 @@
           "date": "2026-12-11",
           "thumb": "https://i2.ytimg.com/vi/II6lPmfn9OU/hqdefault.jpg",
           "source": "Push Square"
+        }
+      ]
+    },
+    "minecraft": {
+      "repos": [],
+      "hn": [],
+      "news": [],
+      "videos": [
+        {
+          "title": "They Built an Entire City in Minecraft!",
+          "url": "https://www.youtube.com/watch?v=yUmfe315j5o",
+          "date": "2026-12-18",
+          "thumb": "https://i2.ytimg.com/vi/yUmfe315j5o/hqdefault.jpg",
+          "source": "Minecraft"
+        },
+        {
+          "title": "Final Life: Episode 8 - THE FINALE!",
+          "url": "https://www.youtube.com/watch?v=Z3qC5jLnVIw",
+          "date": "2026-12-18",
+          "thumb": "https://i3.ytimg.com/vi/Z3qC5jLnVIw/hqdefault.jpg",
+          "source": "Grian"
+        },
+        {
+          "title": "FINAL LIFE: End of an era",
+          "url": "https://www.youtube.com/watch?v=W_C7UJoYPGU",
+          "date": "2026-12-18",
+          "thumb": "https://i4.ytimg.com/vi/W_C7UJoYPGU/hqdefault.jpg",
+          "source": "Mumbo Jumbo"
+        },
+        {
+          "title": "ICE HOTEL: SECURITY UPGRADE | EP 2",
+          "url": "https://www.youtube.com/shorts/Io8DrYrQ8H8",
+          "date": "2026-12-15",
+          "thumb": "https://i2.ytimg.com/vi/Io8DrYrQ8H8/hqdefault.jpg",
+          "source": "Minecraft"
+        },
+        {
+          "title": "A MINECRAFT DILEMMA",
+          "url": "https://www.youtube.com/shorts/XQ6x5mf0e9I",
+          "date": "2026-12-13",
+          "thumb": "https://i1.ytimg.com/vi/XQ6x5mf0e9I/hqdefault.jpg",
+          "source": "Minecraft"
+        },
+        {
+          "title": "Final Life: Episode 7 - THE SIEGE!",
+          "url": "https://www.youtube.com/watch?v=Y_H6mFDThCk",
+          "date": "2026-12-11",
+          "thumb": "https://i2.ytimg.com/vi/Y_H6mFDThCk/hqdefault.jpg",
+          "source": "Grian"
+        },
+        {
+          "title": "FINAL LIFE: Episode 7 - i tried",
+          "url": "https://www.youtube.com/watch?v=XelyN3iVIJA",
+          "date": "2026-12-11",
+          "thumb": "https://i1.ytimg.com/vi/XelyN3iVIJA/hqdefault.jpg",
+          "source": "Mumbo Jumbo"
+        },
+        {
+          "title": "Final Life: Episode 6 - MY FINAL LIFE!",
+          "url": "https://www.youtube.com/watch?v=UdsrA7XRs2w",
+          "date": "2026-12-04",
+          "thumb": "https://i2.ytimg.com/vi/UdsrA7XRs2w/hqdefault.jpg",
+          "source": "Grian"
+        }
+      ]
+    },
+    "lego": {
+      "repos": [],
+      "hn": [],
+      "news": [
+        {
+          "title": "Review: 71889 Earth Mech Battle Unit",
+          "url": "https://brickset.com/article/136795",
+          "date": "2026-12-18",
+          "source": "Brickset"
+        },
+        {
+          "title": "Star Wars Advent Calendar  - Day 18",
+          "url": "https://brickset.com/article/136273",
+          "date": "2026-12-18",
+          "source": "Brickset"
+        },
+        {
+          "title": "Marvel Advent Calendar  - Day 18",
+          "url": "https://brickset.com/article/136249",
+          "date": "2026-12-18",
+          "source": "Brickset"
+        },
+        {
+          "title": "City Advent Calendar  - Day 18",
+          "url": "https://brickset.com/article/136225",
+          "date": "2026-12-18",
+          "source": "Brickset"
+        },
+        {
+          "title": "Friends Advent Calendar  - Day 18",
+          "url": "https://brickset.com/article/136202",
+          "date": "2026-12-18",
+          "source": "Brickset"
+        },
+        {
+          "title": "Disney Advent Calendar  - Day 18",
+          "url": "https://brickset.com/article/136178",
+          "date": "2026-12-18",
+          "source": "Brickset"
+        },
+        {
+          "title": "LEGO Powered Up app update now available",
+          "url": "https://brickset.com/article/137231",
+          "date": "2026-12-18",
+          "source": "Brickset"
+        },
+        {
+          "title": "Random set of the day: Brachiosaurus",
+          "url": "https://brickset.com/article/137230",
+          "date": "2026-12-18",
+          "source": "Brickset"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Race Day in Miami: Will the Rain Ruin Everything? | Bricks On Track: Episode 7 | LEGO",
+          "url": "https://www.youtube.com/watch?v=D7qxjM6co2c",
+          "date": "2026-12-18",
+          "thumb": "https://i1.ytimg.com/vi/D7qxjM6co2c/hqdefault.jpg",
+          "source": "LEGO"
+        },
+        {
+          "title": "🍿 LEGO WINTER ADVENTURE! ❄️☃️ LIVE Christmas Specials for Kids | LEGO 🎅",
+          "url": "https://www.youtube.com/watch?v=msZWlJOuw2E",
+          "date": "2026-12-14",
+          "thumb": "https://i2.ytimg.com/vi/msZWlJOuw2E/hqdefault.jpg",
+          "source": "LEGO"
+        },
+        {
+          "title": "🔴 LIVE LEGO NINJAGO: Mestres do Spinjitzu TEMPORADA 7🔥 Episodios Completos 1–10 | LEGO 🥷",
+          "url": "https://www.youtube.com/watch?v=zTWO16MrfIo",
+          "date": "2026-12-14",
+          "thumb": "https://i3.ytimg.com/vi/zTWO16MrfIo/hqdefault.jpg",
+          "source": "LEGO"
+        },
+        {
+          "title": "LEGO Doctor Doom Collectors' Edition large $150 USD statue revealed! #NotAd 67021",
+          "url": "https://www.youtube.com/watch?v=I9VwAR73g2g",
+          "date": "2026-12-10",
+          "thumb": "https://i2.ytimg.com/vi/I9VwAR73g2g/hqdefault.jpg",
+          "source": "JANGBRiCKS"
+        },
+        {
+          "title": "LEGO Editions Formula 1 Calendar (nano-track & cars) & my thoughts on all other 2027 F1 sets! #NotAd",
+          "url": "https://www.youtube.com/watch?v=gWkCkTUz_5s",
+          "date": "2026-12-09",
+          "thumb": "https://i4.ytimg.com/vi/gWkCkTUz_5s/hqdefault.jpg",
+          "source": "JANGBRiCKS"
+        },
+        {
+          "title": "LEGO French Bulldog Puppy & Van Gogh Almond Blossom reveals! Ugly cute vs classic beauty #NotAd",
+          "url": "https://www.youtube.com/watch?v=eJJZtrP-cCw",
+          "date": "2026-12-08",
+          "thumb": "https://i2.ytimg.com/vi/eJJZtrP-cCw/hqdefault.jpg",
+          "source": "JANGBRiCKS"
+        },
+        {
+          "title": "Unveiling LEGO Van Gogh Almond Blossom set!",
+          "url": "https://www.youtube.com/watch?v=s3SnPPyv9RE",
+          "date": "2026-12-08",
+          "thumb": "https://i4.ytimg.com/vi/s3SnPPyv9RE/hqdefault.jpg",
+          "source": "Beyond the Brick"
+        },
+        {
+          "title": "Is new LEGO CMF Series 30 any good?",
+          "url": "https://www.youtube.com/shorts/mFq6f2ifsWw",
+          "date": "2026-12-02",
+          "thumb": "https://i2.ytimg.com/vi/mFq6f2ifsWw/hqdefault.jpg",
+          "source": "Beyond the Brick"
         }
       ]
     },
