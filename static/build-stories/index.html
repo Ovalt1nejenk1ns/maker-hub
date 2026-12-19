@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d6b2e">
+<title>Build Stories with Pip</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<style>
+  :root{--bg:#1d6b2e;--panel:#fff8e8;--ink:#2b2118;--accent:#ff9a3c;--accent2:#3f9a35;--shadow:0 6px 0 rgba(0,0,0,.25)}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;height:100%}
+  body{background:linear-gradient(#2f8a3e,#1d6b2e);color:var(--ink);font:600 18px/1.35 "Trebuchet MS","Segoe UI",system-ui,sans-serif;user-select:none;-webkit-user-select:none}
+  button{font:inherit;cursor:pointer;border:0;touch-action:manipulation}
+  .screen{max-width:1100px;margin:0 auto;padding:16px 16px 28px}
+  [hidden]{display:none!important}
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+  h1{margin:0;color:#fff;font-size:clamp(1.6rem,4vw,2.4rem);text-shadow:0 3px 0 rgba(0,0,0,.3)}
+  .pill{background:var(--panel);border-radius:999px;padding:10px 16px;box-shadow:var(--shadow);font-size:1rem;color:var(--ink)}
+  .pill[aria-pressed="true"]{background:#ffd23c}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+  .pick{background:var(--panel);border-radius:22px;padding:18px 10px 14px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;gap:6px;font-size:1.25rem;transition:transform .12s}
+  .pick:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.25)}
+  .pick .e{font-size:3.6rem;line-height:1}
+  .idea{margin-top:22px;background:var(--panel);border-radius:22px;padding:18px;box-shadow:var(--shadow)}
+  .idea h2{margin:0 0 10px;font-size:1.4rem}
+  .idea-row{display:flex;flex-wrap:wrap;gap:10px}
+  .idea input{flex:1 1 260px;font:inherit;font-size:1.2rem;padding:14px 16px;border-radius:14px;border:3px solid #d9c9a3;background:#fff;color:var(--ink);user-select:text;-webkit-user-select:text}
+  .big{background:var(--accent);color:#2b1300;border-radius:16px;padding:14px 20px;font-size:1.2rem;box-shadow:var(--shadow)}
+  .big:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.25)}
+  .note{margin:10px 0 0;font-size:1rem;color:#5a4a36}
+  .sent{white-space:pre-wrap;background:#fff;border-radius:12px;padding:12px;font:14px/1.4 system-ui,sans-serif;max-height:200px;overflow:auto;user-select:text;-webkit-user-select:text}
+  /* story screen */
+  .story-top{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  .story-top h2{margin:0;color:#fff;font-size:clamp(1.3rem,3.4vw,2rem);flex:1;text-shadow:0 3px 0 rgba(0,0,0,.3)}
+  .stage{background:#9bd8ff;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:5px solid #fff8e8}
+  canvas{display:block;width:100%;height:auto}
+  .words{background:var(--panel);border-radius:22px;margin-top:12px;padding:14px 18px;box-shadow:var(--shadow);min-height:118px}
+  .say{font-size:clamp(1.4rem,3.6vw,2.1rem);margin:0}
+  .job{margin:6px 0 0;font-size:clamp(1.05rem,2.6vw,1.35rem);color:#7a4a00}
+  .job::before{content:"⭐ "}
+  .controls{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:center}
+  .controls .big{flex:1 1 90px;padding:14px 10px}
+  .ghost{background:var(--panel);color:var(--ink)}
+  .dots{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .dot{width:48px;height:48px;border-radius:12px;background:#fff8e8;box-shadow:0 4px 0 rgba(0,0,0,.25);font-size:1.2rem}
+  .dot.on{background:#ffd23c}
+  .dot.done{background:#cfeec5}
+  button:disabled{opacity:.4}
+  @media (orientation:landscape) and (min-width:900px){
+    .story-body{display:grid;grid-template-columns:2.2fr 1fr;gap:14px;align-items:start}
+    .words{margin-top:0}
+  }
+</style>
+</head>
+<body>
+
+<!-- Home: pick a story -->
+<main id="home" class="screen">
+  <header>
+    <h1>🧱 Build Stories with Pip</h1>
+    <button class="pill" id="readToggle" aria-pressed="false">🔊 Read it to me</button>
+  </header>
+  <div class="grid" id="picks"></div>
+
+  <section class="idea">
+    <h2>💡 Got your own idea?</h2>
+    <div class="idea-row">
+      <input id="ideaInput" type="text" maxlength="80" placeholder="a dragon house with a pool" aria-label="What do you want to build?">
+      <button class="big" id="sendIdea">📨 Send my idea to Dad</button>
+    </div>
+    <p class="note">Tip: tap the 🎤 on the keyboard to say your idea out loud.</p>
+    <div id="sentBox" hidden>
+      <p class="note">Show this to Dad:</p>
+      <div class="sent" id="sentText"></div>
+    </div>
+  </section>
+</main>
+
+<!-- Story player -->
+<main id="story" class="screen" hidden>
+  <div class="story-top">
+    <button class="pill" id="homeBtn">🏠 Home</button>
+    <h2 id="storyTitle"></h2>
+    <button class="pill" id="readToggle2" aria-pressed="false">🔊 Read it to me</button>
+  </div>
+  <div class="story-body">
+    <div class="stage"><canvas id="cv" width="1280" height="880" role="img" aria-label=""></canvas></div>
+    <div>
+      <div class="words" aria-live="polite">
+        <p class="say" id="say"></p>
+        <p class="job" id="job"></p>
+      </div>
+      <div class="controls">
+        <button class="big ghost" id="backBtn">◀ Back</button>
+        <button class="big" id="playBtn">▶ Play</button>
+        <button class="big ghost" id="nextBtn">Next ▶</button>
+      </div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </div>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var W = 16, H = 11;                       // the world is 16 blocks wide, 11 tall (side view)
+
+  /* ---------- helpers for writing stories ---------- */
+  function R(x1, y1, x2, y2, t) {           // fill a rectangle of blocks
+    var out = [];
+    for (var y = y1; y <= y2; y++) for (var x = x1; x <= x2; x++) out.push([x, y, t]);
+    return out;
+  }
+  function B(list, t) { return list.map(function (p) { return [p[0], p[1], t]; }); }
+  function cat() { return [].concat.apply([], arguments); }
+
+  // roller coaster track height for x = 1..14
+  var TRACK = { 1: 8, 2: 7, 3: 6, 4: 5, 5: 4, 6: 4, 7: 5, 8: 6, 9: 7, 10: 6, 11: 5, 12: 6, 13: 7, 14: 8 };
+  function trackRails(x1, x2, t) { var o = []; for (var x = x1; x <= x2; x++) o.push([x, TRACK[x], t || "rail"]); return o; }
+  function trackPosts() { var o = []; for (var x = 1; x <= 14; x++) for (var y = TRACK[x] + 1; y <= 8; y++) o.push([x, y, "post"]); return o; }
+
+  /* ---------- the stories ---------- */
+  var STORIES = [
+    { id: "castle", emoji: "🏰", title: "A castle",
+      steps: [
+        { say: "Pip starts with two tall stone towers.", job: "Count the blocks with Pip: 1, 2, 3, 4, 5, 6!", add: cat(R(2, 3, 4, 8, "stone"), R(11, 3, 13, 8, "stone")) },
+        { say: "A long wall joins the towers.", job: "Which tower is on the left?", add: R(5, 5, 10, 8, "stone") },
+        { say: "Bumpy tops make it a real castle!", job: "Find all the bumps on top!", add: B([[2, 2], [4, 2], [11, 2], [13, 2], [6, 4], [9, 4]], "stone") },
+        { say: "Pip makes a big wooden door.", job: "You pick the door color!", add: R(7, 7, 8, 8, "door") },
+        { say: "Windows let Pip look out.", job: "Point to the windows!", add: B([[3, 4], [12, 4]], "glass") },
+        { say: "Flags go on top of the towers.", job: "Wave your arm like a flag!", add: cat(B([[3, 1], [3, 2], [12, 1], [12, 2]], "post"), [[4, 1, "flagR"], [13, 1, "flagB"]]) },
+        { say: "Ta-da! Pip walks into the castle!", job: "Say it loud: open the gates!", finale: "enter", door: 7.5 }
+      ] },
+
+    { id: "treehouse", emoji: "🌳", title: "A treehouse",
+      steps: [
+        { say: "Pip plants a tall tree trunk.", job: "Stretch up tall like a tree!", add: R(7, 1, 7, 8, "log") },
+        { say: "Leaves make a big green top.", job: "What color are leaves?", add: R(4, 0, 10, 1, "leaves") },
+        { say: "A wooden floor goes up in the tree.", job: "Stomp! Is the floor strong?", add: R(4, 5, 10, 5, "planks") },
+        { say: "Walls and a roof make it a little house.", job: "Knock, knock! Who's there?", add: cat(R(4, 2, 10, 2, "planks"), B([[4, 3], [4, 4], [10, 3], [10, 4]], "planks")) },
+        { say: "Windows let Pip see the sky.", job: "Peek through your fingers like a window!", add: B([[4, 3], [10, 3]], "glass") },
+        { say: "A ladder helps Pip climb up.", job: "Pretend to climb a ladder!", add: R(3, 5, 3, 8, "ladder") },
+        { say: "Ta-da! Pip climbs up to the treehouse!", job: "Wave from the top!", finale: "climb" }
+      ] },
+
+    { id: "door", emoji: "🚪", title: "A secret door",
+      steps: [
+        { say: "Pip builds a big stone wall.", job: "Is the wall taller than Pip?", add: R(3, 4, 12, 8, "stone") },
+        { say: "Two sticky pistons hide inside the wall.", job: "Sticky pistons have green slime on them!", add: cat(B([[6, 7], [6, 8]], "pistonR"), B([[9, 7], [9, 8]], "pistonL")) },
+        { say: "The pistons hold the door blocks.", job: "Count the door blocks: 1, 2, 3, 4!", add: R(7, 7, 8, 8, "doorstone") },
+        { say: "A redstone torch gives the pistons power.", job: "Redstone is red, like a fire truck!", add: [[7, 5, "torch"]] },
+        { say: "A pressure plate goes in front.", job: "You pick where the secret base goes!", add: [[1, 8, "plate"], [2, 8, "dust"]] },
+        { say: "Pip steps on the plate. The torch goes out and the door opens!", job: "Then it shuts again. Watch it again!", finale: "door" }
+      ] },
+
+    { id: "coaster", emoji: "🎢", title: "A roller coaster",
+      steps: [
+        { say: "Pip builds wooden posts.", job: "Which post is the tallest?", add: trackPosts() },
+        { say: "Rails go up the big hill.", job: "Say it with Pip: click, clack, click!", add: trackRails(1, 6) },
+        { say: "Then down, and up again!", job: "Move your hand up and down like the track!", add: trackRails(7, 14) },
+        { say: "Gold powered rails make it go fast.", job: "Zoom, zoom!", add: trackRails(2, 4, "prail") },
+        { say: "A little station for the riders.", job: "Hand Pip a pretend ticket!", add: cat([[15, 8, "planks"]], B([[15, 6], [15, 7]], "fence"), R(13, 5, 15, 5, "planks")) },
+        { say: "Pip puts a minecart on the rails.", job: "Hop in!", ents: [{ t: "cart", x: 14, y: 8 }] },
+        { say: "Wheee! Pip rides the roller coaster!", job: "Put your hands up high!", finale: "cart" }
+      ] },
+
+    { id: "farm", emoji: "🐄", title: "An animal farm",
+      steps: [
+        { say: "Pip builds a fence for the animals.", job: "Count the fence posts!", add: R(2, 8, 12, 8, "fence") },
+        { say: "A gate lets the animals in and out.", job: "Open and close your arms like a gate!", add: [[7, 8, "gate"]] },
+        { say: "A water trough for a drink.", job: "Slurp! Pretend to drink!", ents: [{ t: "trough", x: 3.5, y: 8 }] },
+        { say: "A little red barn and some hay.", job: "What color is the barn?", add: cat(R(13, 5, 15, 8, "barn"), R(14, 7, 14, 8, "door"), R(12, 4, 15, 4, "roof"), B([[1, 8], [1, 7], [0, 8]], "hay")) },
+        { say: "Moo! Baa! Oink! The animals come in.", job: "Make your favorite animal sound!", ents: [{ t: "cow", x: 5, y: 8 }, { t: "sheep", x: 8.5, y: 8 }, { t: "pig", x: 10.5, y: 8 }] },
+        { say: "Ta-da! The animals love their new home!", job: "Which animal is your favorite?", finale: "farm" }
+      ] },
+
+    { id: "rocket", emoji: "🚀", title: "A rocket",
+      steps: [
+        { say: "Pip builds a launch pad.", job: "Stomp, stomp! It's strong!", add: R(4, 8, 11, 8, "stone") },
+        { say: "White blocks stack up for the body.", job: "Count up: 1, 2, 3, 4, 5!", add: R(6, 3, 9, 7, "white") },
+        { say: "A pointy red nose goes on top.", job: "Touch your nose!", add: cat(R(6, 2, 9, 2, "red"), R(7, 1, 8, 1, "red")) },
+        { say: "Fins on the sides help it fly straight.", job: "Make fins with your hands!", add: B([[5, 6], [5, 7], [10, 6], [10, 7]], "red") },
+        { say: "Round windows so Pip can see out.", job: "Look through your fingers like a window!", add: B([[7, 4], [8, 4]], "glass") },
+        { say: "3, 2, 1... Blast off! Pip flies up high!", job: "In the game it stays put. Shoot fireworks from the top to make it fly!", finale: "launch" }
+      ] },
+
+    { id: "bridge", emoji: "🌉", title: "A bridge", terrain: "river",
+      steps: [
+        { say: "Uh oh, a river! Pip needs a bridge.", job: "Can Pip swim? Let's build instead!", add: [] },
+        { say: "Stone posts stand in the water.", job: "Splash! Pretend to splash!", add: cat(R(6, 9, 6, 10, "stone"), R(9, 9, 9, 10, "stone")) },
+        { say: "Planks go across the top.", job: "Walk on a pretend line, like a bridge!", add: R(4, 8, 11, 8, "planks") },
+        { say: "Fences keep Pip from falling in.", job: "Hold on tight!", add: B([[4, 7], [11, 7]], "fence") },
+        { say: "Lanterns light the way at night.", job: "Twinkle your fingers like a light!", add: B([[4, 6], [11, 6]], "lantern") },
+        { say: "A little boat floats under the bridge.", job: "Row, row, row your boat!", ents: [{ t: "boat", x: 7.5, y: 9 }] },
+        { say: "Ta-da! Pip walks across the bridge!", job: "Wave to the boat!", finale: "walk" }
+      ] },
+
+    { id: "house", emoji: "🏠", title: "A cozy house",
+      steps: [
+        { say: "Pip lays a cobblestone floor.", job: "Count the floor blocks!", add: R(3, 8, 12, 8, "cobble") },
+        { say: "Log corners stand up tall.", job: "Stand tall like a log!", add: cat(R(4, 4, 4, 7, "log"), R(11, 4, 11, 7, "log")) },
+        { say: "Planks fill in the walls.", job: "Brown planks, just like wood!", add: R(5, 4, 10, 7, "planks") },
+        { say: "A door and two windows.", job: "Knock, knock!", add: cat(R(7, 6, 8, 7, "door"), B([[5, 5], [10, 5]], "glass")) },
+        { say: "A pointy roof keeps the rain out.", job: "Make a roof with your arms!", add: cat(R(3, 3, 12, 3, "roof"), R(4, 2, 11, 2, "roof"), R(5, 1, 10, 1, "roof"), R(6, 0, 9, 0, "roof")) },
+        { say: "A brick chimney on top.", job: "What comes out of a chimney?", add: B([[10, 0], [10, 1]], "brick") },
+        { say: "Ta-da! Pip's cozy house. The lights are on!", job: "Say goodnight, Pip!", finale: "house" }
+      ] }
+  ];
+
+  // prompt Dad can paste into Claude to make a new story (same wording as the Maker Hub Minecraft page)
+  function ideaPrompt(idea) {
+    return "My kid wants to build " + idea + " in Minecraft. Make it an animated story artifact that a young kid can follow. " +
+      "An original little character (not Steve, Alex or any other existing character) builds it one piece per step, with one short " +
+      "sentence in big text per step and a small job for the kid, like \"You pick the color!\". Add Play, Back and Next, numbered step " +
+      "buttons, and a \"Read it to me\" button that reads each sentence out loud with the browser's speech voice. The last step shows " +
+      "the finished build, working if it has moving parts. Keep it small enough to build in one sitting, in Creative mode. Below the " +
+      "animation, for me (the parent): the blocks to gather, the steps in order, and anything that works differently in Bedrock on a PS5 than on Java.";
+  }
+
+  /* ---------- world state ---------- */
+  function key(x, y) { return x + "," + y; }
+  function baseWorld(story) {
+    var m = {};
+    for (var x = 0; x < W; x++) { m[key(x, 9)] = "grass"; m[key(x, 10)] = "dirt"; }
+    if (story.terrain === "river") for (var rx = 5; rx <= 10; rx++) { m[key(rx, 9)] = "water"; m[key(rx, 10)] = "water"; }
+    return m;
+  }
+  function worldAt(story, upTo) {           // blocks and creatures after steps 0..upTo
+    var m = baseWorld(story), ents = [];
+    for (var i = 0; i <= upTo; i++) {
+      var s = story.steps[i];
+      (s.add || []).forEach(function (c) { if (c[2] === "air") delete m[key(c[0], c[1])]; else m[key(c[0], c[1])] = c[2]; });
+      (s.ents || []).forEach(function (e) { ents.push(e); });
+    }
+    return { m: m, ents: ents };
+  }
+
+  /* ---------- drawing ---------- */
+  var cv = document.getElementById("cv"), ctx = cv.getContext("2d"), S = 80;   // S = pixels per block
+  function rnd(x, y, i) { var n = Math.sin(x * 127.1 + y * 311.7 + i * 74.7) * 43758.5453; return n - Math.floor(n); }
+  function speckle(px, py, base, dark, n, x, y) {
+    ctx.fillStyle = base; ctx.fillRect(px, py, S, S);
+    ctx.fillStyle = dark;
+    var p = S / 8;
+    for (var i = 0; i < n; i++) ctx.fillRect(px + Math.floor(rnd(x, y, i) * 8) * p, py + Math.floor(rnd(x, y, i + 50) * 8) * p, p, p);
+  }
+  function edge(px, py, c) { ctx.strokeStyle = c || "rgba(0,0,0,.25)"; ctx.lineWidth = 2; ctx.strokeRect(px + 1, py + 1, S - 2, S - 2); }
+  var state = { torchOff: false, t: 0 };
+
+  function drawBlock(t, x, y, px, py) {
+    var p = S / 8, i;
+    switch (t) {
+      case "grass": speckle(px, py, "#8b5a2b", "#6e4420", 10, x, y); ctx.fillStyle = "#5cb83c"; ctx.fillRect(px, py, S, p * 2.5);
+        ctx.fillStyle = "#4a9a30"; for (i = 0; i < 8; i++) if (rnd(x, y, i) > .5) ctx.fillRect(px + i * p, py + p * 2.5, p, p); break;
+      case "dirt": speckle(px, py, "#8b5a2b", "#6e4420", 12, x, y); break;
+      case "stone": speckle(px, py, "#8d9297", "#71767b", 12, x, y); edge(px, py, "rgba(0,0,0,.18)"); break;
+      case "doorstone": speckle(px, py, "#b3b8bd", "#9aa0a6", 10, x, y); ctx.strokeStyle = "#e9eef2"; ctx.lineWidth = 5; ctx.strokeRect(px + 3, py + 3, S - 6, S - 6); break;
+      case "cobble": speckle(px, py, "#7d7d7d", "#5e5e5e", 20, x, y); edge(px, py); break;
+      case "planks": ctx.fillStyle = "#b8894f"; ctx.fillRect(px, py, S, S); ctx.fillStyle = "#8f6634";
+        for (i = 1; i < 4; i++) ctx.fillRect(px, py + i * S / 4 - 1, S, 3);
+        ctx.fillRect(px + S * .3, py, 3, S / 4); ctx.fillRect(px + S * .7, py + S / 4, 3, S / 4); ctx.fillRect(px + S * .45, py + S / 2, 3, S / 4); edge(px, py, "rgba(0,0,0,.15)"); break;
+      case "log": ctx.fillStyle = "#6b4a2b"; ctx.fillRect(px, py, S, S); ctx.fillStyle = "#4e3520";
+        for (i = 1; i < 5; i++) ctx.fillRect(px + i * S / 5, py, 3, S); break;
+      case "leaves": speckle(px, py, "#3f9a35", "#2e7a28", 22, x, y); ctx.fillStyle = "#57b84a"; for (i = 0; i < 6; i++) ctx.fillRect(px + Math.floor(rnd(x, y, i + 9) * 8) * p, py + Math.floor(rnd(x, y, i + 19) * 8) * p, p, p); break;
+      case "glass": ctx.fillStyle = "rgba(220,242,255,.45)"; ctx.fillRect(px, py, S, S); ctx.strokeStyle = "#f4fbff"; ctx.lineWidth = 4; ctx.strokeRect(px + 3, py + 3, S - 6, S - 6);
+        ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(px + S * .25, py + S * .35); ctx.lineTo(px + S * .4, py + S * .2); ctx.moveTo(px + S * .25, py + S * .6); ctx.lineTo(px + S * .6, py + S * .25); ctx.stroke(); break;
+      case "white": speckle(px, py, "#f2f2f2", "#dcdcdc", 10, x, y); edge(px, py, "rgba(0,0,0,.12)"); break;
+      case "red": speckle(px, py, "#d23a2f", "#b02a22", 10, x, y); edge(px, py, "rgba(0,0,0,.15)"); break;
+      case "barn": ctx.fillStyle = "#a6342b"; ctx.fillRect(px, py, S, S); ctx.fillStyle = "#86251e"; for (i = 1; i < 4; i++) ctx.fillRect(px + i * S / 4, py, 3, S); break;
+      case "roof": ctx.fillStyle = "#5b3a29"; ctx.fillRect(px, py, S, S); ctx.fillStyle = "#47291b"; ctx.fillRect(px, py + S / 2 - 2, S, 4); edge(px, py, "rgba(0,0,0,.25)"); break;
+      case "brick": ctx.fillStyle = "#a5523a"; ctx.fillRect(px, py, S, S); ctx.fillStyle = "#d9c7b4";
+        for (i = 1; i < 4; i++) ctx.fillRect(px, py + i * S / 4 - 1, S, 3);
+        for (i = 0; i < 4; i++) ctx.fillRect(px + (i % 2 ? S / 4 : S * .6), py + i * S / 4, 3, S / 4); break;
+      case "door": ctx.fillStyle = "#7a5230"; ctx.fillRect(px, py, S, S); ctx.strokeStyle = "#5a3a1f"; ctx.lineWidth = 4; ctx.strokeRect(px + 8, py + 8, S - 16, S - 16);
+        ctx.fillStyle = "#e6c25a"; ctx.fillRect(px + S * .7, py + S * .5, 7, 7); break;
+      case "pistonR": case "pistonL":
+        speckle(px, py, "#8d9297", "#71767b", 8, x, y);
+        ctx.fillStyle = "#b8894f"; var face = t === "pistonR" ? px + S - p * 2 : px; ctx.fillRect(face, py, p * 2, S);
+        ctx.fillStyle = "#6fd14f"; ctx.fillRect(face + (t === "pistonR" ? p * 1.2 : 0), py + S * .3, p * .8, S * .4);
+        edge(px, py); break;
+      case "torch":
+        speckle(px, py, "#71767b", "#5d6166", 10, x, y);
+        ctx.fillStyle = "#6b4a2b"; ctx.fillRect(px + S * .44, py + S * .35, S * .12, S * .55);
+        if (!state.torchOff) { ctx.fillStyle = "#ff3b2f"; ctx.fillRect(px + S * .38, py + S * .18, S * .24, S * .22);
+          ctx.fillStyle = "rgba(255,80,60,.35)"; ctx.beginPath(); ctx.arc(px + S / 2, py + S * .3, S * .35, 0, 7); ctx.fill(); }
+        else { ctx.fillStyle = "#5a1a14"; ctx.fillRect(px + S * .4, py + S * .22, S * .2, S * .16); }
+        break;
+      case "plate": ctx.fillStyle = "#9aa0a6"; ctx.fillRect(px + S * .1, py + S * .85, S * .8, S * .15); ctx.fillStyle = "#7a8086"; ctx.fillRect(px + S * .1, py + S * .97, S * .8, S * .03); break;
+      case "dust": ctx.fillStyle = "#b3261e"; ctx.fillRect(px, py + S * .9, S, S * .1); break;
+      case "fence": case "gate": case "post":
+        ctx.fillStyle = t === "gate" ? "#5e3d22" : "#9b7040";
+        if (t === "post") { ctx.fillRect(px + S * .38, py, S * .24, S); break; }
+        ctx.fillRect(px + S * .4, py + S * .1, S * .2, S * .9);
+        ctx.fillRect(px, py + S * .3, S, S * .12); ctx.fillRect(px, py + S * .62, S, S * .12);
+        if (t === "gate") { ctx.fillStyle = "#e6c25a"; ctx.fillRect(px + S * .62, py + S * .45, 6, 10); }
+        break;
+      case "ladder": ctx.fillStyle = "#9b7040"; ctx.fillRect(px + S * .15, py, S * .1, S); ctx.fillRect(px + S * .75, py, S * .1, S);
+        for (i = 0; i < 4; i++) ctx.fillRect(px + S * .15, py + S * (.12 + i * .25), S * .7, S * .08); break;
+      case "rail": case "prail":
+        ctx.fillStyle = "#6b4a2b"; for (i = 0; i < 4; i++) ctx.fillRect(px + i * S / 4 + 4, py + S * .82, S / 8, S * .18);
+        ctx.fillStyle = t === "prail" ? "#e7b12e" : "#a8a8a8"; ctx.fillRect(px, py + S * .8, S, S * .07);
+        if (t === "prail") { ctx.fillStyle = "#d22"; ctx.fillRect(px + S * .45, py + S * .88, S * .1, S * .1); }
+        break;
+      case "flagR": case "flagB":
+        var wave = Math.sin(state.t / 250 + x) * 6;
+        ctx.fillStyle = t === "flagR" ? "#e63b2e" : "#2f6fe0";
+        ctx.beginPath(); ctx.moveTo(px, py + S * .1); ctx.quadraticCurveTo(px + S * .5, py + S * .1 + wave, px + S * .9, py + S * .2 + wave);
+        ctx.lineTo(px + S * .9, py + S * .6 + wave); ctx.quadraticCurveTo(px + S * .5, py + S * .5 + wave, px, py + S * .6); ctx.fill(); break;
+      case "water": ctx.fillStyle = "#3d7fe0"; ctx.fillRect(px, py, S, S); ctx.fillStyle = "#6aa4f0";
+        var off = (state.t / 40 + x * 20) % S; ctx.fillRect(px + off * .5, py + S * .2, S * .3, 4); ctx.fillRect(px + (off + 30) % S * .6, py + S * .6, S * .3, 4); break;
+      case "lantern": ctx.fillStyle = "#9b7040"; ctx.fillRect(px + S * .4, py + S * .5, S * .2, S * .5);
+        ctx.fillStyle = "rgba(255,210,90,.35)"; ctx.beginPath(); ctx.arc(px + S / 2, py + S * .3, S * .4, 0, 7); ctx.fill();
+        ctx.fillStyle = "#3a3a3a"; ctx.fillRect(px + S * .3, py + S * .1, S * .4, S * .4); ctx.fillStyle = "#ffd25a"; ctx.fillRect(px + S * .37, py + S * .17, S * .26, S * .26); break;
+      case "hay": ctx.fillStyle = "#d8b13a"; ctx.fillRect(px, py, S, S); ctx.fillStyle = "#a8862a"; ctx.fillRect(px, py + S * .25, S, 6); ctx.fillRect(px, py + S * .7, S, 6); edge(px, py); break;
+    }
+  }
+
+  function drawEnt(e, ox, oy) {
+    var px = (e.x + (ox || 0)) * S, py = (e.y + (oy || 0)) * S;
+    switch (e.t) {
+      case "cart": ctx.fillStyle = "#7d7d7d"; ctx.fillRect(px + S * .08, py + S * .35, S * .84, S * .42); ctx.fillStyle = "#5c5c5c"; ctx.fillRect(px + S * .08, py + S * .35, S * .84, S * .08);
+        ctx.fillStyle = "#333"; ctx.beginPath(); ctx.arc(px + S * .25, py + S * .8, S * .1, 0, 7); ctx.arc(px + S * .75, py + S * .8, S * .1, 0, 7); ctx.fill(); break;
+      case "boat": ctx.fillStyle = "#8f6634"; ctx.beginPath(); ctx.moveTo(px - S * .6, py + S * .1); ctx.lineTo(px + S * .6, py + S * .1); ctx.lineTo(px + S * .4, py + S * .45); ctx.lineTo(px - S * .4, py + S * .45); ctx.fill(); break;
+      case "trough": ctx.fillStyle = "#8f6634"; ctx.fillRect(px - S * .45, py + S * .55, S * .9, S * .45); ctx.fillStyle = "#3d7fe0"; ctx.fillRect(px - S * .38, py + S * .6, S * .76, S * .15); break;
+      case "cow": case "sheep": case "pig":
+        ctx.save(); ctx.translate(px, py + S); ctx.scale(1.45, 1.45); ctx.translate(-px, -py - S);
+        var body = e.t === "cow" ? "#f4f4f4" : e.t === "sheep" ? "#ececec" : "#f2a3b5", head = e.t === "cow" ? "#3b2a20" : e.t === "sheep" ? "#d9c0a0" : "#f2a3b5";
+        ctx.fillStyle = "#3b2a20"; ctx.fillRect(px - S * .35, py + S * .75, S * .12, S * .25); ctx.fillRect(px + S * .22, py + S * .75, S * .12, S * .25);
+        ctx.fillStyle = body; ctx.fillRect(px - S * .45, py + S * .3, S * .9, S * .48);
+        if (e.t === "cow") { ctx.fillStyle = "#3b2a20"; ctx.fillRect(px - S * .2, py + S * .35, S * .2, S * .18); ctx.fillRect(px + S * .15, py + S * .5, S * .18, S * .15); }
+        if (e.t === "sheep") { ctx.fillStyle = "#ffffff"; for (var k = 0; k < 4; k++) ctx.fillRect(px - S * .4 + k * S * .2, py + S * .25, S * .16, S * .1); }
+        ctx.fillStyle = head; ctx.fillRect(px + S * .35, py + S * .15, S * .35, S * .35);
+        if (e.t === "pig") { ctx.fillStyle = "#e07d93"; ctx.fillRect(px + S * .58, py + S * .3, S * .14, S * .12); }
+        ctx.fillStyle = "#111"; ctx.fillRect(px + S * .5, py + S * .24, 6, 6);
+        ctx.restore();
+        break;
+    }
+  }
+
+  function drawPip(x, y, scale, wave) {     // Pip: an orange block buddy (x, y in blocks; feet at the bottom of row y)
+    if (scale <= 0) return;
+    var s = S * .78 * scale, cx = x * S + S / 2, by = (y + 1) * S - 4, bob = Math.abs(Math.sin(state.t / 140)) * (state.walking ? 6 : 2);
+    var left = cx - s / 2, top = by - s - bob;
+    ctx.fillStyle = "rgba(0,0,0,.18)"; ctx.beginPath(); ctx.ellipse(cx, by, s * .45, s * .1, 0, 0, 7); ctx.fill();
+    ctx.fillStyle = "#e07a1f"; ctx.fillRect(left + s * .15, by - s * .12, s * .2, s * .12); ctx.fillRect(left + s * .65, by - s * .12, s * .2, s * .12);
+    ctx.fillStyle = "#ff9a3c"; ctx.strokeStyle = "#b85d12"; ctx.lineWidth = 4;
+    roundRect(left, top, s, s * .9, s * .18); ctx.fill(); ctx.stroke();
+    if (wave) { ctx.save(); ctx.translate(left + s, top + s * .45); ctx.rotate(-0.8 + Math.sin(state.t / 150) * .5); ctx.fillStyle = "#ff9a3c"; ctx.fillRect(0, -s * .06, s * .35, s * .12); ctx.restore(); }
+    ctx.fillStyle = "#fff"; ctx.fillRect(left + s * .2, top + s * .22, s * .22, s * .24); ctx.fillRect(left + s * .58, top + s * .22, s * .22, s * .24);
+    ctx.fillStyle = "#222"; ctx.fillRect(left + s * .28, top + s * .3, s * .11, s * .13); ctx.fillRect(left + s * .66, top + s * .3, s * .11, s * .13);
+    ctx.strokeStyle = "#5a2a00"; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(cx, top + s * .55, s * .16, .2 * Math.PI, .8 * Math.PI); ctx.stroke();
+  }
+  function roundRect(x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
+
+  var FRONT = { fence: 1, gate: 1 };        // drawn in front of animals
+  function drawWorld(world, opts) {
+    opts = opts || {};
+    var sky = ctx.createLinearGradient(0, 0, 0, H * S); sky.addColorStop(0, opts.night ? "#1b2a5a" : "#7cc8ff"); sky.addColorStop(1, opts.night ? "#4a5c94" : "#d8f1ff");
+    ctx.fillStyle = sky; ctx.fillRect(0, 0, W * S, H * S);
+    ctx.fillStyle = "rgba(255,255,255,.85)"; var cx = (state.t / 60) % (W * S + 300) - 150; ctx.fillRect(cx, S * .6, S * 1.6, S * .35); ctx.fillRect(cx + S * .4, S * .35, S * .8, S * .3);
+    var keys = Object.keys(world.m);
+    function pass(front) {
+      keys.forEach(function (k) {
+        var t = world.m[k]; if (!!FRONT[t] !== front) return;
+        var xy = k.split(","), x = +xy[0], y = +xy[1];
+        if (opts.hide && opts.hide[k]) return;
+        var pop = opts.pop && opts.pop[k], sc = 1, oy = (opts.shift && opts.shift[k]) || [0, 0];
+        if (pop !== undefined) { if (pop <= 0) return; sc = pop < 1 ? easeBack(pop) : 1; }
+        var px = (x + oy[0]) * S, py = (y + oy[1]) * S;
+        if (sc !== 1) { ctx.save(); ctx.translate(px + S / 2, py + S / 2); ctx.scale(sc, sc); ctx.translate(-px - S / 2, -py - S / 2); }
+        drawBlock(t, x, y, px, py);
+        if (sc !== 1) ctx.restore();
+      });
+    }
+    pass(false);
+    drawTrack(world, opts);
+    world.ents.forEach(function (e, i) {
+      var pop = opts.entPop && opts.entPop[i]; if (pop !== undefined && pop <= 0) return;
+      var o = (opts.entOff && opts.entOff[i]) || [0, 0];
+      if (opts.hideEnt && opts.hideEnt[i]) return;
+      drawEnt(e, o[0], o[1]);
+    });
+    pass(true);
+  }
+  function isRail(t) { return t === "rail" || t === "prail"; }
+  function drawTrack(world, opts) {          // join neighbouring rail blocks into one smooth track
+    for (var x = 1; x < 14; x++) {
+      var a = world.m[key(x, TRACK[x])], b = world.m[key(x + 1, TRACK[x + 1])];
+      if (!isRail(a) || !isRail(b)) continue;
+      if (opts.pop && ((opts.pop[key(x, TRACK[x])] || 1) < 1 || (opts.pop[key(x + 1, TRACK[x + 1])] || 1) < 1)) continue;
+      var x1 = (x + .5) * S, y1 = (TRACK[x] + .84) * S, x2 = (x + 1.5) * S, y2 = (TRACK[x + 1] + .84) * S;
+      ctx.strokeStyle = "#6b4a2b"; ctx.lineWidth = 16; ctx.beginPath(); ctx.moveTo(x1, y1 + 6); ctx.lineTo(x2, y2 + 6); ctx.stroke();
+      ctx.strokeStyle = a === "prail" && b === "prail" ? "#e7b12e" : "#b5b5b5"; ctx.lineWidth = 7; ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+    }
+  }
+  function easeBack(p) { var c = 1.7; p = p - 1; return 1 + (c + 1) * p * p * p + c * p * p; }
+  function lerp(a, b, k) { return a + (b - a) * Math.max(0, Math.min(1, k)); }
+  function seg(t, a, b) { return Math.max(0, Math.min(1, (t - a) / (b - a))); }
+
+  /* sparkles and smoke */
+  var parts = [];
+  function sparkle(x, y, color) { for (var i = 0; i < 6; i++) parts.push({ x: x, y: y, vx: (Math.random() - .5) * 4, vy: (Math.random() - .8) * 4, life: 1, c: color || "#fff6a0", r: 6 }); }
+  function puff(x, y, c, r) { parts.push({ x: x, y: y, vx: (Math.random() - .5) * .6, vy: -1.2 - Math.random(), life: 1, c: c || "rgba(230,230,230,", r: r || 14, smoke: 1 }); }
+  function drawParts(dt) {
+    parts = parts.filter(function (p) { return p.life > 0; });
+    parts.forEach(function (p) {
+      p.x += p.vx * dt / 16; p.y += p.vy * dt / 16; p.life -= dt / (p.smoke ? 1600 : 600);
+      if (p.smoke) { ctx.fillStyle = p.c + (p.life * .7) + ")"; ctx.beginPath(); ctx.arc(p.x, p.y, p.r * (2 - p.life), 0, 7); ctx.fill(); }
+      else { ctx.fillStyle = p.c; ctx.globalAlpha = Math.max(0, p.life); ctx.fillRect(p.x, p.y, p.r, p.r); ctx.globalAlpha = 1; }
+    });
+  }
+
+  /* ---------- sounds: a soft pop when a block appears ---------- */
+  var audio = null;
+  function pop() {
+    try {
+      if (!audio) audio = new (window.AudioContext || window.webkitAudioContext)();
+      var o = audio.createOscillator(), g = audio.createGain();
+      o.type = "sine"; o.frequency.setValueAtTime(520 + Math.random() * 200, audio.currentTime); o.frequency.exponentialRampToValueAtTime(220, audio.currentTime + .12);
+      g.gain.setValueAtTime(.08, audio.currentTime); g.gain.exponentialRampToValueAtTime(.001, audio.currentTime + .14);
+      o.connect(g); g.connect(audio.destination); o.start(); o.stop(audio.currentTime + .15);
+    } catch (e) { /* no sound, no problem */ }
+  }
+
+  /* ---------- read it to me ---------- */
+  var reading = false;
+  try { reading = localStorage.getItem("pip-read") === "1"; } catch (e) {}
+  var toggles = [document.getElementById("readToggle"), document.getElementById("readToggle2")];
+  function showRead() { toggles.forEach(function (b) { b.setAttribute("aria-pressed", reading); b.textContent = reading ? "🔊 Reading: on" : "🔈 Read it to me"; }); }
+  function speak(text, done) {
+    if (!reading || !window.speechSynthesis) { if (done) done(false); return; }
+    speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text); u.rate = .9; u.pitch = 1.1; u.lang = "en-US";
+    u.onend = function () { if (done) done(true); };
+    speechSynthesis.speak(u);
+  }
+  toggles.forEach(function (b) {
+    b.addEventListener("click", function () {
+      reading = !reading; try { localStorage.setItem("pip-read", reading ? "1" : "0"); } catch (e) {}
+      showRead();
+      if (reading) speak(cur ? cur.steps[step].say + " " + cur.steps[step].job : "Pick something to build with Pip!");
+      else if (window.speechSynthesis) speechSynthesis.cancel();
+    });
+  });
+  showRead();
+
+  /* ---------- player ---------- */
+  var cur = null, step = 0, stepStart = 0, popMap = {}, entPop = {}, playing = false, autoTimer = null, pip = { x: 1, tx: 1 };
+  var homeEl = document.getElementById("home"), storyEl = document.getElementById("story");
+  var sayEl = document.getElementById("say"), jobEl = document.getElementById("job"), dotsEl = document.getElementById("dots");
+  var backBtn = document.getElementById("backBtn"), nextBtn = document.getElementById("nextBtn"), playBtn = document.getElementById("playBtn");
+
+  function openStory(s) {
+    cur = s; homeEl.hidden = true; storyEl.hidden = false;
+    document.getElementById("storyTitle").textContent = s.emoji + " " + s.title;
+    dotsEl.innerHTML = "";
+    s.steps.forEach(function (st, i) {
+      var b = document.createElement("button"); b.className = "dot"; b.textContent = st.finale ? "⭐" : (i + 1);
+      b.setAttribute("aria-label", "Step " + (i + 1)); b.addEventListener("click", function () { stopPlay(); go(i, i > step); });
+      dotsEl.appendChild(b);
+    });
+    pip.x = pip.tx = 1; parts = [];
+    go(0, true);
+    window.scrollTo(0, 0);
+  }
+  function go(i, animate) {
+    step = i; stepStart = performance.now(); state.torchOff = false;
+    var s = cur.steps[i];
+    sayEl.textContent = s.say; jobEl.textContent = s.job;
+    cv.setAttribute("aria-label", s.say);
+    popMap = {}; entPop = {};
+    var adds = s.add || [], n = adds.length;
+    if (animate && n) {                       // each new block pops in, one after another
+      var gap = Math.min(170, 1600 / n);
+      adds.forEach(function (c, j) { popMap[key(c[0], c[1])] = -j * gap; });
+    }
+    if (animate && s.ents) { var base = worldAt(cur, i - 1).ents.length; s.ents.forEach(function (e, j) { entPop[base + j] = -j * 300 - 200; }); }
+    var xs = adds.map(function (c) { return c[0]; }).concat((s.ents || []).map(function (e) { return e.x; }));
+    if (xs.length) pip.tx = xs.reduce(function (a, b) { return a + b; }, 0) / xs.length;
+    if (cur.id === "bridge") pip.tx = Math.min(pip.tx, 2.5);
+    pip.tx = Math.max(0.5, Math.min(W - 1.5, pip.tx));
+    [].forEach.call(dotsEl.children, function (d, j) { d.className = "dot" + (j === i ? " on" : j < i ? " done" : ""); });
+    backBtn.disabled = i === 0; nextBtn.disabled = i === cur.steps.length - 1;
+    speak(s.say + " " + s.job, function () { if (playing) scheduleNext(1200); });
+    if (playing && !reading) scheduleNext(4200);
+  }
+  function scheduleNext(ms) {
+    clearTimeout(autoTimer);
+    autoTimer = setTimeout(function () {
+      if (!playing) return;
+      if (step < cur.steps.length - 1) go(step + 1, true); else stopPlay();
+    }, ms);
+  }
+  function stopPlay() { playing = false; clearTimeout(autoTimer); playBtn.textContent = "▶ Play"; }
+  playBtn.addEventListener("click", function () {
+    if (playing) { stopPlay(); return; }
+    playing = true; playBtn.textContent = "⏸ Pause";
+    if (step === cur.steps.length - 1) go(0, true); else go(step + 1, true);
+  });
+  backBtn.addEventListener("click", function () { stopPlay(); if (step > 0) go(step - 1, false); });
+  nextBtn.addEventListener("click", function () { stopPlay(); if (step < cur.steps.length - 1) go(step + 1, true); });
+  document.getElementById("homeBtn").addEventListener("click", function () {
+    stopPlay(); if (window.speechSynthesis) speechSynthesis.cancel();
+    cur = null; storyEl.hidden = true; homeEl.hidden = false; speak("Pick something to build with Pip!");
+  });
+
+  /* ---------- finales: the build in action (loops) ---------- */
+  function finale(s, world, t) {
+    var f = s.finale, opts = {}, L;
+    if (f === "enter") {                      // castle: Pip walks to the door and goes in
+      L = 5500; t %= L;
+      drawWorld(world, opts);
+      if (t < 2600) { state.walking = true; drawPip(lerp(0, s.door, t / 2600), 8, 1); }
+      else if (t < 3200) { state.walking = false; drawPip(s.door, 8, 1 - seg(t, 2600, 3200)); }
+      else { state.walking = false; if (t < 3400) sparkle(s.door * S + S / 2, 7.5 * S); }
+      return;
+    }
+    if (f === "climb") {                      // treehouse: walk to the ladder, climb, walk inside
+      L = 6500; t %= L; drawWorld(world);
+      var x = 0.5, y = 8, k;
+      if (t < 1500) { x = lerp(0.5, 3, t / 1500); }
+      else if (t < 3500) { x = 3; y = lerp(8, 4, (t - 1500) / 2000); }
+      else if (t < 4800) { x = lerp(3, 6, (t - 3500) / 1300); y = 4; }
+      else { x = 6; y = 4; }
+      state.walking = t < 4800; drawPip(x, y, 1, t >= 4800);
+      return;
+    }
+    if (f === "door") {                       // secret door: plate, power, torch off, door opens, Pip goes in, door shuts
+      L = 9000; t %= L;
+      var open = t < 2300 ? 0 : t < 3100 ? seg(t, 2300, 3100) : t < 5800 ? 1 : t < 6600 ? 1 - seg(t, 5800, 6600) : 0;
+      state.torchOff = t >= 2100 && t < 5800;
+      opts.shift = {}; opts.shift[key(7, 7)] = opts.shift[key(7, 8)] = [-open, 0]; opts.shift[key(8, 7)] = opts.shift[key(8, 8)] = [open, 0];
+      opts.hide = {}; if (open > .98) { opts.hide[key(7, 7)] = opts.hide[key(7, 8)] = opts.hide[key(8, 7)] = opts.hide[key(8, 8)] = 1; }
+      drawWorld(world, opts);
+      if (open > 0 && open < 1 || open >= 1) { ctx.fillStyle = "rgba(20,14,10," + (.85 * open) + ")"; ctx.fillRect(7 * S, 7 * S, 2 * S, 2 * S); }
+      var power = t >= 1300 && t < 5800 ? seg(t, 1300, 2100) : 0;
+      if (power > 0) {                        // the red power line runs from the plate to the torch
+        var pts = [[1.5, 8.92], [2.9, 8.92], [3.3, 8.4], [7.5, 6.2]], total = 0, segs = [];
+        for (var i = 1; i < pts.length; i++) { var d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); segs.push(d); total += d; }
+        var left = total * power;
+        ctx.strokeStyle = "#ff2a1a"; ctx.lineWidth = 10; ctx.lineCap = "round"; ctx.shadowColor = "#ff4030"; ctx.shadowBlur = 18;
+        ctx.beginPath(); ctx.moveTo(pts[0][0] * S, pts[0][1] * S);
+        for (i = 1; i < pts.length && left > 0; i++) { var r = Math.min(1, left / segs[i - 1]); ctx.lineTo(lerp(pts[i - 1][0], pts[i][0], r) * S, lerp(pts[i - 1][1], pts[i][1], r) * S); left -= segs[i - 1]; }
+        ctx.stroke(); ctx.shadowBlur = 0;
+      }
+      if (t < 1300) { state.walking = true; drawPip(lerp(-0.6, 1, t / 1300), 8, 1); }
+      else if (t < 3100) { state.walking = false; drawPip(1, 8, 1); }
+      else if (t < 4800) { state.walking = true; drawPip(lerp(1, 7.5, seg(t, 3100, 4600)), 8, 1); }
+      else if (t < 5400) { state.walking = false; drawPip(7.5, 8, 1 - seg(t, 4800, 5400)); }
+      else state.walking = false;
+      return;
+    }
+    if (f === "cart") {                       // coaster: the cart rides the track there and back
+      L = 9000; t %= L;
+      var cartIdx = world.ents.length - 1, half = L / 2, k2 = t < half ? t / half : 1 - (t - half) / half;
+      var fx = lerp(14, 1, k2 * 1.0), xi = Math.floor(fx), xf = fx - xi;
+      var y1 = TRACK[Math.max(1, Math.min(14, xi))], y2 = TRACK[Math.max(1, Math.min(14, xi + 1))], fy = lerp(y1, y2, xf);
+      opts.hideEnt = {}; opts.hideEnt[cartIdx] = 1;
+      drawWorld(world, opts);
+      state.walking = false;
+      drawPip(fx, fy - 0.45, .75, true);
+      drawEnt({ t: "cart", x: fx, y: fy });
+      if (Math.random() < .2) sparkle(fx * S + S / 2, (fy + 1) * S - 6, "#ffd23c");
+      return;
+    }
+    if (f === "farm") {                       // farm: animals hop and talk
+      L = 6000; t %= L; opts.entOff = {};
+      var words = { cow: "Moo!", sheep: "Baa!", pig: "Oink!" }, talker = Math.floor(t / 2000);
+      var animals = [];
+      world.ents.forEach(function (e, i) { if (words[e.t]) { animals.push(i); opts.entOff[i] = [Math.sin(t / 700 + i) * .3, -Math.abs(Math.sin(t / 250 + i)) * .25]; } });
+      drawWorld(world, opts);
+      var ti = animals[talker % animals.length], e = world.ents[ti];
+      if (e) { var bx = (e.x + opts.entOff[ti][0]) * S, byy = (e.y - .4) * S; ctx.fillStyle = "#fff"; roundRect(bx - S * .2, byy - S * .45, S * 1.3, S * .55, 14); ctx.fill();
+        ctx.fillStyle = "#2b2118"; ctx.font = "bold " + Math.round(S * .32) + "px sans-serif"; ctx.fillText(words[e.t], bx - S * .05, byy - S * .07); }
+      state.walking = false; drawPip(13.5, 8, 1, true);
+      return;
+    }
+    if (f === "launch") {                     // rocket: countdown, lift off with flames, come back
+      L = 9000; t %= L; opts.shift = {}; opts.hide = {};
+      var up = t < 3000 ? 0 : t < 6200 ? Math.pow(seg(t, 3000, 6200), 2) * 14 : t < 7600 ? 14 : 0;
+      var fade = t >= 7600 ? seg(t, 7600, 9000) : 1;
+      Object.keys(world.m).forEach(function (k) { var xy = k.split(","), x = +xy[0], y = +xy[1]; if (y <= 7 && x >= 5 && x <= 10) opts.shift[k] = [0, -up]; if (t >= 7600 && y <= 7 && x >= 5 && x <= 10 && fade < .3) opts.hide[k] = 1; });
+      drawWorld(world, opts);
+      if (t < 3000) {
+        var n = 3 - Math.floor(t / 1000); ctx.fillStyle = "#fff"; ctx.strokeStyle = "#2b2118"; ctx.lineWidth = 10; ctx.font = "bold " + Math.round(S * 2.4) + "px sans-serif";
+        ctx.strokeText(n, 13 * S - S * .6, 4 * S); ctx.fillText(n, 13 * S - S * .6, 4 * S);
+      } else if (t < 6200) {
+        var fyy = (8 - up) * S;
+        for (var j = 0; j < 3; j++) { puff(7 * S + Math.random() * 2 * S, fyy + S * .1, "rgba(255," + (120 + Math.floor(Math.random() * 100)) + ",40,", 16); }
+        if (Math.random() < .5) puff(7.5 * S + Math.random() * S, 8 * S, "rgba(220,220,220,", 22);
+      }
+      state.walking = false; drawPip(2, 8, 1, true);
+      return;
+    }
+    if (f === "walk") {                       // bridge: Pip walks across, the boat bobs
+      L = 7000; t %= L; opts.entOff = {};
+      var bi = world.ents.length - 1; opts.entOff[bi] = [Math.sin(t / 900) * 1.2, Math.sin(t / 300) * .06];
+      drawWorld(world, opts);
+      var wx = lerp(0, 14.5, t / 6000), wy = wx < 3.6 ? 8 : wx < 4 ? lerp(8, 7, (wx - 3.6) / .4) : wx < 11.6 ? 7 : wx < 12 ? lerp(7, 8, (wx - 11.6) / .4) : 8;
+      state.walking = t < 6000; drawPip(wx, wy, 1, t >= 6000);
+      return;
+    }
+    if (f === "house") {                      // house: evening, lights on, smoke, Pip goes in
+      L = 7000; t %= L; opts.night = true;
+      drawWorld(world, opts);
+      var glow = .55 + Math.sin(t / 400) * .15;
+      ctx.fillStyle = "rgba(255,214,90," + glow + ")"; [[5, 5], [10, 5]].forEach(function (c) { ctx.fillRect(c[0] * S + 6, c[1] * S + 6, S - 12, S - 12); });
+      if (Math.random() < .08) puff(10.5 * S, 0 * S + 10);
+      if (t < 2600) { state.walking = true; drawPip(lerp(0, 7.5, t / 2600), 8, 1); }
+      else if (t < 3200) { state.walking = false; drawPip(7.5, 8, 1 - seg(t, 2600, 3200)); }
+      else state.walking = false;
+      return;
+    }
+  }
+
+  /* ---------- main loop ---------- */
+  var last = performance.now();
+  function frame(now) {
+    var dt = Math.min(64, now - last); last = now; state.t = now;
+    if (cur) {
+      var s = cur.steps[step], world = worldAt(cur, step), t = now - stepStart;
+      if (s.finale) finale(s, world, t);
+      else {
+        var opts = { pop: {}, entPop: {} }, anyPop = false;
+        Object.keys(popMap).forEach(function (k) {
+          var start = popMap[k] + 500, v = (t - start) / 260;   // blocks start after Pip walks over
+          if (v > 0 && popMap[k] !== "done" && v < 1 && !popMap["_" + k]) { popMap["_" + k] = 1; pop(); var xy = k.split(","); sparkle(+xy[0] * S + S / 2, +xy[1] * S + S / 2); }
+          opts.pop[k] = v; if (v < 1) anyPop = true;
+        });
+        Object.keys(entPop).forEach(function (i) { var v = (t + entPop[i] - 500) / 300; opts.entPop[i] = v; if (v > 0 && !entPop["_" + i]) { entPop["_" + i] = 1; pop(); } });
+        drawWorld(world, opts);
+        var moving = Math.abs(pip.tx - pip.x) > .05;
+        pip.x += (pip.tx - pip.x) * Math.min(1, dt / 160);
+        state.walking = moving;
+        drawPip(pip.x, cur.id === "bridge" ? 8 : 8, 1, !moving && !anyPop && t > 900);
+      }
+      drawParts(dt);
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+
+  /* ---------- home screen ---------- */
+  var picks = document.getElementById("picks");
+  STORIES.forEach(function (s) {
+    var b = document.createElement("button"); b.className = "pick";
+    b.innerHTML = '<span class="e" aria-hidden="true"></span><span class="l"></span>';
+    b.querySelector(".e").textContent = s.emoji; b.querySelector(".l").textContent = s.title;
+    b.addEventListener("click", function () { openStory(s); });
+    picks.appendChild(b);
+  });
+
+  /* ---------- send an idea to Dad ---------- */
+  var input = document.getElementById("ideaInput");
+  document.getElementById("sendIdea").addEventListener("click", function () {
+    var idea = input.value.trim();
+    if (!idea) { input.focus(); speak("Type or say your idea first!"); return; }
+    var text = "🧱 Story idea: " + idea + "!\n\nPaste this into Claude to make the story:\n\n" + ideaPrompt(idea);
+    function fallback() {
+      document.getElementById("sentText").textContent = text;
+      document.getElementById("sentBox").hidden = false;
+      try { navigator.clipboard.writeText(text); } catch (e) {}
+    }
+    if (navigator.share) navigator.share({ title: "Story idea", text: text }).then(function () { speak("Sent! Dad will make your story."); }).catch(function (e) { if (e && e.name !== "AbortError") fallback(); });
+    else fallback();
+  });
+})();
+</script>
+</body>
+</html>
