@@ -77,5 +77,19 @@
   "A ScratchJr project can have up to four pages.",
   "Drag a character onto another page's thumbnail to copy it, scripts and all.",
   "Block colors: yellow starts, blue moves, purple changes looks, green makes sound, orange controls, red ends."
+ ],
+ "minecraft": [
+  "Press F3 on Java (or turn on Show Coordinates in Bedrock settings) to see where you are. Write down your base's coordinates.",
+  "A repeater delays a redstone signal and also boosts it back to full strength (15 blocks).",
+  "Observers send a pulse when the block in front of them changes. They're the heart of most farms.",
+  "Peaceful difficulty and Creative mode are great for a kid's first builds: no mobs, no hunger.",
+  "On PS5 you play Bedrock. Java-only tricks (and most mods) won't work there, so check which edition a tutorial uses."
+ ],
+ "lego": [
+  "A brick separator saves fingernails. Every set has one: keep it in the bin.",
+  "Sort by type, not color, once the collection grows. You look for a shape far more often than a color.",
+  "Three plates stack to exactly the height of one brick, which is handy when you need to line things up.",
+  "Lost the instructions? Search the set number on lego.com/buildinginstructions for a free PDF.",
+  "When printing bricks, print one test brick first and check the fit before printing a batch."
  ]
 }
