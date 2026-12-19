@@ -1,0 +1,90 @@
+[
+ {
+  "title": "Rubber band car",
+  "level": "Beginner",
+  "time": "Under an hour",
+  "needs": "Basic bricks, wheels and axles, a rubber band",
+  "desc": "Wind the band round the axle, let go and see how far it rolls. Then change the wheels or the band and race again. A perfect first build to do with a kid.",
+  "url": "https://frugalfun4boys.com/two-ways-build-rubber-band-powered-lego-car/"
+ },
+ {
+  "title": "Slingshot car",
+  "level": "Beginner",
+  "time": "Under an hour",
+  "needs": "Basic bricks, wheels, a rubber band",
+  "desc": "A launcher stretches the band and flings the car across the floor. Turns into a distance contest very quickly.",
+  "url": "https://frugalfun4boys.com/build-a-lego-slingshot-car/"
+ },
+ {
+  "title": "Free Classic set instructions",
+  "level": "Beginner",
+  "time": "Under an hour each",
+  "needs": "A LEGO Classic box or a mixed tub",
+  "desc": "LEGO's own step-by-step instructions for little models from the Classic boxes. Good for building from a mixed bin when nobody knows what to make.",
+  "url": "https://www.lego.com/en-us/themes/classic/building-instructions"
+ },
+ {
+  "title": "Zipline",
+  "level": "Beginner",
+  "time": "1 evening",
+  "needs": "Bricks, a pulley wheel, string across the room",
+  "desc": "Run a string across the room and send minifigures down it on a little trolley. Then add a brake, or a basket to carry cargo.",
+  "url": "https://www.instructables.com/LEGO-Zipline"
+ },
+ {
+  "title": "Epic marble run",
+  "level": "Intermediate",
+  "time": "A weekend",
+  "needs": "Lots of bricks and plates, marbles",
+  "desc": "A tall tower of ramps, drops and spirals for marbles. Endless to tweak, and it keeps a kid busy redesigning the course for days.",
+  "url": "https://frugalfun4boys.com/epic-lego-marble-run/"
+ },
+ {
+  "title": "New builds from sets you own",
+  "level": "Intermediate",
+  "time": "Varies",
+  "needs": "A list of your sets",
+  "desc": "Rebrickable lists the sets you own and finds alternate models you can build from those same parts, many with free instructions.",
+  "url": "https://rebrickable.com/"
+ },
+ {
+  "title": "Print custom bricks on the P1S",
+  "level": "Intermediate",
+  "time": "1 evening",
+  "needs": "The P1S, PLA, OpenSCAD or MakerWorld's customizer",
+  "desc": "Make the odd piece you're missing, or a giant brick, in any size. Start with the MakerWorld customizer, then try LEGO.scad when you want to set the sizes in code. Expect a few test prints before the fit feels right.",
+  "url": "https://makerworld.com/en/models/479021-ultimate-brick-customizer-on-makerworld"
+ },
+ {
+  "title": "Parametric bricks in OpenSCAD",
+  "level": "Intermediate",
+  "time": "1 evening",
+  "needs": "OpenSCAD, the P1S",
+  "desc": "machineblocks is a library of LEGO-compatible bricks, plates and Technic parts you can size with a few numbers. A good way to learn code-based CAD.",
+  "url": "https://github.com/pks5/machineblocks"
+ },
+ {
+  "title": "Which sets can we build? (Python)",
+  "level": "Intermediate",
+  "time": "1 evening",
+  "needs": "A free Rebrickable API key, Python with requests and pandas",
+  "desc": "Pull your parts list from the Rebrickable API into pandas and work out which sets you're closest to completing. Your data skills, pointed at the brick bin.",
+  "url": "https://rebrickable.com/api/"
+ },
+ {
+  "title": "Pybricks StarterBot",
+  "level": "Intermediate",
+  "time": "A weekend",
+  "needs": "A LEGO hub Pybricks supports (SPIKE, Robot Inventor, Technic or City hub), motors",
+  "desc": "Put real Python on a LEGO hub and build a small driving robot. Code it from the browser, no install. Check which hub you have before buying anything.",
+  "url": "https://pybricks.com/learn/building-a-robot/"
+ },
+ {
+  "title": "Pybricks projects",
+  "level": "Advanced",
+  "time": "Several weekends",
+  "needs": "A Pybricks-compatible hub and motors",
+  "desc": "Remote-control cars, line followers and sensor projects, all in Python on LEGO. The bridge between your LEGO and your robotics hobby.",
+  "url": "https://pybricks.com/learn"
+ }
+]
