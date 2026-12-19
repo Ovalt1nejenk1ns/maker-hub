@@ -26,7 +26,7 @@
           "url": "https://github.com/sansan0/TrendRadar",
           "desc": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
           "language": "TypeScript",
-          "stars": 64489,
+          "stars": 64490,
           "created": "2025-04-28",
           "pushed": "2026-12-18"
         },
@@ -497,7 +497,7 @@
       "hn": [
         {
           "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-          "points": 660,
+          "points": 661,
           "url": "https://github.com/jonathanmuller/NoModem",
           "hn_url": "https://news.ycombinator.com/item?id=50947421"
         },
@@ -594,7 +594,7 @@
           "url": "https://github.com/cathrynlavery/diagram-design",
           "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
           "language": "HTML",
-          "stars": 82870,
+          "stars": 82871,
           "created": "2026-04-16",
           "pushed": "2026-12-18"
         },
@@ -654,6 +654,12 @@
         }
       ],
       "hn": [
+        {
+          "title": "Ask HN: Losing hope of being employed again – is this our future now?",
+          "points": 18,
+          "url": "https://news.ycombinator.com/item?id=50812281",
+          "hn_url": "https://news.ycombinator.com/item?id=50812281"
+        },
         {
           "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
           "points": 14,
@@ -1005,7 +1011,56 @@
     "minecraft": {
       "repos": [],
       "hn": [],
-      "news": [],
+      "news": [
+        {
+          "title": "Minecraft Dungeons now available on iOS",
+          "url": "https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios",
+          "date": "2026-12-18",
+          "source": "Minecraft.net"
+        },
+        {
+          "title": "New on Java Realms: Java Realms Day Across the World",
+          "url": "https://www.minecraft.net/en-us/article/new-on-java-realms-festive-edition-2026",
+          "date": "2026-12-18",
+          "source": "Minecraft.net"
+        },
+        {
+          "title": "New Year Sale 2026",
+          "url": "https://www.minecraft.net/en-us/article/new-years-sale-2026",
+          "date": "2026-12-17",
+          "source": "Minecraft.net"
+        },
+        {
+          "title": "Build and run your own farm in Farm it!",
+          "url": "https://www.minecraft.net/en-us/article/farm-it",
+          "date": "2026-12-17",
+          "source": "Minecraft.net"
+        },
+        {
+          "title": "Minecraft: Java Edition 26.4.1",
+          "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1",
+          "date": "2026-12-17",
+          "source": "Minecraft.net"
+        },
+        {
+          "title": "Ice Hotel Community Challenge",
+          "url": "https://www.minecraft.net/en-us/article/ice-hotel-community-challenge",
+          "date": "2026-12-16",
+          "source": "Minecraft.net"
+        },
+        {
+          "title": "Minecraft 26.4.1 Release Candidate 4",
+          "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-4",
+          "date": "2026-12-16",
+          "source": "Minecraft.net"
+        },
+        {
+          "title": "Minecraft 26.4.1 Release Candidate 3",
+          "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-3",
+          "date": "2026-12-15",
+          "source": "Minecraft.net"
+        }
+      ],
       "videos": [
         {
           "title": "They Built an Entire City in Minecraft!",
@@ -1076,36 +1131,6 @@
           "source": "Brickset"
         },
         {
-          "title": "Star Wars Advent Calendar  - Day 18",
-          "url": "https://brickset.com/article/136273",
-          "date": "2026-12-18",
-          "source": "Brickset"
-        },
-        {
-          "title": "Marvel Advent Calendar  - Day 18",
-          "url": "https://brickset.com/article/136249",
-          "date": "2026-12-18",
-          "source": "Brickset"
-        },
-        {
-          "title": "City Advent Calendar  - Day 18",
-          "url": "https://brickset.com/article/136225",
-          "date": "2026-12-18",
-          "source": "Brickset"
-        },
-        {
-          "title": "Friends Advent Calendar  - Day 18",
-          "url": "https://brickset.com/article/136202",
-          "date": "2026-12-18",
-          "source": "Brickset"
-        },
-        {
-          "title": "Disney Advent Calendar  - Day 18",
-          "url": "https://brickset.com/article/136178",
-          "date": "2026-12-18",
-          "source": "Brickset"
-        },
-        {
           "title": "LEGO Powered Up app update now available",
           "url": "https://brickset.com/article/137231",
           "date": "2026-12-18",
@@ -1115,6 +1140,36 @@
           "title": "Random set of the day: Brachiosaurus",
           "url": "https://brickset.com/article/137230",
           "date": "2026-12-18",
+          "source": "Brickset"
+        },
+        {
+          "title": "LEGO 50028 Year of the Goat revealed!",
+          "url": "https://brickset.com/article/137225",
+          "date": "2026-12-18",
+          "source": "Brickset"
+        },
+        {
+          "title": "Review: L0002242 Crab Droid",
+          "url": "https://brickset.com/article/137211",
+          "date": "2026-12-17",
+          "source": "Brickset"
+        },
+        {
+          "title": "Random set of the day: Backhoe Loader",
+          "url": "https://brickset.com/article/137200",
+          "date": "2026-12-17",
+          "source": "Brickset"
+        },
+        {
+          "title": "Random set of the day: Mini Robot",
+          "url": "https://brickset.com/article/137169",
+          "date": "2026-12-16",
+          "source": "Brickset"
+        },
+        {
+          "title": "Matching 3D printing filaments to LEGO colours",
+          "url": "https://brickset.com/article/137090",
+          "date": "2026-12-15",
           "source": "Brickset"
         }
       ],
