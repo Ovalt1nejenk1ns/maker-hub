@@ -98,7 +98,7 @@ def project_prompt(idea, cfg):
         facts.append(f'Needs: {idea["needs"]}')
     if idea.get("blocks"):
         facts.append("Blocks: " + ", ".join(b["t"] for b in idea["blocks"]))
-    if cfg.get("project_ask"):                 # topic-specific wording, e.g. Minecraft or LEGO
+    if cfg.get("project_ask") and not idea.get("grownup"):   # topic wording (kid stories); grown-up projects get the plain ask
         ask = cfg["project_ask"]
     elif cfg.get("kid"):
         ask = ("Build an interactive preview as an artifact that a young child and a parent can play with together: "
