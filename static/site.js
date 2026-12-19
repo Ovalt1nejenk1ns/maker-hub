@@ -235,4 +235,28 @@
     window.addEventListener("resize", edge);
     edge();
   }
+
+  /* "Make your own build story": pick or type an idea, then open Claude with the story prompt */
+  var sm = document.querySelector(".story-maker");
+  if (sm) {
+    var ask = sm.getAttribute("data-ask"), go = sm.querySelector(".story-go"), own = sm.querySelector("#story-idea"),
+        hint = sm.querySelector(".story-pick-hint"), picks = [].slice.call(sm.querySelectorAll(".story-picks button")), idea = "";
+    var set = function (v) {
+      idea = v.trim();
+      go.href = idea ? "https://claude.ai/new?q=" + encodeURIComponent(ask.replace("{idea}", idea)) : "#";
+      go.setAttribute("aria-disabled", idea ? "false" : "true");
+      hint.hidden = !!idea;
+    };
+    picks.forEach(function (b) {
+      b.addEventListener("click", function () {
+        picks.forEach(function (x) { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); });
+        own.value = "";
+        set(b.getAttribute("data-idea"));
+      });
+    });
+    own.addEventListener("input", function () {
+      picks.forEach(function (x) { x.classList.remove("on"); x.setAttribute("aria-pressed", "false"); });
+      set(own.value);
+    });
+  }
 })();
