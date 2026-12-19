@@ -150,11 +150,16 @@ TOPICS = {
         "github_queries": [],
         "hn_query": None,
         "skip": r"giveaway|advent calendar|\bdeal(s)?\b|\bsale\b",
-        "project_ask": ("First build an interactive preview as an artifact so I can see how it works before I start: "
-                        "a simulation I can tweak (gear ratios, ramp angles, how far the band stretches) or a step-through "
-                        "build view, whichever suits it. Then give me a parts list using common pieces, the steps in order, "
-                        "and how to make it better on the second try. Keep it fun to build with a kid, and warn me about "
-                        "small parts or anything that could pinch fingers. Ask what parts I have before telling me to buy anything."),
+        "project_ask": ("I want to build this with my kid. " +
+                        "Make it an animated story artifact that a young kid can follow, like a LEGO instruction booklet that comes to life. An original little character (not a LEGO minifigure or any other existing character) builds it one step at a time. Each step shows the few pieces to find (by color and size, like \"a red 2x4 brick\"), slides them into place, and has one short sentence in big text plus a small job for the kid, like \"Find 4 wheels!\". Add Play, Back and Next, numbered step buttons, and a \"Read it to me\" button that reads each sentence out loud with the browser's speech voice. The last step shows the finished build in action (rolling, flying, launching) if it can move. " +
+                        "Below the animation, for me (the parent): the parts list using common pieces, swaps if we don't have a piece, "
+                        "and how to make it better on the second try. Warn me about small parts or anything that could pinch fingers."),
+        "story_ask": ("My kid wants to build {idea} out of LEGO. " +
+                      "Make it an animated story artifact that a young kid can follow, like a LEGO instruction booklet that comes to life. An original little character (not a LEGO minifigure or any other existing character) builds it one step at a time. Each step shows the few pieces to find (by color and size, like \"a red 2x4 brick\"), slides them into place, and has one short sentence in big text plus a small job for the kid, like \"Find 4 wheels!\". Add Play, Back and Next, numbered step buttons, and a \"Read it to me\" button that reads each sentence out loud with the browser's speech voice. The last step shows the finished build in action (rolling, flying, launching) if it can move. " +
+                      "Keep it to about 40 common pieces or fewer. Below the animation, for me (the parent): the parts list, "
+                      "swaps if we don't have a piece, and a warning about small parts."),
+        "story_ideas": [("🏎️", "a race car"), ("🤖", "a robot"), ("🚀", "a spaceship"), ("🦖", "a dinosaur"),
+                        ("⛵", "a boat"), ("🐶", "a puppy"), ("🏠", "a little house"), ("✈️", "an airplane")],
         "news_feeds": [("Brickset", "https://brickset.com/feed/"), ("The Brothers Brick", "https://www.brothers-brick.com/feed/")],
         "video_feeds": [("LEGO", "https://www.youtube.com/feeds/videos.xml?channel_id=UCP-Ng5SXUEt0VE-TXqRdL6g"),
                         ("Brick Experiment Channel", "https://www.youtube.com/feeds/videos.xml?channel_id=UClsFdM0HzTdF1JYoraQ0aUw"),
