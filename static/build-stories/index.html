@@ -24,6 +24,8 @@
   .pick{background:var(--panel);border-radius:22px;padding:18px 10px 14px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;gap:6px;font-size:1.25rem;transition:transform .12s}
   .pick:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.25)}
   .pick .e{font-size:3.6rem;line-height:1}
+  .pick{position:relative}
+  .pick .new{position:absolute;top:-8px;right:-6px;background:#ffd23c;border-radius:999px;padding:3px 10px;font-size:.85rem;box-shadow:0 3px 0 rgba(0,0,0,.2)}
   .idea{margin-top:22px;background:var(--panel);border-radius:22px;padding:18px;box-shadow:var(--shadow)}
   .idea h2{margin:0 0 10px;font-size:1.4rem}
   .idea-row{display:flex;flex-wrap:wrap;gap:10px}
@@ -267,6 +269,10 @@
       case "leaves": speckle(px, py, "#3f9a35", "#2e7a28", 22, x, y); ctx.fillStyle = "#57b84a"; for (i = 0; i < 6; i++) ctx.fillRect(px + Math.floor(rnd(x, y, i + 9) * 8) * p, py + Math.floor(rnd(x, y, i + 19) * 8) * p, p, p); break;
       case "glass": ctx.fillStyle = "rgba(220,242,255,.45)"; ctx.fillRect(px, py, S, S); ctx.strokeStyle = "#f4fbff"; ctx.lineWidth = 4; ctx.strokeRect(px + 3, py + 3, S - 6, S - 6);
         ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(px + S * .25, py + S * .35); ctx.lineTo(px + S * .4, py + S * .2); ctx.moveTo(px + S * .25, py + S * .6); ctx.lineTo(px + S * .6, py + S * .25); ctx.stroke(); break;
+      case "blue": case "yellow": case "green": case "pink": case "purple": case "black": case "orange": case "gold": case "diamond":
+        var WOOL = { blue: ["#2f5fd0", "#244aa8"], yellow: ["#f2cf2f", "#d4b01c"], green: ["#4caf3a", "#3a8f2c"], pink: ["#f28fb5", "#d9739a"],
+          purple: ["#8a4fd1", "#6d3aad"], black: ["#2a2a2e", "#1b1b1e"], orange: ["#f08a24", "#cf7016"], gold: ["#f7d34a", "#e0b62a"], diamond: ["#62e0e0", "#3cc4c8"] };
+        speckle(px, py, WOOL[t][0], WOOL[t][1], 10, x, y); edge(px, py, t === "gold" || t === "diamond" ? "rgba(255,255,255,.6)" : "rgba(0,0,0,.15)"); break;
       case "white": speckle(px, py, "#f2f2f2", "#dcdcdc", 10, x, y); edge(px, py, "rgba(0,0,0,.12)"); break;
       case "red": speckle(px, py, "#d23a2f", "#b02a22", 10, x, y); edge(px, py, "rgba(0,0,0,.15)"); break;
       case "barn": ctx.fillStyle = "#a6342b"; ctx.fillRect(px, py, S, S); ctx.fillStyle = "#86251e"; for (i = 1; i < 4; i++) ctx.fillRect(px + i * S / 4, py, 3, S); break;
@@ -480,7 +486,7 @@
     if (animate && s.ents) { var base = worldAt(cur, i - 1).ents.length; s.ents.forEach(function (e, j) { entPop[base + j] = -j * 300 - 200; }); }
     var xs = adds.map(function (c) { return c[0]; }).concat((s.ents || []).map(function (e) { return e.x; }));
     if (xs.length) pip.tx = xs.reduce(function (a, b) { return a + b; }, 0) / xs.length;
-    if (cur.id === "bridge") pip.tx = Math.min(pip.tx, 2.5);
+    if (cur.terrain === "river" && pip.tx > 4 && pip.tx < 11.5) pip.tx = 2.5;   // stay on the river bank
     pip.tx = Math.max(0.5, Math.min(W - 1.5, pip.tx));
     [].forEach.call(dotsEl.children, function (d, j) { d.className = "dot" + (j === i ? " on" : j < i ? " done" : ""); });
     backBtn.disabled = i === 0; nextBtn.disabled = i === cur.steps.length - 1;
@@ -603,6 +609,27 @@
       state.walking = t < 6000; drawPip(wx, wy, 1, t >= 6000);
       return;
     }
+    if (f === "party") {                      // any build: confetti and a happy Pip
+      L = 4000; t %= L; drawWorld(world);
+      if (Math.random() < .5) parts.push({ x: Math.random() * W * S, y: -10, vx: (Math.random() - .5) * 2, vy: 2 + Math.random() * 2, life: 2.5,
+        c: ["#ff5a4e", "#ffd23c", "#3fa9f5", "#6fd14f", "#c77dff"][Math.floor(Math.random() * 5)], r: 10 });
+      state.walking = false; drawPip(s.pip || 2, 8 - Math.abs(Math.sin(t / 300)) * .6, 1, true);
+      return;
+    }
+    if (f === "night") {                      // any build: evening, windows glow, chimneys smoke, Pip goes in the door
+      L = 7000; t %= L; drawWorld(world, { night: true });
+      var g2 = .55 + Math.sin(t / 400) * .15;
+      Object.keys(world.m).forEach(function (k) {
+        var xy = k.split(","), x = +xy[0], y = +xy[1], b = world.m[k];
+        if (b === "glass") { ctx.fillStyle = "rgba(255,214,90," + g2 + ")"; ctx.fillRect(x * S + 6, y * S + 6, S - 12, S - 12); }
+        if (b === "brick" && !world.m[key(x, y - 1)] && Math.random() < .04) puff((x + .5) * S, y * S);
+      });
+      if (s.door === undefined) { state.walking = false; drawPip(s.pip || 2, 8, 1, true); return; }
+      if (t < 2600) { state.walking = true; drawPip(lerp(0, s.door, t / 2600), 8, 1); }
+      else if (t < 3200) { state.walking = false; drawPip(s.door, 8, 1 - seg(t, 2600, 3200)); }
+      else state.walking = false;
+      return;
+    }
     if (f === "house") {                      // house: evening, lights on, smoke, Pip goes in
       L = 7000; t %= L; opts.night = true;
       drawWorld(world, opts);
@@ -645,26 +672,60 @@
 
   /* ---------- home screen ---------- */
   var picks = document.getElementById("picks");
-  STORIES.forEach(function (s) {
+  function addPick(s) {
     var b = document.createElement("button"); b.className = "pick";
     b.innerHTML = '<span class="e" aria-hidden="true"></span><span class="l"></span>';
     b.querySelector(".e").textContent = s.emoji; b.querySelector(".l").textContent = s.title;
     b.addEventListener("click", function () { openStory(s); });
+    if (s.isNew) { var n = document.createElement("span"); n.className = "new"; n.textContent = "✨ New!"; b.appendChild(n); }
     picks.appendChild(b);
-  });
+  }
+  STORIES.forEach(addPick);
 
-  /* ---------- send an idea to Dad ---------- */
+  /* ---------- stories made from his own ideas (stories.json, added by Dad's scheduled task) ---------- */
+  function expand(list) {                   // ["R", x1, y1, x2, y2, type] is a rectangle, [x, y, type] is one block
+    var out = [];
+    (list || []).forEach(function (c) { if (c[0] === "R") out = out.concat(R(c[1], c[2], c[3], c[4], c[5])); else out.push(c); });
+    return out;
+  }
+  fetch("stories.json", { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
+    var week = Date.now() - 7 * 864e5;
+    (list || []).forEach(function (s) {
+      try {
+        s.steps.forEach(function (st) { if (st.add) st.add = expand(st.add); });
+        s.isNew = s.added && Date.parse(s.added) > week;
+        STORIES.push(s); addPick(s);
+      } catch (e) { /* skip a broken story */ }
+    });
+  }).catch(function () {});
+
+  /* ---------- send an idea to Dad ----------
+     Dad's address is never on the page: open the page once on the tablet with #dad=<address> and it is saved
+     on that tablet only. Then the button opens Gmail with a new email to Dad, ready to send. */
+  var DAD_KEY = "pip-dad", dad = "";
+  try {
+    var hm = location.hash.match(/^#dad=(.+)$/);
+    if (hm) { localStorage.setItem(DAD_KEY, decodeURIComponent(hm[1])); history.replaceState(null, "", location.pathname); alert("Saved! Ideas will be emailed to " + decodeURIComponent(hm[1])); }
+    dad = localStorage.getItem(DAD_KEY) || "";
+  } catch (e) {}
   var input = document.getElementById("ideaInput");
   document.getElementById("sendIdea").addEventListener("click", function () {
-    var idea = input.value.trim();
+    var idea = input.value.trim().replace(/\s+/g, " ");
     if (!idea) { input.focus(); speak("Type or say your idea first!"); return; }
-    var text = "🧱 Story idea: " + idea + "!\n\nPaste this into Claude to make the story:\n\n" + ideaPrompt(idea);
+    var subject = "Pip story idea: " + idea;
+    var body = "#PipIdea " + idea + "\n\nSent from Build Stories with Pip. Your scheduled task adds it to the page.";
+    if (dad) {                                // opens Gmail (or the tablet's email app) with everything filled in
+      speak("Now tap the send arrow!");
+      location.href = "mailto:" + encodeURIComponent(dad).replace("%40", "@") + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      return;
+    }
+    var text = body + "\n\nTo make it in Claude yourself, paste this:\n\n" + ideaPrompt(idea);
     function fallback() {
       document.getElementById("sentText").textContent = text;
       document.getElementById("sentBox").hidden = false;
       try { navigator.clipboard.writeText(text); } catch (e) {}
     }
-    if (navigator.share) navigator.share({ title: "Story idea", text: text }).then(function () { speak("Sent! Dad will make your story."); }).catch(function (e) { if (e && e.name !== "AbortError") fallback(); });
+    if (navigator.share) navigator.share({ title: subject, text: text }).then(function () { speak("Sent! Your story will show up soon."); }).catch(function (e) { if (e && e.name !== "AbortError") fallback(); });
     else fallback();
   });
 })();
