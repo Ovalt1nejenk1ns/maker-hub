@@ -85,7 +85,8 @@
   "time": "A weekend",
   "needs": "Minecraft Java, a small server with RaspberryJuice (a Raspberry Pi 4 can host it), Python with mcpi",
   "desc": "Use Python to place blocks: a pyramid from a loop, a house from a function, a spiral staircase from a bit of trig. Run the server on the Pi 4 and the code from your laptop.",
-  "url": "https://github.com/stoneskin/python-minecraft"
+  "url": "https://github.com/stoneskin/python-minecraft",
+  "grownup": true
  },
  {
   "title": "Python house examples",
@@ -93,7 +94,8 @@
   "time": "1 evening",
   "needs": "Minecraft Education with MakeCode Python",
   "desc": "Ready-made Python examples that build houses and shapes, so you can read working code first and then change the numbers.",
-  "url": "https://github.com/juedwards/MinecraftEducationPythonExamples"
+  "url": "https://github.com/juedwards/MinecraftEducationPythonExamples",
+  "grownup": true
  },
  {
   "title": "3D print your Minecraft build",
@@ -101,7 +103,8 @@
   "time": "A weekend",
   "needs": "Minecraft Java world save, Mineways, the P1S",
   "desc": "Mineways exports a chunk of your world as a 3D model. Slice it in Bambu Studio and print the castle you built together, so it lives on the shelf as well as in the game.",
-  "url": "https://github.com/erich666/Mineways"
+  "url": "https://github.com/erich666/Mineways",
+  "grownup": true
  },
  {
   "title": "Redstone computer parts",
@@ -109,6 +112,7 @@
   "time": "Several weekends",
   "needs": "Creative mode, lots of patience",
   "desc": "Build an adder, then memory, then a tiny display, out of redstone. A slow, satisfying way to understand what a CPU really does.",
-  "url": "https://minecraft.wiki/w/Tutorial:Redstone_computers"
+  "url": "https://minecraft.wiki/w/Tutorial:Redstone_computers",
+  "grownup": true
  }
 ]

@@ -45,7 +45,8 @@
   "time": "Varies",
   "needs": "A list of your sets",
   "desc": "Rebrickable lists the sets you own and finds alternate models you can build from those same parts, many with free instructions.",
-  "url": "https://rebrickable.com/"
+  "url": "https://rebrickable.com/",
+  "grownup": true
  },
  {
   "title": "Print custom bricks on the P1S",
@@ -53,7 +54,8 @@
   "time": "1 evening",
   "needs": "The P1S, PLA, OpenSCAD or MakerWorld's customizer",
   "desc": "Make the odd piece you're missing, or a giant brick, in any size. Start with the MakerWorld customizer, then try LEGO.scad when you want to set the sizes in code. Expect a few test prints before the fit feels right.",
-  "url": "https://makerworld.com/en/models/479021-ultimate-brick-customizer-on-makerworld"
+  "url": "https://makerworld.com/en/models/479021-ultimate-brick-customizer-on-makerworld",
+  "grownup": true
  },
  {
   "title": "Parametric bricks in OpenSCAD",
@@ -61,7 +63,8 @@
   "time": "1 evening",
   "needs": "OpenSCAD, the P1S",
   "desc": "machineblocks is a library of LEGO-compatible bricks, plates and Technic parts you can size with a few numbers. A good way to learn code-based CAD.",
-  "url": "https://github.com/pks5/machineblocks"
+  "url": "https://github.com/pks5/machineblocks",
+  "grownup": true
  },
  {
   "title": "Which sets can we build? (Python)",
@@ -69,7 +72,8 @@
   "time": "1 evening",
   "needs": "A free Rebrickable API key, Python with requests and pandas",
   "desc": "Pull your parts list from the Rebrickable API into pandas and work out which sets you're closest to completing. Your data skills, pointed at the brick bin.",
-  "url": "https://rebrickable.com/api/"
+  "url": "https://rebrickable.com/api/",
+  "grownup": true
  },
  {
   "title": "Pybricks StarterBot",
@@ -77,7 +81,8 @@
   "time": "A weekend",
   "needs": "A LEGO hub Pybricks supports (SPIKE, Robot Inventor, Technic or City hub), motors",
   "desc": "Put real Python on a LEGO hub and build a small driving robot. Code it from the browser, no install. Check which hub you have before buying anything.",
-  "url": "https://pybricks.com/learn/building-a-robot/"
+  "url": "https://pybricks.com/learn/building-a-robot/",
+  "grownup": true
  },
  {
   "title": "Pybricks projects",
@@ -85,6 +90,7 @@
   "time": "Several weekends",
   "needs": "A Pybricks-compatible hub and motors",
   "desc": "Remote-control cars, line followers and sensor projects, all in Python on LEGO. The bridge between your LEGO and your robotics hobby.",
-  "url": "https://pybricks.com/learn"
+  "url": "https://pybricks.com/learn",
+  "grownup": true
  }
 ]
