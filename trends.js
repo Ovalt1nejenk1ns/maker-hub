@@ -2,313 +2,254 @@
 // This is the ONLY file the scheduled refresh task rewrites.
 // Keep it valid JS: window.TRENDS = { ... };  (JSON-style object, double quotes)
 window.TRENDS = {
-  "updated": "2026-12-16",
-  "updatedLabel": "December 16, 2026",
+  "updated": "2026-12-22",
+  "updatedLabel": "December 22, 2026",
   "tiles": [
     {
-      "icon": "📊",
-      "label": "Power BI Drops Python Visuals",
-      "text": "Python and R visuals stop working in published reports in May 2027",
-      "color": "amber",
-      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#power-bi-is-retiring-python-and-r-visuals"
-    },
-    {
-      "icon": "🗺️",
-      "label": "A Family Game for Your CYD",
-      "text": "ECHO//SEEK puts story quests and radio hide and seek on the Cheap Yellow Display",
+      "icon": "🏡",
+      "label": "Home Assistant Installer",
+      "text": "One app now installs Home Assistant on your Pi 4, no flashing needed",
       "color": "cyan",
-      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#jheinrichk-echo-seek-cyd"
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#home-assistant-installer"
     },
     {
-      "icon": "🐉",
-      "label": "Spyro Returns Apr 2",
-      "text": "The Game Awards also showed The Simpsons: Hit & Run and It Takes Another Two",
-      "color": "purple",
-      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#spyro-simpsons-and-more-at-the-game-awards"
-    },
-    {
-      "icon": "🏷️",
-      "label": "Maker Deals Ending Soon",
-      "text": "Adafruit 15% off to Dec 20; Arduino kits and robots on sale to Dec 30",
+      "icon": "📶",
+      "label": "LTE on a $5 ESP32",
+      "text": "NoModem hit 10,282 stars in 5 days; read it, but don't transmit",
       "color": "green",
-      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#s-deals-on-your-gear"
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#jonathanmuller-nomodem"
+    },
+    {
+      "icon": "🐻‍❄️",
+      "label": "Polars 2.0 Streams by Default",
+      "text": "Bigger-than-RAM data with no code changes, up to 25x faster",
+      "color": "amber",
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#polars-2-0-goes-streaming-by-default"
+    },
+    {
+      "icon": "🛒",
+      "label": "PS Store Holiday Sale",
+      "text": "Up to 75% off to Jan 20; Minecraft for PS5 is $14.99",
+      "color": "purple",
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#ps-store-holiday-sale"
     }
   ],
   "sections": [
     {
-      "title": "🔥 GitHub Trending — December 16, 2026",
+      "title": "🔥 GitHub Trending — December 22, 2026",
       "color": "green",
-      "tag": "cyd projects · esphome · home assistant · 3d printing",
+      "tag": "esp32 radios · home assistant · raspberry pi · robots",
       "type": "cards",
       "items": [
         {
           "kind": "github",
-          "icon": "🗺️",
-          "title": "jheinrichk/ECHO-SEEK-CYD",
-          "desc": "A family adventure game for your exact Cheap Yellow Display (ESP32-2432S028R), written by a parent to play with their daughter: story quests, 39 arcade games and real hide and seek by radio. One board plays solo, two play together. Needs a 16 GB microSD card, plus a speaker for sound. Brand new, so expect few stars.",
+          "icon": "📶",
+          "title": "jonathanmuller/NoModem",
+          "desc": "Turns a plain $5 ESP32-S3 into a 4G LTE phone with no modem chip and no SIM, and it was the top hardware story on Hacker News this week. Great for learning how radios work, but SAFETY/LEGAL: transmitting on phone bands without permission is illegal almost everywhere and can disrupt real phones. Transmit is off by default; the author only supports a shielded lab with a licensed test cell. Read the code, don't key it up.",
           "stats": [
             {
-              "text": "You own this",
+              "text": "⭐ 10,282",
               "hot": true
             },
             {
-              "text": "⭐ 1"
+              "text": "Created Dec 17"
             },
             {
-              "text": "v1.4 · Dec 5"
+              "text": "HN 726 points"
             }
           ],
           "links": [
             {
               "text": "View on GitHub",
-              "url": "https://github.com/jheinrichk/ECHO-SEEK-CYD"
+              "url": "https://github.com/jonathanmuller/NoModem"
+            },
+            {
+              "text": "HN thread",
+              "url": "https://news.ycombinator.com/item?id=50947421"
+            },
+            {
+              "text": "Hackaday write-up",
+              "url": "https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/"
             }
           ]
         },
         {
           "kind": "github",
-          "icon": "🕒",
-          "title": "theleduylamofficialvngpro/CheapYellowDisplay-CYD-Clock",
-          "desc": "A touch clock for the ESP32-2432S028 with weather, themes and remote control from a browser. You can flash the ready-made .bin without the Arduino IDE. Handy to compare with your own CYD weather display.",
+          "icon": "☎️",
+          "title": "ESP-DECT/esp-dect",
+          "desc": "Same trick, different radio: the ESP32-S3's 2.4 GHz radio acts as a DECT base station so a real cordless phone can make calls. A fun deep-dive into what an ESP32 radio can do. Check your local radio rules before transmitting anything.",
           "stats": [
             {
-              "text": "You own this",
-              "hot": true
+              "text": "⭐ 208"
             },
             {
-              "text": "⭐ 1"
+              "text": "Created Dec 20"
             },
             {
-              "text": "Created Dec 2"
+              "text": "HN 157 points"
+            },
+            {
+              "text": "C"
             }
           ],
           "links": [
             {
               "text": "View on GitHub",
-              "url": "https://github.com/theleduylamofficialvngpro/CheapYellowDisplay-CYD-Clock"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "📡",
-          "title": "chrmlinux/RPINOW",
-          "desc": "A Python library that lets a Raspberry Pi talk ESP-NOW straight to ESP32 boards over its built-in Wi-Fi. It supports the CYW43455 chip used on your Pi 4, so a Pi could collect data from ESP32 sensors without a router.",
-          "stats": [
-            {
-              "text": "You own this",
-              "hot": true
+              "url": "https://github.com/ESP-DECT/esp-dect"
             },
             {
-              "text": "⭐ 52"
-            },
-            {
-              "text": "Python"
-            },
-            {
-              "text": "Created Dec 12"
-            }
-          ],
-          "links": [
-            {
-              "text": "View on GitHub",
-              "url": "https://github.com/chrmlinux/RPINOW"
-            },
-            {
-              "text": "CNX Software write-up",
-              "url": "https://www.cnx-software.com/2026/12/16/rpinow-esp-now-raspberry-pi/"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "📸",
-          "title": "boraiks/circuitplan.com",
-          "desc": "Snap a photo of a schematic and get step-by-step breadboard instructions. Still climbing fast, and a real help when you're new to reading circuit diagrams.",
-          "stats": [
-            {
-              "text": "⭐ 314",
-              "hot": true
-            },
-            {
-              "text": "Up from 217 on Dec 11"
-            },
-            {
-              "text": "TypeScript"
-            }
-          ],
-          "links": [
-            {
-              "text": "View on GitHub",
-              "url": "https://github.com/boraiks/circuitplan.com"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🏡",
-          "title": "theNetworkChuck/the-burrow",
-          "desc": "A self-hosted family calendar, chore board and kitchen wall dashboard from NetworkChuck. Runs on a Raspberry Pi or an old tablet, with no subscription or cloud account.",
-          "stats": [
-            {
-              "text": "⭐ 470",
-              "hot": true
-            },
-            {
-              "text": "TypeScript"
-            },
-            {
-              "text": "Created Dec 1"
-            }
-          ],
-          "links": [
-            {
-              "text": "View on GitHub",
-              "url": "https://github.com/theNetworkChuck/the-burrow"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "📍",
-          "title": "hurrell87/family-locator",
-          "desc": "Private family locator for Home Assistant: live map, trips and alerts without a commercial tracking service. Nearly tripled since the last refresh.",
-          "stats": [
-            {
-              "text": "⭐ 214",
-              "hot": true
-            },
-            {
-              "text": "Up from 75 on Dec 11"
-            },
-            {
-              "text": "Python"
-            }
-          ],
-          "links": [
-            {
-              "text": "View on GitHub",
-              "url": "https://github.com/hurrell87/family-locator"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🪟",
-          "title": "flatwhiteflow/flatwhite-ha",
-          "desc": "A glass-style dashboard for Home Assistant. An easy way to make a wall tablet look good without designing cards from scratch.",
-          "stats": [
-            {
-              "text": "⭐ 318"
-            },
-            {
-              "text": "TypeScript"
-            },
-            {
-              "text": "Created Nov 29"
-            }
-          ],
-          "links": [
-            {
-              "text": "View on GitHub",
-              "url": "https://github.com/flatwhiteflow/flatwhite-ha"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🌬️",
-          "title": "tuct/alpstuga-esphome",
-          "desc": "Turns IKEA's ALPSTUGA air quality sensor into an ESPHome device with all its readings over Wi-Fi and an adjustable temperature offset. A good example of adding an ESP32 to a store-bought gadget.",
-          "stats": [
-            {
-              "text": "⭐ 80"
-            },
-            {
-              "text": "C++"
-            },
-            {
-              "text": "Created Dec 12"
-            }
-          ],
-          "links": [
-            {
-              "text": "View on GitHub",
-              "url": "https://github.com/tuct/alpstuga-esphome"
-            },
-            {
-              "text": "Hackaday",
-              "url": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🧰",
-          "title": "aaldrich29/gridfinity-workshop",
-          "desc": "Design Gridfinity bins, baseplates and custom tool bins by describing them to Claude. Pairs well with your P1S and a messy workshop drawer.",
-          "stats": [
-            {
-              "text": "⭐ 52"
-            },
-            {
-              "text": "Python"
-            },
-            {
-              "text": "Created Dec 2"
-            }
-          ],
-          "links": [
-            {
-              "text": "View on GitHub",
-              "url": "https://github.com/aaldrich29/gridfinity-workshop"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🐈",
-          "title": "nijaba/cat-house",
-          "desc": "A printable outdoor cat house written in OpenSCAD. It resizes to fit your cushion and splits itself into pieces that fit the print bed. A great study in designing parts with code.",
-          "stats": [
-            {
-              "text": "⭐ 13"
-            },
-            {
-              "text": "OpenSCAD"
-            }
-          ],
-          "links": [
-            {
-              "text": "View on GitHub",
-              "url": "https://github.com/nijaba/cat-house"
-            },
-            {
-              "text": "Hackaday",
-              "url": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/"
+              "text": "HN thread",
+              "url": "https://news.ycombinator.com/item?id=50972864"
             }
           ]
         },
         {
           "kind": "github",
           "icon": "🔌",
-          "title": "M-Abozaid/airusb",
-          "desc": "Shares a USB printer, scanner or flash drive over Wi-Fi from an ESP32-S3. Still gaining, and a useful ESPHome build for the home network.",
+          "title": "Utzel-Butzel/OpenGate",
+          "desc": "Give old gear a second life with an ESP32-S3: each Gate is firmware for one kind of device, flashed straight from the browser. Example: USB Print Bridge makes a USB-only printer work over Wi-Fi. The site lists wiring and power needs per device, so check them before plugging anything into a board pin.",
           "stats": [
             {
-              "text": "⭐ 217"
+              "text": "⭐ 172"
             },
             {
-              "text": "Up from 165 on Dec 11"
+              "text": "Created Dec 10"
             },
             {
               "text": "C++"
+            },
+            {
+              "text": "Browser flasher"
             }
           ],
           "links": [
             {
               "text": "View on GitHub",
-              "url": "https://github.com/M-Abozaid/airusb"
+              "url": "https://github.com/Utzel-Butzel/OpenGate"
+            },
+            {
+              "text": "Find a Gate",
+              "url": "https://opengate.polyxo.de/gates"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🏠",
+          "title": "mbillow/localthings",
+          "desc": "Control Samsung appliances from Home Assistant over your own network, with no cloud account. Gained 295 stars this week on GitHub's weekly Python trending list, so it's a good one to read if you want to see how a real HA integration is written in Python.",
+          "stats": [
+            {
+              "text": "⭐ 1,990"
+            },
+            {
+              "text": "+295 this week"
+            },
+            {
+              "text": "Python"
+            }
+          ],
+          "links": [
+            {
+              "text": "View on GitHub",
+              "url": "https://github.com/mbillow/localthings"
+            },
+            {
+              "text": "Python trending",
+              "url": "https://github.com/trending/python?since=weekly"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🎨",
+          "title": "M1ck0/halcyon",
+          "desc": "Themes, cards, device panels and a pop-up for Home Assistant dashboards. Brand new and already the fastest-rising HA dashboard repo this week; a quick way to make a wall tablet look finished.",
+          "stats": [
+            {
+              "text": "⭐ 147"
+            },
+            {
+              "text": "Created Dec 16"
+            },
+            {
+              "text": "JavaScript"
+            }
+          ],
+          "links": [
+            {
+              "text": "View on GitHub",
+              "url": "https://github.com/M1ck0/halcyon"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "📱",
+          "title": "NodeNexus/PiPilot",
+          "desc": "An Android console for running a home Raspberry Pi privately over Tailscale, with an AI helper that only proposes changes; nothing runs until you approve it with your fingerprint. Handy for checking on a Pi 4 project from the couch.",
+          "stats": [
+            {
+              "text": "⭐ 44"
+            },
+            {
+              "text": "Created Dec 10"
+            },
+            {
+              "text": "Kotlin"
+            }
+          ],
+          "links": [
+            {
+              "text": "View on GitHub",
+              "url": "https://github.com/NodeNexus/PiPilot"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🖨️",
+          "title": "abdel-darwish-27/bambu-cloud-mcp",
+          "desc": "Lets an AI assistant find a model on MakerWorld, slice it with your Bambu Studio presets, read your AMS trays and send the print, while the printer stays in cloud mode so Bambu Handy keeps working. Fits your interest in building AI agents. So far it's tested on an X1, not a P1S, so treat it as an experiment.",
+          "stats": [
+            {
+              "text": "⭐ 61"
+            },
+            {
+              "text": "Created Dec 12"
+            },
+            {
+              "text": "TypeScript"
+            }
+          ],
+          "links": [
+            {
+              "text": "View on GitHub",
+              "url": "https://github.com/abdel-darwish-27/bambu-cloud-mcp"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🤖",
+          "title": "Line Follower That Learns",
+          "desc": "A classic robot-car project with a twist: instead of hand-tuned PID, the line follower is trained with reinforcement learning, and the Python notebooks show how. A good next step for the PiCar-X once the basic line-follow demo works.",
+          "stats": [
+            {
+              "text": "Hackaday Dec 18"
+            },
+            {
+              "text": "Python notebooks"
+            }
+          ],
+          "links": [
+            {
+              "text": "Code on GitHub",
+              "url": "https://github.com/PeithonKing/Learning_Reinforcement_Learning/tree/main/line_follower_v2"
+            },
+            {
+              "text": "Hackaday write-up",
+              "url": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/"
             }
           ]
         }
@@ -321,36 +262,16 @@ window.TRENDS = {
       "items": [
         {
           "kind": "tool",
-          "icon": "📊",
-          "title": "Power BI Is Retiring Python and R Visuals",
-          "desc": "Microsoft's December update says Python and R visuals stop working in published reports in May 2027, including existing reports. If you use them at work or in coursework, list them now. Also new: a faster Power Query editor (preview) and paginated report authoring in the browser.",
+          "icon": "🏡",
+          "title": "Home Assistant Installer",
+          "desc": "A free, open source app for Windows, macOS and Linux that installs Home Assistant on a Raspberry Pi, mini PC, Proxmox or a VM and walks you to your first login, with no image flashing to figure out. The easiest way yet to turn your Pi 4 into a smart-home hub. Also: if you already run HA, the Dec 11 2026.12.2 release is a critical security update.",
           "stats": [
             {
-              "text": "Ends May 2027",
+              "text": "You own this",
               "hot": true
             },
             {
-              "text": "Announced Dec 15"
-            }
-          ],
-          "links": [
-            {
-              "text": "December feature summary",
-              "url": "https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-december-2026-feature-summary/5452242"
-            }
-          ]
-        },
-        {
-          "kind": "tool",
-          "icon": "💡",
-          "title": "WLED Joins the Open Home Foundation",
-          "desc": "The popular LED-strip software for ESP32 and ESP8266 has a new home alongside Home Assistant, and its creator now works on it full time. A safe pick for a first addressable-LED project. Power long strips from their own 5 V supply with a shared ground, not from the board's pin.",
-          "stats": [
-            {
-              "text": "Dec 15"
-            },
-            {
-              "text": "3.3M+ downloads"
+              "text": "Released Dec 21"
             },
             {
               "text": "Free · open source"
@@ -358,80 +279,118 @@ window.TRENDS = {
           ],
           "links": [
             {
-              "text": "Announcement",
-              "url": "https://www.openhomefoundation.org/blog/securing-a-bright-future-for-wled/"
+              "text": "Read the announcement",
+              "url": "https://www.home-assistant.io/blog/2026/12/21/meet-the-home-assistant-installer/"
+            },
+            {
+              "text": "2026.12.2 security update",
+              "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
             }
           ]
         },
         {
           "kind": "tool",
-          "icon": "🏠",
-          "title": "ESPHome 2026.12",
-          "desc": "Released today. ESP32 builds move to ESP-IDF 6.1.1 and Arduino 4.0.0 by default, compressed wireless updates unpack about 5 times faster, and a device can now store its own config so you can recover a lost file. Read the notes before updating boards that use custom components.",
+          "icon": "🐻‍❄️",
+          "title": "Polars 2.0 Goes Streaming by Default",
+          "desc": "Talk Python 573 with Polars creator Ritchie Vink: every lazy query now runs on the streaming engine, which spills to disk instead of crashing when data is bigger than RAM, with no code changes. He says casual users see about 5x, and large data runs 10 to 25 times faster. Worth learning next to pandas for your BSDA work. Python Bytes 509 adds GeoPolars and a warning that orjson has unpatched security flaws.",
           "stats": [
             {
-              "text": "Released Dec 16",
+              "text": "Talk Python Dec 17",
               "hot": true
             },
             {
-              "text": "Free · open source"
+              "text": "Python Bytes Dec 15"
+            },
+            {
+              "text": "Free podcasts"
             }
           ],
           "links": [
             {
-              "text": "Release notes",
-              "url": "https://community.home-assistant.io/t/esphome-2026-12-0-esp-idf-6-by-default-and-leaner-esp8266-builds-esphome-smart-home-made-simple/1040040"
+              "text": "Talk Python 573",
+              "url": "https://talkpython.fm/episodes/show/573/polars-2.0-and-the-nanook-release"
+            },
+            {
+              "text": "Python Bytes 509",
+              "url": "https://pythonbytes.fm/episodes/show/509/patch-some-things"
             }
           ]
         },
         {
           "kind": "tool",
-          "icon": "🖨️",
-          "title": "Two MakerWorld Prints for This Week",
-          "desc": "Magnetic Tile Track Connector turns magnetic tiles into ball runs and car ramps, a quick win with a kid. The Wrapping Paper Cutter With Tape Holder is the timely one: it uses a small blade, so keep it out of little hands.",
+          "icon": "🪚",
+          "title": "Two Printables for Your Shop",
+          "desc": "A P1S print and a woodworking upgrade in one: an ergonomic sanding block that tensions standard sandpaper, and a 5-slot universal holder for pliers and small tools, both trending on Printables. Pair the holder with a French cleat wall.",
           "stats": [
             {
-              "text": "Print on your P1S",
-              "hot": true
+              "text": "Print on your P1S"
             },
             {
-              "text": "Cutter: 16,739 downloads"
+              "text": "Holder: 6,537 downloads"
             },
             {
-              "text": "Connector: 1,888 downloads"
+              "text": "Sanding block: 1,151 downloads"
             }
           ],
           "links": [
             {
-              "text": "Tile track connector",
-              "url": "https://makerworld.com/en/models/3183752-magnetic-tile-track-connector"
+              "text": "Sanding Block",
+              "url": "https://www.printables.com/model/1953527-sanding-block-ergonomic"
             },
             {
-              "text": "Wrapping paper cutter",
-              "url": "https://makerworld.com/en/models/3406302-wrapping-paper-cutter-with-tape-holder"
+              "text": "Tool Holder",
+              "url": "https://www.printables.com/model/1934415-tool-holder-universal"
             }
           ]
         },
         {
           "kind": "tool",
-          "icon": "🐱",
-          "title": "12 ScratchJr Christmas Projects",
-          "desc": "Short video guides for simple holiday games, starting with a Santa jump game and a snowman catch game. Made for ages 5 to 7 in the free ScratchJr app. The series is from last December, but it's right on time for winter break.",
+          "icon": "🐸",
+          "title": "Kid Prints: Jumping Frog and a Diecast Garage",
+          "desc": "Two quick wins to print with a kid: a tiny frog that jumps more than 2 meters (8,163 downloads since Dec 17), and ARC/PARK 64, a modular parking garage for toy diecast cars on MakerWorld (2,283 likes since Dec 9).",
           "stats": [
             {
-              "text": "Free"
+              "text": "Print on your P1S"
             },
             {
-              "text": "Ages 5 to 7"
+              "text": "Frog: 38 makes"
             },
             {
-              "text": "12 projects"
+              "text": "Garage: 207 prints"
             }
           ],
           "links": [
             {
-              "text": "Open the projects",
-              "url": "https://mrvullo.com/scratchjr/projects/christmas-coding/"
+              "text": "Jumping Frog",
+              "url": "https://www.printables.com/model/1937225-jumping-frog"
+            },
+            {
+              "text": "ARC/PARK 64",
+              "url": "https://makerworld.com/en/models/3777679-arc-park-64-modular-diecast-parking-garage"
+            }
+          ]
+        },
+        {
+          "kind": "tool",
+          "icon": "🧱",
+          "title": "LEGO January 2027 Wave",
+          "desc": "Nearly 180 new sets land January 1, including eight LEGO Minecraft sets and small Creator 3-in-1 builds like Baby Penguins at $14.99 that suit a kid build night.",
+          "stats": [
+            {
+              "text": "Out Jan 1, 2027"
+            },
+            {
+              "text": "About 180 sets"
+            }
+          ],
+          "links": [
+            {
+              "text": "Full overview",
+              "url": "https://stonewars.com/news/lego-new-releases-january-2027-overview/"
+            },
+            {
+              "text": "Creator 3-in-1 sets",
+              "url": "https://www.brickfanatics.com/lego-creator-3-in-1-sets-announced-non-edible-food"
             }
           ]
         }
@@ -444,97 +403,93 @@ window.TRENDS = {
       "items": [
         {
           "kind": "data",
-          "icon": "🎮",
-          "title": "Skiva — A Retro Console Kids Run With Tokens",
-          "desc": "A parent built a Raspberry Pi 5 console where each game is a 3D-printed mini vinyl with an NFC tag inside. Each kid has a character token, a daily time limit and automatic saves. Full of ideas to borrow for your RetroPie build.",
-          "stats": [
-            {
-              "text": "Dec 10"
-            },
-            {
-              "text": "Raspberry Pi 5 · NFC · 3D printed"
-            }
-          ],
-          "links": [
-            {
-              "text": "Build story",
-              "url": "https://simedw.com/2026/12/10/skiva-retro-console/"
-            },
-            {
-              "text": "Hackaday",
-              "url": "https://hackaday.com/2026/12/10/a-kids-console-with-a-friendly-interface/"
-            }
-          ]
-        },
-        {
-          "kind": "data",
-          "icon": "🖨️",
-          "title": "Bambu Forum — P1S Pausing Mid-Print",
-          "desc": "A P1S owner is getting random freezes that leave small blobs. The first things members suggest checking are the SD card (format it, then replace it) and smooth timelapse. Worth remembering if yours does it.",
+          "icon": "🧵",
+          "title": "Bambu Forum — Sale Filament and Z-Banding",
+          "desc": "A new owner chased bad Z-banding and traced it to filament diameter variation, not the printer; others report bargain spools arriving at about 50% humidity. If you stocked up on holiday sale filament, dry it before it goes in the AMS on your P1S.",
           "stats": [
             {
               "text": "You own this",
               "hot": true
             },
             {
-              "text": "12 posts"
+              "text": "40 posts"
             },
             {
-              "text": "115 views"
+              "text": "834 views"
             }
           ],
           "links": [
             {
               "text": "Read the thread",
-              "url": "https://forum.bambulab.com/t/264204"
+              "url": "https://forum.bambulab.com/t/264498"
             }
           ]
         },
         {
           "kind": "data",
           "icon": "🔧",
-          "title": "Arduino Forum — Perf Boards and Relays",
-          "desc": "Two good beginner threads: moving a working breadboard circuit to perf board, and driving a relay. The lesson: a 166 mA relay coil needs a transistor, because an Arduino pin's absolute maximum is 40 mA. Add a flyback diode across the coil too, to absorb the voltage spike when it switches off.",
+          "title": "Arduino Forum — Home Assistant on the UNO Q",
+          "desc": "A smart-building instructor shared Q to HA Installer, which sets up Home Assistant on the 4 GB Arduino UNO Q for a college smart-home course. Interesting if the UNO Q bundles on sale tempt you; your Pi 4 does the same job with the new official installer.",
           "stats": [
             {
-              "text": "444 views · 34 likes"
+              "text": "Dec 18"
             },
             {
-              "text": "Beginner friendly"
+              "text": "190 views · 15 likes"
             }
           ],
           "links": [
             {
-              "text": "Perf board thread",
-              "url": "https://forum.arduino.cc/t/1471152"
-            },
-            {
-              "text": "Relay thread",
-              "url": "https://forum.arduino.cc/t/1471598"
+              "text": "Read the thread",
+              "url": "https://forum.arduino.cc/t/1472085"
             }
           ]
         },
         {
           "kind": "data",
-          "icon": "💾",
-          "title": "Hacker News — Hard Drives Sold Out for 2027",
-          "desc": "Seagate says next year's hard drive output is already committed and prices are still rising. If you plan to build a home server or NAS, price the drives before anything else.",
+          "icon": "🕹️",
+          "title": "Raspberry Pi — Build a Cyberdeck",
+          "desc": "Raspberry Pi's step-by-step guide to designing your own portable computer, with printable designs including a Pi 4 laptop and a Pi 4 camera. The guide powers a Pi 4 and screen from a small USB power bank, a safer first choice than wiring a bare LiPo.",
           "stats": [
             {
-              "text": "294 points"
+              "text": "You own this",
+              "hot": true
             },
             {
-              "text": "216 comments"
+              "text": "Dec 14"
+            },
+            {
+              "text": "Designs in the article's repo"
             }
           ],
           "links": [
             {
-              "text": "Tom's Hardware",
-              "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
+              "text": "Read the guide",
+              "url": "https://www.raspberrypi.com/news/make-a-raspberry-pi-powered-cyberdeck/"
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "icon": "🗿",
+          "title": "Hackaday — Your First Animatronics",
+          "desc": "A talking-head robot built from an Arduino and a few servos, with an animatronic hello world write-up to start from. A fun one to build with a kid. Power the servos from their own 5 V supply, not the Arduino's 5 V pin, and tie the grounds together.",
+          "stats": [
+            {
+              "text": "Hackaday Dec 19"
             },
             {
-              "text": "HN thread",
-              "url": "https://news.ycombinator.com/item?id=50871734"
+              "text": "Arduino · servos"
+            }
+          ],
+          "links": [
+            {
+              "text": "Hackaday write-up",
+              "url": "https://hackaday.com/2026/12/19/your-first-animatronics/"
+            },
+            {
+              "text": "Animatronic hello world",
+              "url": "https://cyber-omelette.com/posts/an-animatronic-hello-world.html"
             }
           ]
         }
@@ -547,83 +502,83 @@ window.TRENDS = {
       "items": [
         {
           "kind": "yt",
-          "icon": "🤖",
-          "title": "How to Build a Local AI Data Analyst",
-          "desc": "Thu Vu builds a data analyst that runs on your own computer with Ollama. It joins your local-AI experiments with your data analytics degree.",
+          "icon": "📻",
+          "title": "Turn an ESP32 into a Radio",
+          "desc": "DroneBot Workshop shows two ways to make an ESP32 a software-defined radio with no extra parts. Listening is fine; leave transmitting alone unless you know the rules for that band.",
           "stats": [
             {
-              "text": "98,953 in 4 days",
+              "text": "173,576 in 1 day",
               "hot": true
             },
             {
-              "text": "Thu Vu"
+              "text": "DroneBot Workshop"
             }
           ],
           "links": [
             {
-              "text": "Watch on YouTube",
-              "url": "https://www.youtube.com/watch?v=LszVq4fnXSA"
+              "text": "Watch",
+              "url": "https://www.youtube.com/watch?v=Qd0PiklbmVM"
             }
           ]
         },
         {
           "kind": "yt",
-          "icon": "🛡️",
-          "title": "The World's Greatest Pi-hole Tutorial 2027",
-          "desc": "Crosstalk Solutions walks through blocking ads for the whole house with a Raspberry Pi. A solid first homelab project for a spare Pi.",
+          "icon": "🔲",
+          "title": "450 Flip-Dot Pixels, 9 Solenoids",
+          "desc": "GRIFFOTRON drives a 50x9 flip-dot display with just 9 solenoids and careful timing, also featured on Hackaday. Solenoids pull real current: drive them through MOSFETs with flyback diodes, never straight from a GPIO pin.",
           "stats": [
             {
-              "text": "133,895 in 4 days"
-            },
-            {
-              "text": "Crosstalk Solutions"
-            }
-          ],
-          "links": [
-            {
-              "text": "Watch on YouTube",
-              "url": "https://www.youtube.com/watch?v=DsZLtGnrcSI"
-            }
-          ]
-        },
-        {
-          "kind": "yt",
-          "icon": "🎁",
-          "title": "3D Printed Gifts for Everyone on Your List",
-          "desc": "M.M's Prop Shop rounds up printable gift ideas, with just enough time left to run a few on the P1S.",
-          "stats": [
-            {
-              "text": "42,535 in 21 hours",
+              "text": "729,863 in 4 days",
               "hot": true
             },
             {
-              "text": "M.M's Prop Shop"
+              "text": "GRIFFOTRON"
             }
           ],
           "links": [
             {
-              "text": "Watch on YouTube",
-              "url": "https://www.youtube.com/watch?v=i8lX-HB17cc"
+              "text": "Watch",
+              "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
             }
           ]
         },
         {
           "kind": "yt",
           "icon": "🪵",
-          "title": "20 Woodworking Tools Under $50",
-          "desc": "731 Woodworks picks inexpensive shop tools for the holidays. Useful for a wish list or a fellow woodworker.",
+          "title": "French Cleat Wall and Shop Furniture",
+          "desc": "Thomas Custom Woodworks rethinks shop furniture: a French cleat wall with 7 holders, a rolling power-tool cart and a portable router table, all built with a table saw and router. Right on target for your planned cleat wall.",
           "stats": [
             {
-              "text": "147,182 in 3 days"
+              "text": "16,990 in 4 days"
             },
             {
-              "text": "731 Woodworks"
+              "text": "Thomas Custom Wood"
             }
           ],
           "links": [
             {
-              "text": "Watch on YouTube",
-              "url": "https://www.youtube.com/watch?v=ZF-pX7Cexrw"
+              "text": "Watch",
+              "url": "https://www.youtube.com/watch?v=GDGNFWrnlws"
+            }
+          ]
+        },
+        {
+          "kind": "yt",
+          "icon": "💻",
+          "title": "V OS: A Desktop for the ESP32-S3",
+          "desc": "Volos Projects builds a windowed desktop operating system for an ESP32-S3 with a touchscreen. Good inspiration for what a small touch display like your CYD can do.",
+          "stats": [
+            {
+              "text": "115,365 in 6 days"
+            },
+            {
+              "text": "Volos Projects"
+            }
+          ],
+          "links": [
+            {
+              "text": "Watch",
+              "url": "https://www.youtube.com/watch?v=w2930lM8KJU"
             }
           ]
         }
@@ -636,25 +591,25 @@ window.TRENDS = {
       "items": [
         {
           "kind": "fire",
-          "icon": "🏁",
-          "title": "Magical Athlete: Second Wind",
-          "desc": "A silly racing game where every racer has a wildly unfair power. Plays on its own or mixes with the original, 2 to 6 players, about 30 minutes, ages 6 and up, so the whole family can join. Both boxes are on BoardGameGeek's hotness list.",
+          "icon": "🔢",
+          "title": "Got Five!",
+          "desc": "A quick logic game from Blue Orange: everyone can see your five number tiles except you, and you race to deduce them. 2 to 4 players, about 15 minutes, ages 8 and up, so it fits right after a round of Flip 7. Now on BoardGameGeek's hotness list.",
           "stats": [
             {
               "text": "BGG hotness",
               "hot": true
             },
             {
-              "text": "$29.99"
+              "text": "MSRP $24.99"
             },
             {
-              "text": "US retail Jan 31, 2027"
+              "text": "Ages 8+"
             }
           ],
           "links": [
             {
-              "text": "Pre-order at CMYK",
-              "url": "https://www.cmyk.games/products/magical-athlete-second-wind"
+              "text": "Game page",
+              "url": "https://dicetower.com/board-game/453526"
             },
             {
               "text": "BGG hotness",
@@ -664,69 +619,50 @@ window.TRENDS = {
         },
         {
           "kind": "fire",
-          "icon": "🦖",
-          "title": "Dino Racer",
-          "desc": "Bet on five goofy dinosaurs across three quick card-driven races. 2 to 6 players, 10 to 20 minutes, ages 8 and up, and Wargamer gave it 10 out of 10. If your group likes Flip 7's press-your-luck laughs, look here. Copies have been hard to find.",
+          "icon": "🐦",
+          "title": "Wingspan Pocket",
+          "desc": "Elizabeth Hargrave's smaller, card-driven Wingspan: each turn you activate one row of birds. 1 to 5 players, 25 to 35 minutes, ages 8 and up. A lighter engine builder that teaches a kid the big game's ideas. Back on BoardGameGeek's hotness list.",
           "stats": [
             {
               "text": "BGG hotness",
               "hot": true
             },
             {
-              "text": "About $20"
+              "text": "$19.99 at Target"
             },
             {
-              "text": "10/10 Wargamer"
+              "text": "1–5 players"
             }
           ],
           "links": [
+            {
+              "text": "Game page",
+              "url": "https://dicetower.com/board-game/473508"
+            },
             {
               "text": "Wargamer review",
-              "url": "https://www.wargamer.com/dino-racer/board-game-review"
-            },
-            {
-              "text": "Meeple Mountain review",
-              "url": "https://www.meeplemountain.com/reviews/dino-racer/"
+              "url": "https://www.wargamer.com/wingspan/pocket-review"
             }
           ]
         },
         {
           "kind": "fire",
-          "icon": "🎲",
-          "title": "Star Wars Rolliverse",
-          "desc": "Ravensburger's new card and dice game: roll five dice up to three times, then claim the cards that match your combination. Ages 7 and up, 2 to 4 players. Think Yahtzee with heroes and villains.",
+          "icon": "🏝️",
+          "title": "Archipels — Now on Board Game Arena",
+          "desc": "Newest game on Board Game Arena: draft up to 3 tiles, block a line so others can't take it, and build an island of sea, sand, huts and tikis over 9 rounds. Free to try online before buying.",
           "stats": [
             {
-              "text": "Retail Q1 2027"
-            },
-            {
-              "text": "Ages 7+"
-            },
-            {
-              "text": "Announced Dec 14"
-            }
-          ],
-          "links": [
-            {
-              "text": "ICv2",
-              "url": "https://icv2.com/articles/news/view/64104/star-wars-rolliverse-incoming"
-            }
-          ]
-        },
-        {
-          "kind": "fire",
-          "icon": "🥸",
-          "title": "Moustache — Now on Board Game Arena",
-          "desc": "A trick-taking card game where your teammates change every round and the rules pile up. Added Dec 14, so you can try it online before buying. A fun change of pace for a Canasta table.",
-          "stats": [
-            {
-              "text": "Added Dec 14"
+              "text": "Newest BGA headline"
             },
             {
               "text": "Play online"
             }
           ],
           "links": [
+            {
+              "text": "Play on BGA",
+              "url": "https://boardgamearena.com/gamepanel?game=archipels"
+            },
             {
               "text": "BGA news",
               "url": "https://en.boardgamearena.com/headlines"
@@ -735,21 +671,28 @@ window.TRENDS = {
         },
         {
           "kind": "fire",
-          "icon": "🏆",
-          "title": "Top 10 Board Games of 2026",
-          "desc": "The Dice Tower's Tom, Mike and Zee count down their favorites of the year alongside viewer picks. A good source for the next game-night purchase.",
+          "icon": "🏁",
+          "title": "Magical Athlete: Second Wind Review",
+          "desc": "The Dice Tower reviews the family racing game where every racer has an unfair power (2 to 6 players, ages 6 and up). US retail is January 31, 2027 at $29.99; still on BoardGameGeek's hotness list.",
           "stats": [
             {
-              "text": "113,328 in 5 days"
+              "text": "55,246 in 5 days"
             },
             {
               "text": "The Dice Tower"
+            },
+            {
+              "text": "US retail Jan 31, 2027"
             }
           ],
           "links": [
             {
-              "text": "Watch on YouTube",
-              "url": "https://www.youtube.com/watch?v=rWl2dGWdHlQ"
+              "text": "Watch the review",
+              "url": "https://www.youtube.com/watch?v=JfwPkUu-JxY"
+            },
+            {
+              "text": "Pre-order at CMYK",
+              "url": "https://www.cmyk.games/products/magical-athlete-second-wind"
             }
           ]
         }
@@ -762,43 +705,90 @@ window.TRENDS = {
       "items": [
         {
           "kind": "fire",
-          "icon": "🐉",
-          "title": "Spyro, Simpsons and More at The Game Awards",
-          "desc": "The PS5 reveals most likely to suit your house: Spyro: A Realm Beyond (Apr 2, 2027), The Simpsons: Hit & Run (Summer 2027) and It Takes Another Two (2028). For after bedtime, God of War Laufey lands May 20, 2027.",
+          "icon": "🛒",
+          "title": "PS Store Holiday Sale",
+          "desc": "Up to 75% off through January 20 (some titles leave sooner). Family pick: Minecraft for PS5 is $14.99 (was $19.99). Also Resident Evil Requiem $39.89 (was $69.99) and Madden NFL 27 $27.99 (was $69.99).",
           "stats": [
             {
-              "text": "32 games for PlayStation",
+              "text": "Ends Jan 20",
               "hot": true
             },
             {
-              "text": "Dec 10"
+              "text": "Minecraft $14.99"
+            },
+            {
+              "text": "RE Requiem $39.89"
             }
           ],
           "links": [
             {
-              "text": "Full list",
-              "url": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/"
+              "text": "Shop the deals",
+              "url": "https://store.playstation.com/en-us/pages/deals"
+            },
+            {
+              "text": "Sale announcement",
+              "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/"
+            }
+          ]
+        },
+        {
+          "kind": "fire",
+          "icon": "🏆",
+          "title": "GTA VI Sweeps PS Blog Game of the Year",
+          "desc": "Reader votes gave Grand Theft Auto VI the Platinum trophy in category after category, with Resident Evil Requiem taking Gold in several. Hades II won Best Independent Game and The Witcher 4 topped most anticipated. A good list for picking what to play next.",
+          "stats": [
+            {
+              "text": "Dec 18"
+            },
+            {
+              "text": "Reader-voted"
+            }
+          ],
+          "links": [
+            {
+              "text": "See all winners",
+              "url": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/"
+            }
+          ]
+        },
+        {
+          "kind": "fire",
+          "icon": "🧊",
+          "title": "Minecraft Ice Hotel Challenge",
+          "desc": "A family-friendly community event in The Deep Freeze drop: place ice and snow blocks and throw ice balls at frostbite mobs. If players hit the goals, everyone gets five Character Creator items. Runs until December 23 at 10 AM PT.",
+          "stats": [
+            {
+              "text": "Ends Dec 23",
+              "hot": true
+            },
+            {
+              "text": "Bedrock and Java"
+            }
+          ],
+          "links": [
+            {
+              "text": "Event details",
+              "url": "https://www.minecraft.net/en-us/article/ice-hotel-community-challenge"
             }
           ]
         },
         {
           "kind": "fire",
           "icon": "🤖",
-          "title": "Astro Bot Joins PS Plus",
-          "desc": "One of the best family platformers on PS5 is in the Game Catalog as of Dec 15, along with LEGO Party!. Included with PlayStation Plus Extra and Premium.",
+          "title": "Mega Man: Dual Override",
+          "desc": "A new Mega Man launches April 23 on PS5 and PS4. Classic side-scrolling action that's easy to share with a kid.",
           "stats": [
             {
-              "text": "Live now",
-              "hot": true
+              "text": "Out Apr 23, 2027"
             },
             {
-              "text": "PS Plus Extra · Premium"
+              "text": "PS5 · PS4"
             }
           ],
           "links": [
             {
-              "text": "December catalog",
-              "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+              "text": "Read the announcement",
+              "url": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/"
             }
           ]
         },
@@ -806,10 +796,11 @@ window.TRENDS = {
           "kind": "fire",
           "icon": "🛹",
           "title": "PS Plus Monthly: Tony Hawk's Pro Skater 3+4",
-          "desc": "Claim it by Jan 4 on any PS Plus plan, along with Dragon Ball Xenoverse 2 and Amnesia: The Bunker (that last one is horror, so not for kids).",
+          "desc": "December's PS Plus monthly games are Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker. Claim them before January 4 to keep them.",
           "stats": [
             {
-              "text": "Claim by Jan 4"
+              "text": "Claim by Jan 4",
+              "hot": true
             },
             {
               "text": "All PS Plus plans"
@@ -817,52 +808,8 @@ window.TRENDS = {
           ],
           "links": [
             {
-              "text": "December games",
+              "text": "See the lineup",
               "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
-            }
-          ]
-        },
-        {
-          "kind": "fire",
-          "icon": "⚾",
-          "title": "PS Store End of Year Discounts",
-          "desc": "MLB The Show 26 is $19.99, down from $49.99, an easy pick for a baseball house. Gran Turismo 7 is $29.39, down from $69.99. The sale covers more than 3,000 items.",
-          "stats": [
-            {
-              "text": "Up to Dec 21",
-              "hot": true
-            },
-            {
-              "text": "MLB The Show 26: 60% off"
-            },
-            {
-              "text": "Gran Turismo 7: 58% off"
-            }
-          ],
-          "links": [
-            {
-              "text": "Shop PS Store deals",
-              "url": "https://store.playstation.com/en-us/pages/deals"
-            }
-          ]
-        },
-        {
-          "kind": "fire",
-          "icon": "🎣",
-          "title": "Cast n Chill",
-          "desc": "A relaxed fishing game with local co-op, so two people can fish side by side on the couch. It can even fish for you while you do something else.",
-          "stats": [
-            {
-              "text": "PS5 Dec 21"
-            },
-            {
-              "text": "Local co-op"
-            }
-          ],
-          "links": [
-            {
-              "text": "PlayStation Blog",
-              "url": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/"
             }
           ]
         }
@@ -875,47 +822,25 @@ window.TRENDS = {
       "items": [
         {
           "kind": "tool",
-          "icon": "🤖",
+          "icon": "🔵",
           "title": "Arduino Holiday Promo",
-          "desc": "Official kits on sale. The Alvik robot is $112, down from $140. The Plug and Make Kit is $61.59, down from $87.99, with snap-in sensors and no soldering, which makes it the friendliest one to build with a kid. The Starter Kit R4 is $61.75, down from $95.",
+          "desc": "Still on until December 30: Starter Kit R4 $61.75 (was $95), Make Your UNO soldering kit $35.10 (was $58.50), Plug and Make Kit (no soldering, good for a kid) $61.59 (was $87.99), and UNO Q Arcade Bundle $85.22 (was $113.63).",
           "stats": [
             {
               "text": "Ends Dec 30",
               "hot": true
             },
             {
-              "text": "20% to 35% off"
+              "text": "Starter Kit R4 35% off"
+            },
+            {
+              "text": "Plug and Make 30% off"
             }
           ],
           "links": [
             {
-              "text": "Arduino US store",
+              "text": "Shop the promo",
               "url": "https://store-usa.arduino.cc/pages/holiday"
-            }
-          ]
-        },
-        {
-          "kind": "tool",
-          "icon": "🎄",
-          "title": "Adafruit Gift Guide Sale",
-          "desc": "Code LittleTree15 takes 15% off in-stock items in Adafruit's 2026 gift guide. Good for sensors, displays and CircuitPython boards.",
-          "stats": [
-            {
-              "text": "Ends Dec 20, 11:59 PM ET",
-              "hot": true
-            },
-            {
-              "text": "15% off"
-            }
-          ],
-          "links": [
-            {
-              "text": "Sale details",
-              "url": "https://blog.adafruit.com/2026/12/09/littletree15"
-            },
-            {
-              "text": "Gift guide",
-              "url": "https://www.adafruit.com/explore/holiday-gift-guide-2026"
             }
           ]
         },
@@ -923,7 +848,7 @@ window.TRENDS = {
           "kind": "tool",
           "icon": "🎲",
           "title": "Asmodee Store: Family Classics 20% Off",
-          "desc": "CATAN Junior is $30.39, down from $37.99. Azul and Carcassonne are each $31.99, down from $39.99. CATAN Junior is the one to start with if you're playing with a younger kid.",
+          "desc": "Family game-night staples marked down on Asmodee's own store: Ticket to Ride $39.99 (was $49.99), Catan $39.99 (was $49.99), Azul $31.99 (was $39.99) and Catan Junior $30.39 (was $37.99). No end date listed, so it could end any time.",
           "stats": [
             {
               "text": "20% off"
@@ -934,7 +859,7 @@ window.TRENDS = {
           ],
           "links": [
             {
-              "text": "Asmodee sale",
+              "text": "Shop the sale",
               "url": "https://store.asmodee.com/collections/on-sale"
             }
           ]
