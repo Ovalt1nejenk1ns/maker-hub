@@ -2,121 +2,146 @@
 // This is the ONLY file the scheduled refresh task rewrites.
 // Keep it valid JS: window.TRENDS = { ... };  (JSON-style object, double quotes)
 window.TRENDS = {
-  "updated": "2026-12-25",
-  "updatedLabel": "December 25, 2026",
+  "updated": "2026-12-29",
+  "updatedLabel": "December 29, 2026",
   "tiles": [
     {
-      "icon": "🍎",
-      "label": "macOS on a Raspberry Pi",
-      "text": "Pectin boots macOS on a Pi 5; Geerling's video hit 499K views in 22 hours",
+      "icon": "📟",
+      "label": "HA Screens for Your CYD",
+      "text": "Tessera turns cheap ESP32 panels, CYD included, into Home Assistant touch screens",
       "color": "cyan",
-      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#cosmo-pectin"
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#maxgramser-homeassistant-espscreen"
     },
     {
-      "icon": "🏷️",
-      "label": "AMS Reads Any Filament",
-      "text": "Write RFID tags so your AMS recognizes third-party spools",
-      "color": "green",
-      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#volksrat71-bambu-ams-tag-ui"
-    },
-    {
-      "icon": "🦆",
-      "label": "DuckDB dux App",
-      "text": "Drag in a data file and query it with SQL or plain English, fully local",
-      "color": "amber",
-      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#duckdb-dux-ask-your-data-files-questions"
-    },
-    {
-      "icon": "🧲",
-      "label": "First STEM Motor Kit",
-      "text": "A printable motor a kid can build: two coils, one transistor, no soldering",
+      "icon": "⛏️",
+      "label": "Minecraft Card Game",
+      "text": "Ravensburger's Minecraft Digging Down: a $14.99 cave crawl for family night",
       "color": "purple",
-      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#hackaday-first-stem-motor-kit-no-soldering"
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#minecraft-digging-down"
+    },
+    {
+      "icon": "⚽",
+      "label": "Foosball Family Build",
+      "text": "Wood, PLA players and an Arduino that lights up every goal, with a cut list",
+      "color": "green",
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#instructables-mini-foosball-table-with-goal-lights"
+    },
+    {
+      "icon": "🧵",
+      "label": "Filament $9.74 a Roll",
+      "text": "Bambu holiday sale: PLA Basic $9.74 in bulk (was $14.99), ends Jan 5",
+      "color": "amber",
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#bambu-lab-holiday-filament-sale"
     }
   ],
   "sections": [
     {
-      "title": "🔥 GitHub Trending — December 25, 2026",
+      "title": "🔥 GitHub Trending — December 29, 2026",
       "color": "green",
-      "tag": "esp32 radios · home assistant · raspberry pi · robots",
+      "tag": "cyd screens · satellite radio · print calibration · robots",
       "type": "cards",
       "items": [
         {
           "kind": "github",
-          "icon": "🍎",
-          "title": "Cosmo/pectin",
-          "sub": "macOS running directly on a Raspberry Pi 5",
-          "desc": "Boots macOS straight on a Pi 5, CM5 or Pi 500+ from its own drive, with GPIO already working. Jeff Geerling's video on it hit 499,514 views in 22 hours. Your Pi 4 isn't supported, so this is one to watch until you get a Pi 5. Very experimental: use a spare drive.",
-          "stats": [
-            {
-              "text": "⭐ 1,930",
-              "hot": true
-            },
-            {
-              "text": "Created Dec 16"
-            },
-            {
-              "text": "C"
-            },
-            {
-              "text": "Pi 5 only"
-            }
-          ],
-          "links": [
-            {
-              "text": "Repo",
-              "url": "https://github.com/Cosmo/pectin"
-            },
-            {
-              "text": "Jeff Geerling video",
-              "url": "https://www.youtube.com/watch?v=0pWoH1fNruA"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🏷️",
-          "title": "VolksRat71/bambu-ams-tag-ui",
-          "sub": "Make your AMS recognize third-party filament",
-          "desc": "You own an AMS: this writes RFID stickers for cheaper third-party spools so the AMS reads their type and color automatically, with a step-by-step guide. Needs a Proxmark3 Easy, MIFARE Classic 1K CUID stickers and an Apple Silicon Mac for now.",
+          "icon": "📟",
+          "title": "MaxGramser/homeassistant_espscreen",
+          "sub": "Tessera — HA touch screens on ESP32 panels",
+          "desc": "Tessera: drag-and-drop touch screens for Home Assistant on cheap ESP32 panels from 2.8 to 10.1 inches, and the CYD is on the supported list. Your desk CYD could become a tap-to-control panel next to its Desk Pup sketch. Hit 261 points on Hacker News on Dec 26; a new release landed today.",
           "stats": [
             {
               "text": "You own this",
               "hot": true
             },
             {
-              "text": "⭐ 41"
+              "text": "⭐ 2,123",
+              "hot": true
             },
             {
-              "text": "Created Dec 22"
+              "text": "HN 261 points"
             },
             {
-              "text": "Python"
+              "text": "Release Dec 29"
             }
           ],
           "links": [
             {
-              "text": "Repo",
-              "url": "https://github.com/VolksRat71/bambu-ams-tag-ui"
+              "text": "GitHub",
+              "url": "https://github.com/MaxGramser/homeassistant_espscreen"
             },
             {
-              "text": "Step-by-step guide",
-              "url": "https://volksrat71.github.io/bambu-ams-tag-ui/"
+              "text": "HN thread",
+              "url": "https://news.ycombinator.com/item?id=51059526"
             }
           ]
         },
         {
           "kind": "github",
-          "icon": "🦀",
-          "title": "visnia-ai/snappy-and-harambot",
-          "sub": "Cute 3D-printed robots: a waving crab and a dancing monkey",
-          "desc": "Printable robots with full bills of materials: Snappy the crab and Harambot, a walking, somersaulting monkey with a Raspberry Pi 3 A+ in its head. A great P1S-plus-Pi build to do with a kid. Harambot drives 19 servos: give them their own 5-6 V supply, never the Pi's 5 V pin, and share ground.",
+          "icon": "⏰",
+          "title": "pcupit/SegmentCrew",
+          "sub": "Pixel-worker clock for the CYD",
+          "desc": "An animated clock made for the Cheap Yellow Display: tiny pixel workers carry seven-segment bars into place every minute. Wi-Fi time sync and Bluetooth setup are built in, so it's a quick flash for the CYD you already own.",
           "stats": [
             {
-              "text": "⭐ 29"
+              "text": "You own this",
+              "hot": true
             },
             {
-              "text": "Created Dec 17"
+              "text": "⭐ 76"
+            },
+            {
+              "text": "Created Dec 27"
+            },
+            {
+              "text": "C++"
+            }
+          ],
+          "links": [
+            {
+              "text": "GitHub",
+              "url": "https://github.com/pcupit/SegmentCrew"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🛰️",
+          "title": "Keven-Crick/esp32-space-observatory",
+          "sub": "Hear satellites with a $6 board",
+          "desc": "Listen to satellites with a $6 ESP32-C6 and a sticker antenna on a window. It's receive-only firmware built on ESP-SDR with decoders for several satellite signals. A cheap, no-soldering radio project, and receive-only means no transmit licence worries.",
+          "stats": [
+            {
+              "text": "⭐ 673",
+              "hot": true
+            },
+            {
+              "text": "Created Dec 25"
+            },
+            {
+              "text": "Python"
+            },
+            {
+              "text": "ESP32-C6"
+            }
+          ],
+          "links": [
+            {
+              "text": "GitHub",
+              "url": "https://github.com/Keven-Crick/esp32-space-observatory"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "📏",
+          "title": "RawMechatronicsOrg/TrueToSize",
+          "sub": "Printer calibration with a scanner",
+          "desc": "Calibrate a 3D printer with an ordinary flatbed scanner: print a test piece, scan it, and get a number to put in your slicer settings. A practical way to make P1S parts fit the first time (for example, lids for game-card boxes).",
+          "stats": [
+            {
+              "text": "⭐ 119"
+            },
+            {
+              "text": "Created Dec 25"
             },
             {
               "text": "Python"
@@ -127,194 +152,67 @@ window.TRENDS = {
           ],
           "links": [
             {
-              "text": "Repo",
-              "url": "https://github.com/visnia-ai/snappy-and-harambot"
+              "text": "GitHub",
+              "url": "https://github.com/RawMechatronicsOrg/TrueToSize"
             }
           ]
         },
         {
           "kind": "github",
-          "icon": "🌦️",
-          "title": "Badwordz/WeatherStation",
-          "sub": "Animated weather station for the Cheap Yellow Display",
-          "desc": "Built for your exact board (ESP32-2432S028R). Flash it from Chrome or Edge with no tools, and it pulls free Open-Meteo data with no API key. A brand-new, unproven repo, but a quick way to compare against your own CYD weather build. Use a data-capable USB cable for browser flashing.",
+          "icon": "🤖",
+          "title": "jon-lange/clank-bot",
+          "sub": "Talking desk robot you build",
+          "desc": "Build your own talking AI desk robot: parts list, 3D-printed body, wiring guide and Rust software. A step up from the PiCar-X if you want a robot that sees and talks. Safety: power servos and motors from their own supply, never straight from a board's 5 V or 3.3 V pin, and share ground.",
           "stats": [
             {
-              "text": "You own this",
-              "hot": true
+              "text": "⭐ 59"
             },
             {
-              "text": "Created Dec 24"
+              "text": "Created Dec 28"
             },
             {
-              "text": "C++"
+              "text": "Rust"
             },
             {
-              "text": "Browser flasher"
+              "text": "3D prints + wiring"
             }
           ],
           "links": [
             {
-              "text": "Repo",
-              "url": "https://github.com/Badwordz/WeatherStation"
-            },
-            {
-              "text": "Web flasher",
-              "url": "https://badwordz.github.io/WeatherStation/"
+              "text": "GitHub",
+              "url": "https://github.com/jon-lange/clank-bot"
             }
           ]
         },
         {
           "kind": "github",
-          "icon": "🎮",
-          "title": "russhughes/s3pad",
-          "sub": "Read an Xbox controller in MicroPython on an ESP32-S3",
-          "desc": "A single-file MicroPython driver that reads an Xbox Wireless Controller over Bluetooth LE. From Russ Hughes, who makes popular MicroPython display drivers. A handy way to drive a robot car or arm from a real gamepad once you're on an ESP32-S3.",
+          "icon": "🧩",
+          "title": "cvcvka5/perfwright-app",
+          "sub": "Plan perfboard circuits before soldering",
+          "desc": "Plan, check and simulate perfboard, stripboard and breadboard layouts before you solder, free and offline in the browser. Great for a near-beginner: catch shorts and wrong pins on screen instead of on the board. Also a top thread on the Arduino forum this week.",
           "stats": [
             {
-              "text": "Created Dec 25"
+              "text": "⭐ 92"
             },
             {
-              "text": "MicroPython"
+              "text": "Created Dec 23"
             },
             {
-              "text": "ESP32-S3"
+              "text": "Runs in browser"
             }
           ],
           "links": [
             {
-              "text": "Repo",
-              "url": "https://github.com/russhughes/s3pad"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🕸️",
-          "title": "lellosant/EspHaCluster",
-          "sub": "Dozens of ESP sensors in Home Assistant on one Wi-Fi slot",
-          "desc": "An ESP-NOW mesh where one leader node bridges every sensor to Home Assistant over MQTT, with encryption, so a pile of ESP32s doesn't swamp your router. Remember ESP boards are 3.3 V logic: level-shift any 5 V sensor outputs.",
-          "stats": [
-            {
-              "text": "⭐ 26"
+              "text": "Try it",
+              "url": "https://cvcvka5.github.io/perfwright-app/"
             },
             {
-              "text": "Created Dec 16"
+              "text": "GitHub",
+              "url": "https://github.com/cvcvka5/perfwright-app"
             },
             {
-              "text": "C++"
-            },
-            {
-              "text": "ESP-NOW + MQTT"
-            }
-          ],
-          "links": [
-            {
-              "text": "Repo",
-              "url": "https://github.com/lellosant/EspHaCluster"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🦾",
-          "title": "lamlilac123/cheap_arm_act",
-          "sub": "Low-cost 4-DOF arm that learns from demonstrations",
-          "desc": "A sub-$15 4-DOF arm with a camera that learns tasks with ACT (Action Chunking with Transformers) on ROS 2. Docs are in Vietnamese, but the wiring diagrams and Python carry over to ideas for your ACEBOTT arm. Power servos from a separate supply, not the board.",
-          "stats": [
-            {
-              "text": "⭐ 24"
-            },
-            {
-              "text": "Created Dec 16"
-            },
-            {
-              "text": "Python"
-            },
-            {
-              "text": "ROS 2"
-            }
-          ],
-          "links": [
-            {
-              "text": "Repo",
-              "url": "https://github.com/lamlilac123/cheap_arm_act"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🖨️",
-          "title": "DWCD-Bingo/ESP32-PrintBridge",
-          "sub": "Give an old USB printer Wi-Fi with an ESP32-S3",
-          "desc": "An ESP32-S3 with native USB turns a USB-only printer into a network printer you can use from a phone, no soldering. Only the HP LaserJet 1020 Plus is fully supported so far, and the docs are in Chinese, but it's a neat USB-host project.",
-          "stats": [
-            {
-              "text": "⭐ 31"
-            },
-            {
-              "text": "Created Dec 20"
-            },
-            {
-              "text": "C"
-            },
-            {
-              "text": "ESP32-S3 N16R8"
-            }
-          ],
-          "links": [
-            {
-              "text": "Repo",
-              "url": "https://github.com/DWCD-Bingo/ESP32-PrintBridge"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "📶",
-          "title": "jonathanmuller/NoModem",
-          "sub": "LTE on a $5 ESP32, still climbing",
-          "desc": "Still the hottest ESP32 repo: it's up about 1,200 stars since Tuesday. Fun to read for how radios work, but don't transmit: using cellular bands without a license is illegal.",
-          "stats": [
-            {
-              "text": "⭐ 11,517",
-              "hot": true
-            },
-            {
-              "text": "+1,235 since Dec 22"
-            },
-            {
-              "text": "C"
-            }
-          ],
-          "links": [
-            {
-              "text": "Repo",
-              "url": "https://github.com/jonathanmuller/NoModem"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🏠",
-          "title": "thomasgregg/native-more-info-card",
-          "sub": "Home Assistant's own controls right on your dashboard",
-          "desc": "Puts Home Assistant's native More Info controls straight onto a dashboard card, and you pick which controls show. Saves a tap for the devices you use every day.",
-          "stats": [
-            {
-              "text": "⭐ 64"
-            },
-            {
-              "text": "Created Dec 19"
-            },
-            {
-              "text": "TypeScript"
-            }
-          ],
-          "links": [
-            {
-              "text": "Repo",
-              "url": "https://github.com/thomasgregg/native-more-info-card"
+              "text": "Arduino forum",
+              "url": "https://forum.arduino.cc/t/1472951"
             }
           ]
         }
@@ -327,107 +225,124 @@ window.TRENDS = {
       "items": [
         {
           "kind": "tool",
-          "icon": "🦆",
-          "title": "DuckDB dux: Ask Your Data Files Questions",
-          "sub": "New free desktop app for exploring local data",
-          "desc": "Drag in a CSV or Parquet file and query it with a fast SQL editor, or ask questions in plain English using a local AI, so your data stays on your laptop. Great SQL practice for your data degree. Covered on Python Bytes #510, which also discusses the 2026 Python Developers Survey and uv 0.14.",
+          "icon": "📘",
+          "title": "Learning MicroPython: Free Pico Textbook",
+          "desc": "A free interactive Raspberry Pi Pico textbook with labs and quizzes, written for students 10 to 18, so it suits a Python learner starting on hardware. Same newsletter: CircuitPython 11.0.1 fixes a boot loop on ESP32 boards with parallel displays, and MicroPython 1.30 is one issue away from release.",
           "stats": [
             {
-              "text": "Python Bytes Dec 22",
+              "text": "Adafruit newsletter Dec 28",
               "hot": true
             },
             {
-              "text": "Preview"
+              "text": "Free"
             },
             {
-              "text": "macOS · Windows"
-            },
-            {
-              "text": "Open source"
+              "text": "CircuitPython 11.0.1"
             }
           ],
           "links": [
             {
-              "text": "DuckDB announcement",
-              "url": "https://duckdb.org/2026/12/16/dux-preview.html"
+              "text": "Textbook",
+              "url": "https://dmccreary.github.io/learning-micropython/"
             },
             {
-              "text": "Python Bytes #510",
-              "url": "https://pythonbytes.fm/episodes/show/510/glazing-dux"
+              "text": "Newsletter",
+              "url": "https://www.adafruitdaily.com/2026/12/28/the-python-on-microcontrollers-newsletter-micropython-v1-30-circuitpython-11-0-1-projects-and-more/"
             }
           ]
         },
         {
           "kind": "tool",
-          "icon": "⚡",
-          "title": "uv 0.14 Shares One Cache Copy per Wheel",
-          "sub": "Astral's Python package manager",
-          "desc": "uv now stores each wheel once based on its contents, which can cut disk use a lot when you have many projects and virtual environments. The release notes say most people can upgrade without changing anything.",
+          "icon": "🃏",
+          "title": "MakerWorld: UNO and Skip-Bo Card Boxes",
+          "desc": "Two game-night prints for decks you own: an UNO box with a card elevator that pushes the deck up, and a Skip-Bo box that holds the cards in three stacks plus the rules sheet. Both are free to print on your P1S.",
           "stats": [
             {
-              "text": "Released Dec 17"
-            },
-            {
-              "text": "Free · open source"
-            }
-          ],
-          "links": [
-            {
-              "text": "Release notes",
-              "url": "https://github.com/astral-sh/uv/releases/tag/0.14.0"
-            }
-          ]
-        },
-        {
-          "kind": "tool",
-          "icon": "🛩️",
-          "title": "MakerWorld Picks: 6 g Glider and a DualSense Stand",
-          "sub": "Popular prints for your P1S",
-          "desc": "Two popular prints: the NyxFalcon glider weighs just 6 g and is a fun print-and-fly with a kid, and a PS5 DualSense stand for your controller. Both are on today's MakerWorld front page.",
-          "stats": [
-            {
-              "text": "Print on your P1S",
+              "text": "You own this",
               "hot": true
             },
             {
-              "text": "Glider: 21,051 prints"
+              "text": "Skip-Bo box: 1,191 prints"
             },
             {
-              "text": "Stand: 14,183 prints"
+              "text": "UNO elevator: 136 prints"
             }
           ],
           "links": [
             {
-              "text": "NyxFalcon glider",
-              "url": "https://makerworld.com/en/models/3026590-nyxfalcon-just-6g-high-speed-canard-glider"
+              "text": "UNO box",
+              "url": "https://makerworld.com/en/models/3795868-uno-card-box-with-card-elevator"
             },
             {
-              "text": "DualSense stand",
-              "url": "https://makerworld.com/en/models/3583443-gta-6-gta-vi-ps5-dualsense-controller-stand"
+              "text": "Skip-Bo box",
+              "url": "https://makerworld.com/en/models/1652749-skipbo-large-box"
             }
           ]
         },
         {
           "kind": "tool",
-          "icon": "🧱",
-          "title": "LEGO January 2027 Wave",
-          "desc": "Nearly 180 new sets land January 1, including eight LEGO Minecraft sets and small Creator 3-in-1 builds like Baby Penguins at $14.99 that suit a kid build night.",
+          "icon": "📊",
+          "title": "Power BI December 2026: Rounded Bars and TMDL on the Web",
+          "desc": "Rounded and snipped corners are now generally available on bar, column, waterfall and ribbon visuals, TMDL view works in the browser, and the new Power Query editor opens faster. Handy for making coursework dashboards look modern without workarounds.",
           "stats": [
             {
-              "text": "Out Jan 1, 2027"
+              "text": "Released Dec 15"
             },
             {
-              "text": "About 180 sets"
+              "text": "Rounded corners GA"
+            },
+            {
+              "text": "TMDL view on web"
             }
           ],
           "links": [
             {
-              "text": "Full overview",
-              "url": "https://stonewars.com/news/lego-new-releases-january-2027-overview/"
+              "text": "Feature summary",
+              "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242"
+            }
+          ]
+        },
+        {
+          "kind": "tool",
+          "icon": "🎙️",
+          "title": "Talk Python #574: AI Agents vs. Black Hole Jets",
+          "desc": "An astrophysics team trained neural networks on slow simulations, then wrapped them in a Python multi-agent system you can ask in plain English; a fit that once took ages now runs in under a minute. Worth it for the data-science angle: surrogate models are a trick you can reuse in your own analysis projects.",
+          "stats": [
+            {
+              "text": "Talk Python Dec 22"
             },
             {
-              "text": "Creator 3-in-1 sets",
-              "url": "https://www.brickfanatics.com/lego-creator-3-in-1-sets-announced-non-edible-food"
+              "text": "63 min"
+            }
+          ],
+          "links": [
+            {
+              "text": "Episode",
+              "url": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets"
+            }
+          ]
+        },
+        {
+          "kind": "tool",
+          "icon": "🪧",
+          "title": "Hackster: iDryer PIXEL Printer Status Sign",
+          "desc": "Reflash a cheap ESP32-S3 LED-sign controller into a wall sign that shows print progress, time left and faults from across the room. It reads Klipper, FlashForge and PrusaLink today, not Bambu, but it also shows values from any JSON URL or your own script, so a P1S bridge is a fun Python add-on. It runs on a 5 V supply: size it for the LED panel's current, not the board's.",
+          "stats": [
+            {
+              "text": "Hackster Dec 28",
+              "hot": true
+            },
+            {
+              "text": "Intermediate"
+            },
+            {
+              "text": "ESP32-S3"
+            }
+          ],
+          "links": [
+            {
+              "text": "Project",
+              "url": "https://www.hackster.io/pavluchenkor/idryer-pixel-a-3d-printer-status-sign-on-esp32-s3-650e78"
             }
           ]
         }
@@ -440,108 +355,98 @@ window.TRENDS = {
       "items": [
         {
           "kind": "data",
-          "icon": "⏱️",
-          "title": "Arduino Forum — $15 Round-Screen Weather Station",
-          "sub": "A beginner's first ESP32-S3 build",
-          "desc": "A newcomer built a weather station from a $9 round 360x360 LCD and a $6 ESP32-S3, showing time, temperature, humidity, wind and UV that change color based on Open-Meteo data. Lots of layout feedback in the thread, and a good reference for your CYD desk display.",
+          "icon": "⚽",
+          "title": "Instructables: Mini Foosball Table With Goal Lights",
+          "desc": "A family build that mixes all three hobbies: a wooden table from a short cut list (20 x 12 in. field, 1/2 in. walls, 5/8 in. rods), 3D-printed players in PLA, and an Arduino with ultrasonic sensors that lights an LED for 5 seconds on every goal. Written up in 10 steps with photos.",
           "stats": [
             {
-              "text": "Dec 22"
+              "text": "Featured Dec 13"
             },
             {
-              "text": "31 posts"
+              "text": "10 steps"
             },
             {
-              "text": "286 views · 20 likes"
+              "text": "Wood + PLA + Arduino"
+            }
+          ],
+          "links": [
+            {
+              "text": "Build guide",
+              "url": "https://www.instructables.com/Custom-Built-Foosball-Table/"
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "icon": "🌱",
+          "title": "Arduino Forum: First Project Is a Smart Greenhouse",
+          "desc": "A first-timer's UNO R4 WiFi greenhouse controls humidity, grow lights and a fan, and got 22 replies of feedback this week. Good model for a staged first build. If any of those loads run on wall power, use a properly rated relay module in an enclosed box and never touch the mains side while it's plugged in.",
+          "stats": [
+            {
+              "text": "Dec 28"
+            },
+            {
+              "text": "22 posts"
+            },
+            {
+              "text": "223 views · 12 likes"
             }
           ],
           "links": [
             {
               "text": "Thread",
-              "url": "https://forum.arduino.cc/t/1472458"
+              "url": "https://forum.arduino.cc/t/1473255"
             }
           ]
         },
         {
           "kind": "data",
-          "icon": "🧲",
-          "title": "Hackaday — First STEM Motor Kit, No Soldering",
-          "sub": "A 3D-printed pulse motor a kid can build",
-          "desc": "Polykit's motor uses two copper coils, one transistor, a breadboard, a 9 V battery and a bit of LEGO, with instructions written for total beginners. Print the parts on your P1S and build it with your kid. The coils can get warm if left running, so unplug the battery when you're done.",
+          "icon": "🔐",
+          "title": "Hacker News: Proxmox Console Flaw Gives Root",
+          "desc": "A bug in spiceterm lets a user with console access to one container run commands as root on the Proxmox host (rated 9.9). Proxmox VE 9 is fixed in spiceterm 3.4.3 from Dec 22; as of Dec 24 no fix was listed for VE 8 or 7. If your homelab runs Proxmox, update now.",
           "stats": [
             {
-              "text": "Hackaday Dec 24",
+              "text": "HN 223 points",
               "hot": true
             },
             {
-              "text": "No soldering"
+              "text": "106 comments"
             },
             {
-              "text": "9 V battery"
+              "text": "Fix: spiceterm 3.4.3"
             }
           ],
           "links": [
             {
-              "text": "Build page",
-              "url": "https://polykit.rocks/3d-printed-magnet-pulse-motor-one-transistor/"
-            },
-            {
-              "text": "Hackaday write-up",
-              "url": "https://hackaday.com/2026/12/24/first-stem-project-two-coils-one-transistor-no-soldering/"
-            }
-          ]
-        },
-        {
-          "kind": "data",
-          "icon": "🧵",
-          "title": "Bambu Forum — Are Spools Getting Lighter?",
-          "sub": "Plus MakerWorld's new real-photo rule",
-          "desc": "A popular thread says Bambu 1 kg spools seem to hold less filament than a year ago. Worth weighing your next spool. Another big thread asks why MakerWorld still shows renders now that real printed photos have been required since Dec 20.",
-          "stats": [
-            {
-              "text": "You own this",
-              "hot": true
-            },
-            {
-              "text": "Spools: 21 likes"
-            },
-            {
-              "text": "Photo rule: 74 posts"
-            }
-          ],
-          "links": [
-            {
-              "text": "Spool thread",
-              "url": "https://forum.bambulab.com/t/264960"
-            },
-            {
-              "text": "Cover image thread",
-              "url": "https://forum.bambulab.com/t/264979"
-            }
-          ]
-        },
-        {
-          "kind": "data",
-          "icon": "🔒",
-          "title": "Hacker News — SmartThings API Goes Paid",
-          "sub": "Another reason for local-first smart home",
-          "desc": "Samsung ended free and legacy SmartThings API access after Dec 15, which changes how its Home Assistant integration works. A good argument for picking Zigbee, Thread and ESPHome devices that Home Assistant controls locally.",
-          "stats": [
-            {
-              "text": "HN 284 points"
-            },
-            {
-              "text": "22 comments"
-            }
-          ],
-          "links": [
-            {
-              "text": "SmartThings notice",
-              "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942"
+              "text": "Write-up",
+              "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
             },
             {
               "text": "HN thread",
-              "url": "https://news.ycombinator.com/item?id=51034783"
+              "url": "https://news.ycombinator.com/item?id=51063954"
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "icon": "🍓",
+          "title": "Raspberry Pi: One Project Before New Year",
+          "desc": "Raspberry Pi's welcome guide for new owners ends with a challenge: get one project working before New Year's Day, and a blinking LED counts. A perfect short build to do with a kid on your Pi 4, for example blinking an LED from Scratch's GPIO blocks. Pi pins are 3.3 V: always put a resistor (220-330 ohm) in series with the LED.",
+          "stats": [
+            {
+              "text": "Dec 25"
+            },
+            {
+              "text": "Ends Jan 1"
+            },
+            {
+              "text": "Kid-friendly"
+            }
+          ],
+          "links": [
+            {
+              "text": "Raspberry Pi blog",
+              "url": "https://www.raspberrypi.com/news/unwrapped-a-raspberry-pi-heres-what-to-do-in-your-first-hour-week-and-beyond/"
             }
           ]
         }
@@ -554,86 +459,87 @@ window.TRENDS = {
       "items": [
         {
           "kind": "yt",
-          "icon": "🍎",
-          "title": "The Hackintosh Is Back, on a Raspberry Pi",
-          "sub": "Jeff Geerling",
-          "desc": "Jeff tests Pectin, which runs macOS directly on a Pi 5: what works, what doesn't, and how fast it is. The biggest maker video of the week.",
+          "icon": "👀",
+          "title": "A Tiny ESP32-S3 Board That Sees, Hears and Feels",
+          "desc": "A tour of a small ESP32-S3 board with a camera, microphone and sensors on one module: a neat brain for a robot build like the PiCar-X or the ACEBOTT arm.",
           "stats": [
             {
-              "text": "499,514 in 22 hr",
+              "text": "134,057 in 5 days",
               "hot": true
             },
             {
-              "text": "Jeff Geerling"
+              "text": "Protonverse Labs"
             }
           ],
           "links": [
             {
               "text": "Watch",
-              "url": "https://www.youtube.com/watch?v=0pWoH1fNruA"
+              "url": "https://www.youtube.com/watch?v=yde5ziU76oI"
             }
           ]
         },
         {
           "kind": "yt",
-          "icon": "🚁",
-          "title": "Building an ESP32 Drone From Scratch",
-          "sub": "Spencer Baum",
-          "desc": "Explains the transistors, MOSFETs and circuit design behind a scratch-built ESP32 drone, a good step toward robotics. Motors pull big current, so use MOSFETs, never drive them from GPIO, and handle LiPo packs carefully.",
+          "icon": "💻",
+          "title": "I Built a Tiny E-Ink Laptop With ESP32",
+          "desc": "A pocket e-ink laptop built around an ESP32. Good inspiration for what a low-power display project can turn into.",
           "stats": [
             {
-              "text": "41,936 in 5 days"
+              "text": "112,314 in 4 days"
             },
             {
-              "text": "Spencer Baum"
+              "text": "HVT Lab"
             }
           ],
           "links": [
             {
               "text": "Watch",
-              "url": "https://www.youtube.com/watch?v=_pl5OMtOFrI"
+              "url": "https://www.youtube.com/watch?v=6n1MkKi2LR0"
             }
           ]
         },
         {
           "kind": "yt",
-          "icon": "📻",
-          "title": "Turn an ESP32 into a Radio",
-          "sub": "DroneBot Workshop",
-          "desc": "Software-defined radio on an ESP32, explained in DroneBot's beginner-friendly style. Its views almost doubled since Tuesday. Listening is fine; don't transmit without a license.",
+          "icon": "🖨️",
+          "title": "The Truth About Every Bambu Lab Printer",
+          "desc": "A rundown of the whole Bambu Lab lineup and where each model fits. Useful for seeing how your P1S stacks up against the newer machines.",
           "stats": [
             {
-              "text": "303,823 in 4 days"
+              "text": "You own this",
+              "hot": true
             },
             {
-              "text": "DroneBot Workshop"
+              "text": "82,880 in 6 days"
+            },
+            {
+              "text": "Williams Workshop"
             }
           ],
           "links": [
             {
               "text": "Watch",
-              "url": "https://www.youtube.com/watch?v=Qd0PiklbmVM"
+              "url": "https://www.youtube.com/watch?v=1Vf2gy0U9T4"
             }
           ]
         },
         {
           "kind": "yt",
-          "icon": "🪵",
-          "title": "French Cleat Wall: Tool Holders From Scrap Wood",
-          "sub": "Maker Hub YYC",
-          "desc": "A tour of simple French cleat tool holders made from scrap wood with ordinary shop tools. Good ideas to copy for the cleat wall you want to build with your table saw and miter saw. Small channel, so modest views.",
+          "icon": "🏠",
+          "title": "Build a Smart Home, They Said",
+          "desc": "A funny, honest look at what actually goes wrong when you automate a house: worth a watch before your next Home Assistant weekend.",
           "stats": [
             {
-              "text": "1,081 in 4 days"
+              "text": "382,868 in 5 days",
+              "hot": true
             },
             {
-              "text": "Woodworking build"
+              "text": "mryeester"
             }
           ],
           "links": [
             {
               "text": "Watch",
-              "url": "https://www.youtube.com/watch?v=Dfh73wU3RAI"
+              "url": "https://www.youtube.com/watch?v=JSZYynQrKr8"
             }
           ]
         }
@@ -646,26 +552,48 @@ window.TRENDS = {
       "items": [
         {
           "kind": "fire",
-          "icon": "🪟",
-          "title": "Azul: Stained Glass of Sintra — Now on Board Game Arena",
-          "sub": "Michael Kiesling's Azul sequel",
-          "desc": "Board Game Arena's holiday release. Draft colored glass and fill palace windows, with a glazier who only moves right. It has a tutorial and is free to play online, so you can try it before buying.",
+          "icon": "⛏️",
+          "title": "Minecraft Digging Down",
+          "desc": "A new small-box Minecraft card game from Ravensburger: explore a cave for diamonds and beat the Endermen before your torches run out, deciding each round whether to stay put or dig deeper. Cheap and short, a natural fit for family game night with a young Minecraft fan.",
           "stats": [
             {
-              "text": "Newest BGA headline",
+              "text": "$14.99",
               "hot": true
+            },
+            {
+              "text": "Early 2027"
+            },
+            {
+              "text": "Ravensburger"
+            }
+          ],
+          "links": [
+            {
+              "text": "ICv2",
+              "url": "https://icv2.com/articles/news/view/64172/ravensburger-release-minecraft-game"
+            }
+          ]
+        },
+        {
+          "kind": "fire",
+          "icon": "🧘",
+          "title": "Serenity — Now on Board Game Arena",
+          "desc": "The newest game on Board Game Arena: tidy 32 scattered tokens into family columns by swapping one token each turn. Simple rules, plays solo or together, and free to try in the browser.",
+          "stats": [
+            {
+              "text": "Newest BGA headline"
             },
             {
               "text": "Play online"
             },
             {
-              "text": "Tutorial included"
+              "text": "Solo or group"
             }
           ],
           "links": [
             {
               "text": "Play on BGA",
-              "url": "https://boardgamearena.com/gamepanel?game=azulstainedglassofsintra"
+              "url": "https://boardgamearena.com/gamepanel?game=serenity"
             },
             {
               "text": "BGA news",
@@ -675,59 +603,12 @@ window.TRENDS = {
         },
         {
           "kind": "fire",
-          "icon": "🕵️",
-          "title": "Scotland Yard Duel",
-          "sub": "Ravensburger, coming in 2027",
-          "desc": "A 2-player card version of the classic: the detective flips cards on a 5x5 grid to find Mister X while Mister X keeps swapping them. Quick and family-friendly.",
+          "icon": "🏆",
+          "title": "Dice Tower: Top 10 Games From 2026 on Board Game Arena",
+          "desc": "The Dice Tower ranks the best 2026 games you can play free online on Board Game Arena. A quick way to try a game before buying it for family night.",
           "stats": [
             {
-              "text": "$19.99"
-            },
-            {
-              "text": "2 players · Ages 8+"
-            },
-            {
-              "text": "10-20 min"
-            }
-          ],
-          "links": [
-            {
-              "text": "ICv2 announcement",
-              "url": "https://icv2.com/articles/news/view/64160/ravensburger-reimagines-classic-scotland-yard-board-game"
-            }
-          ]
-        },
-        {
-          "kind": "fire",
-          "icon": "🃏",
-          "title": "Flip 7 Is Still on the BGG Hotness",
-          "sub": "Your family's favorite keeps trending",
-          "desc": "You own Flip 7, and it's still on BoardGameGeek's hotness list this week next to Wingspan Pocket and Got Five!. Still one of the most-watched games on the site, so it remains a safe pick to bring to any game night.",
-          "stats": [
-            {
-              "text": "You own this",
-              "hot": true
-            },
-            {
-              "text": "BGG hotness Dec 25"
-            }
-          ],
-          "links": [
-            {
-              "text": "BGG hotness",
-              "url": "https://boardgamegeek.com/hotness"
-            }
-          ]
-        },
-        {
-          "kind": "fire",
-          "icon": "🎬",
-          "title": "Dice Tower: Top 10 Games of 2025, Revisited",
-          "sub": "Year-end picks a year later",
-          "desc": "The Dice Tower crew looks at which of last year's top games still hit the table, a useful filter before buying something for family game night.",
-          "stats": [
-            {
-              "text": "40,622 in 4 days"
+              "text": "25K views in 8 days"
             },
             {
               "text": "The Dice Tower"
@@ -736,7 +617,7 @@ window.TRENDS = {
           "links": [
             {
               "text": "Watch",
-              "url": "https://www.youtube.com/watch?v=KGiXCAwDYi8"
+              "url": "https://www.youtube.com/watch?v=6Ih9JOnwZGU"
             }
           ]
         }
@@ -750,71 +631,48 @@ window.TRENDS = {
         {
           "kind": "fire",
           "icon": "🛒",
-          "title": "PS Store Holiday Sale",
-          "sub": "Runs to Jan 20",
-          "desc": "The big holiday sale is on. Highlights include Resident Evil Requiem for $39.89 (43% off) and BeamNG.drive for $19.99. Some titles leave the sale early.",
+          "title": "PS Store Holiday Sale: Push Square's Picks",
+          "desc": "The sale runs through Jan 20, but many discounts end Jan 9. Push Square's picks of 7/10-and-up games include 007 First Light at $34.99 (50% off), Battlefield 6 at $17.49 (75% off) and Ball X Pit at $7.49.",
           "stats": [
             {
-              "text": "Ends Jan 20",
+              "text": "Picks end Jan 9",
               "hot": true
             },
             {
-              "text": "RE Requiem $39.89"
+              "text": "Sale ends Jan 20"
             },
             {
-              "text": "BeamNG $19.99"
+              "text": "Up to 75% off"
             }
           ],
           "links": [
             {
-              "text": "Deals page",
+              "text": "Push Square picks",
+              "url": "https://www.pushsquare.com/features/60plus-ps5-games-to-buy-in-ps-stores-massive-january-sale-north-americaeurope"
+            },
+            {
+              "text": "PS Store deals",
               "url": "https://store.playstation.com/en-us/pages/deals"
-            },
-            {
-              "text": "PS Blog",
-              "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/"
             }
           ]
         },
         {
           "kind": "fire",
-          "icon": "🧟",
-          "title": "Resident Evil Requiem: Echoes of Spencer DLC",
-          "sub": "Story DLC starring Canine",
-          "desc": "Pre-orders opened Dec 22 for the story DLC and the Anniversary Edition, both launching March 19, 2027. Pairs well with the sale price on the base game.",
+          "icon": "🔏",
+          "title": "PS5 Privacy Policy Now Allows AI Training",
+          "desc": "Sony's updated global privacy policy, sent to players Dec 26, says personal information can be used to train AI and machine-learning models. Worth knowing as a data-governance person: it doesn't say which data.",
           "stats": [
             {
-              "text": "Out Mar 19, 2027"
+              "text": "Dec 28"
             },
             {
-              "text": "Pre-orders live"
+              "text": "Push Square"
             }
           ],
           "links": [
             {
-              "text": "PS Blog",
-              "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/"
-            }
-          ]
-        },
-        {
-          "kind": "fire",
-          "icon": "🧩",
-          "title": "S.T.A.L.K.E.R. 2 Gets Mods on PS5",
-          "sub": "Official in-game Mod Browser",
-          "desc": "Official mod support arrived on PS5 Dec 21, with a Mod Browser built into the game. Mods are still rare on console, so this is worth watching.",
-          "stats": [
-            {
-              "text": "Dec 21"
-            },
-            {
-              "text": "Free update"
-            }
-          ],
-          "links": [
-            {
-              "text": "PS Blog",
-              "url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/"
+              "text": "Push Square",
+              "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training"
             }
           ]
         },
@@ -822,8 +680,7 @@ window.TRENDS = {
           "kind": "fire",
           "icon": "🛹",
           "title": "PS Plus Monthly: Tony Hawk's Pro Skater 3+4",
-          "sub": "Last call for December's games",
-          "desc": "Claim December's monthly games, including Tony Hawk's Pro Skater 3+4, before January's lineup replaces them.",
+          "desc": "December's PS Plus monthly games (Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker) leave the catalog soon. Claim them before Jan 4 to keep them in your library.",
           "stats": [
             {
               "text": "Claim by Jan 4",
@@ -835,7 +692,7 @@ window.TRENDS = {
           ],
           "links": [
             {
-              "text": "PS Blog",
+              "text": "PlayStation Blog",
               "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
             }
           ]
@@ -849,10 +706,37 @@ window.TRENDS = {
       "items": [
         {
           "kind": "tool",
+          "icon": "🧵",
+          "title": "Bambu Lab Holiday Filament Sale",
+          "desc": "PLA Basic refills drop to $9.74 a roll when you buy 10 or more (normally $14.99), PETG Basic from $9.09, and buying 10 gets you a free roll. A good time to stock the AMS on your P1S.",
+          "stats": [
+            {
+              "text": "You own this",
+              "hot": true
+            },
+            {
+              "text": "Ends Jan 5",
+              "hot": true
+            },
+            {
+              "text": "PLA $9.74 (was $14.99)"
+            },
+            {
+              "text": "Buy 10, get 1 free"
+            }
+          ],
+          "links": [
+            {
+              "text": "Filament sale",
+              "url": "https://us.store.bambulab.com/pages/filament-sale"
+            }
+          ]
+        },
+        {
+          "kind": "tool",
           "icon": "🔌",
-          "title": "Arduino Holiday Promo",
-          "sub": "Official Arduino store",
-          "desc": "Last days of the sale. The Starter Kit R4 (15 guided projects) is $61.75, down from $95, and the UNO Q Arcade Bundle for building handheld games is $85.22, down from $113.63.",
+          "title": "Arduino Holiday Promo — Last Day Tomorrow",
+          "desc": "Last chance: the Arduino Starter Kit R4 is $61.75 (was $95), and the UNO Q Arcade bundle is $85.22 (was $113.63). The Starter Kit's printed project book is a solid path for a beginner.",
           "stats": [
             {
               "text": "Ends Dec 30",
@@ -869,27 +753,6 @@ window.TRENDS = {
             {
               "text": "Holiday deals",
               "url": "https://store-usa.arduino.cc/pages/holiday"
-            }
-          ]
-        },
-        {
-          "kind": "tool",
-          "icon": "🎲",
-          "title": "Asmodee Store: Azul, Catan Junior and Ticket to Ride",
-          "sub": "Family classics 20% off",
-          "desc": "Azul is $31.99 (normally $39.99), a good companion to trying the new Azul on BGA. Catan Junior is $30.39 (normally $37.99) for younger players, and Ticket to Ride Europe is $39.99 (normally $49.99). No end date is listed.",
-          "stats": [
-            {
-              "text": "20% off"
-            },
-            {
-              "text": "No end date listed"
-            }
-          ],
-          "links": [
-            {
-              "text": "On-sale page",
-              "url": "https://store.asmodee.com/collections/on-sale"
             }
           ]
         }
@@ -1003,9 +866,15 @@ window.TRENDS = {
           "meta": "Weekly"
         },
         {
-          "icon": "🏠",
-          "text": "selfh.st — Self-Host Weekly",
-          "url": "https://selfh.st/weekly/",
+          "icon": "🎮",
+          "text": "Push Square — PS5 News",
+          "url": "https://www.pushsquare.com/news",
+          "meta": "Daily"
+        },
+        {
+          "icon": "🪚",
+          "text": "Instructables — Featured Woodworking",
+          "url": "https://www.instructables.com/workshop/woodworking/projects/?projectFilter=Featured",
           "meta": "Weekly"
         }
       ]
