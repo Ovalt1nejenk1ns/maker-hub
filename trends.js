@@ -2,122 +2,61 @@
 // This is the ONLY file the scheduled refresh task rewrites.
 // Keep it valid JS: window.TRENDS = { ... };  (JSON-style object, double quotes)
 window.TRENDS = {
-  "updated": "2026-12-29",
-  "updatedLabel": "December 29, 2026",
+  "updated": "2027-01-01",
+  "updatedLabel": "January 1, 2027",
   "tiles": [
     {
-      "icon": "📟",
-      "label": "HA Screens for Your CYD",
-      "text": "Tessera turns cheap ESP32 panels, CYD included, into Home Assistant touch screens",
+      "icon": "🚀",
+      "label": "ESP32-S31 Hands-On",
+      "text": "Espressif's new RISC-V chip with Wi-Fi 6 and Bluetooth 5.4 gets a first test",
       "color": "cyan",
-      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#maxgramser-homeassistant-espscreen"
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#esp32-s31-the-best-esp32-period"
     },
     {
-      "icon": "⛏️",
-      "label": "Minecraft Card Game",
-      "text": "Ravensburger's Minecraft Digging Down: a $14.99 cave crawl for family night",
-      "color": "purple",
-      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#minecraft-digging-down"
-    },
-    {
-      "icon": "⚽",
-      "label": "Foosball Family Build",
-      "text": "Wood, PLA players and an Arduino that lights up every goal, with a cut list",
+      "icon": "🏰",
+      "label": "Castle Build for a Kid",
+      "text": "Spruce panels plus P1S-printed hinges turn the IKEA FLISAT into a folding castle",
       "color": "green",
-      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#instructables-mini-foosball-table-with-goal-lights"
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#instructables-folding-wooden-castle-for-the-ikea-flisat"
     },
     {
-      "icon": "🧵",
-      "label": "Filament $9.74 a Roll",
-      "text": "Bambu holiday sale: PLA Basic $9.74 in bulk (was $14.99), ends Jan 5",
+      "icon": "🎮",
+      "label": "PS Plus for January",
+      "text": "Ghost of Yotei Legends and Party Animals from Jan 5; claim December's games by Jan 4",
+      "color": "purple",
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#ps-plus-january-ghost-of-yotei-legends-and-party-animals"
+    },
+    {
+      "icon": "🪐",
+      "label": "New LEGO Technic Planets",
+      "text": "100+ January sets are out, including a geared Solar System to build together",
       "color": "amber",
-      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#bambu-lab-holiday-filament-sale"
+      "url": "https://ovalt1nejenk1ns.github.io/maker-hub/trends/index.html#lego-january-sets-solar-system-planets-in-orbit"
     }
   ],
   "sections": [
     {
-      "title": "🔥 GitHub Trending — December 29, 2026",
+      "title": "🔥 GitHub Trending — January 1, 2027",
       "color": "green",
-      "tag": "cyd screens · satellite radio · print calibration · robots",
+      "tag": "esp32 radio · ai wiring · tiny unix · printable ha node",
       "type": "cards",
       "items": [
         {
           "kind": "github",
-          "icon": "📟",
-          "title": "MaxGramser/homeassistant_espscreen",
-          "sub": "Tessera — HA touch screens on ESP32 panels",
-          "desc": "Tessera: drag-and-drop touch screens for Home Assistant on cheap ESP32 panels from 2.8 to 10.1 inches, and the CYD is on the supported list. Your desk CYD could become a tap-to-control panel next to its Desk Pup sketch. Hit 261 points on Hacker News on Dec 26; a new release landed today.",
+          "icon": "📡",
+          "title": "kbeckmann/esp32-multiband-sdr",
+          "sub": "SDR receiver on a $5 ESP32-C6",
+          "desc": "A software-defined radio receiver running on a plain ESP32-C6, tuning bands from 363 MHz up to 7.3 GHz. Created Dec 29 and already past 200 stars: a cheap way to explore radio with the kind of board already in your parts bin.",
           "stats": [
             {
-              "text": "You own this",
+              "text": "⭐ 206",
               "hot": true
             },
             {
-              "text": "⭐ 2,123",
-              "hot": true
+              "text": "Created Dec 29"
             },
             {
-              "text": "HN 261 points"
-            },
-            {
-              "text": "Release Dec 29"
-            }
-          ],
-          "links": [
-            {
-              "text": "GitHub",
-              "url": "https://github.com/MaxGramser/homeassistant_espscreen"
-            },
-            {
-              "text": "HN thread",
-              "url": "https://news.ycombinator.com/item?id=51059526"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "⏰",
-          "title": "pcupit/SegmentCrew",
-          "sub": "Pixel-worker clock for the CYD",
-          "desc": "An animated clock made for the Cheap Yellow Display: tiny pixel workers carry seven-segment bars into place every minute. Wi-Fi time sync and Bluetooth setup are built in, so it's a quick flash for the CYD you already own.",
-          "stats": [
-            {
-              "text": "You own this",
-              "hot": true
-            },
-            {
-              "text": "⭐ 76"
-            },
-            {
-              "text": "Created Dec 27"
-            },
-            {
-              "text": "C++"
-            }
-          ],
-          "links": [
-            {
-              "text": "GitHub",
-              "url": "https://github.com/pcupit/SegmentCrew"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🛰️",
-          "title": "Keven-Crick/esp32-space-observatory",
-          "sub": "Hear satellites with a $6 board",
-          "desc": "Listen to satellites with a $6 ESP32-C6 and a sticker antenna on a window. It's receive-only firmware built on ESP-SDR with decoders for several satellite signals. A cheap, no-soldering radio project, and receive-only means no transmit licence worries.",
-          "stats": [
-            {
-              "text": "⭐ 673",
-              "hot": true
-            },
-            {
-              "text": "Created Dec 25"
-            },
-            {
-              "text": "Python"
+              "text": "C"
             },
             {
               "text": "ESP32-C6"
@@ -126,25 +65,107 @@ window.TRENDS = {
           "links": [
             {
               "text": "GitHub",
-              "url": "https://github.com/Keven-Crick/esp32-space-observatory"
+              "url": "https://github.com/kbeckmann/esp32-multiband-sdr"
             }
           ]
         },
         {
           "kind": "github",
-          "icon": "📏",
-          "title": "RawMechatronicsOrg/TrueToSize",
-          "sub": "Printer calibration with a scanner",
-          "desc": "Calibrate a 3D printer with an ordinary flatbed scanner: print a test piece, scan it, and get a number to put in your slicer settings. A practical way to make P1S parts fit the first time (for example, lids for game-card boxes).",
+          "icon": "🧰",
+          "title": "Keven-Crick/hardwire",
+          "sub": "AI wiring planner + firmware flasher",
+          "desc": "A local AI workbench for ESP32, Arduino, Pico and STM32: tell it the parts you own and it plans the wiring in 3D, then writes and flashes the firmware. Handy for a near-beginner, but still check its wiring against the datasheet: a wrong 5 V-to-3.3 V hookup can kill an ESP32 pin.",
           "stats": [
             {
-              "text": "⭐ 119"
+              "text": "⭐ 294",
+              "hot": true
             },
             {
-              "text": "Created Dec 25"
+              "text": "Created Dec 29"
             },
             {
-              "text": "Python"
+              "text": "JavaScript"
+            }
+          ],
+          "links": [
+            {
+              "text": "GitHub",
+              "url": "https://github.com/Keven-Crick/hardwire"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🐧",
+          "title": "RoanBrand/espix",
+          "sub": "Unix-like OS for the ESP32",
+          "desc": "A small Unix-like kernel and shell for the ESP32, built on ESP-IDF. It hit 116 points on Hacker News on Dec 31: a fun way to learn how an operating system works on a board that costs a few dollars.",
+          "stats": [
+            {
+              "text": "⭐ 275",
+              "hot": true
+            },
+            {
+              "text": "HN 116 points"
+            },
+            {
+              "text": "C"
+            }
+          ],
+          "links": [
+            {
+              "text": "GitHub",
+              "url": "https://github.com/RoanBrand/espix"
+            },
+            {
+              "text": "HN thread",
+              "url": "https://news.ycombinator.com/item?id=51128948"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🎞️",
+          "title": "emresurucu/ELV1",
+          "sub": "Live video on an ESP32-S3",
+          "desc": "Real-time 24 FPS video at 800x448 on an ESP32-S3 with no video hardware, using its own codec. A good peek at how far these chips can be pushed for display projects.",
+          "stats": [
+            {
+              "text": "⭐ 172",
+              "hot": true
+            },
+            {
+              "text": "Created Dec 24"
+            },
+            {
+              "text": "C"
+            },
+            {
+              "text": "ESP32-S3"
+            }
+          ],
+          "links": [
+            {
+              "text": "GitHub",
+              "url": "https://github.com/emresurucu/ELV1"
+            }
+          ]
+        },
+        {
+          "kind": "github",
+          "icon": "🧊",
+          "title": "rossmarkflo/voice-cube",
+          "sub": "Printable HA voice + sensor node",
+          "desc": "An open-hardware Home Assistant room node in a 3D-printed cube: local voice, LED ring, sensors, plus IR and 433 MHz, all on ESPHome. Print the cube on your P1S; budget power for the LED ring, since it can draw more than a USB port or the ESP32's 3.3 V pin should supply.",
+          "stats": [
+            {
+              "text": "⭐ 30"
+            },
+            {
+              "text": "Created Dec 24"
+            },
+            {
+              "text": "ESPHome"
             },
             {
               "text": "Print on your P1S"
@@ -153,196 +174,136 @@ window.TRENDS = {
           "links": [
             {
               "text": "GitHub",
-              "url": "https://github.com/RawMechatronicsOrg/TrueToSize"
+              "url": "https://github.com/rossmarkflo/voice-cube"
             }
           ]
         },
         {
           "kind": "github",
-          "icon": "🤖",
-          "title": "jon-lange/clank-bot",
-          "sub": "Talking desk robot you build",
-          "desc": "Build your own talking AI desk robot: parts list, 3D-printed body, wiring guide and Rust software. A step up from the PiCar-X if you want a robot that sees and talks. Safety: power servos and motors from their own supply, never straight from a board's 5 V or 3.3 V pin, and share ground.",
+          "icon": "📐",
+          "title": "afterlight-engineering/open-maker",
+          "sub": "Text-to-CAD for printable parts",
+          "desc": "Free, open-source AI text-to-CAD for 3D printing: describe a part, get a model, and slice several plates with OrcaSlicer. Worth a try for quick brackets and boxes before you reach for Fusion 360.",
           "stats": [
             {
-              "text": "⭐ 59"
-            },
-            {
-              "text": "Created Dec 28"
-            },
-            {
-              "text": "Rust"
-            },
-            {
-              "text": "3D prints + wiring"
-            }
-          ],
-          "links": [
-            {
-              "text": "GitHub",
-              "url": "https://github.com/jon-lange/clank-bot"
-            }
-          ]
-        },
-        {
-          "kind": "github",
-          "icon": "🧩",
-          "title": "cvcvka5/perfwright-app",
-          "sub": "Plan perfboard circuits before soldering",
-          "desc": "Plan, check and simulate perfboard, stripboard and breadboard layouts before you solder, free and offline in the browser. Great for a near-beginner: catch shorts and wrong pins on screen instead of on the board. Also a top thread on the Arduino forum this week.",
-          "stats": [
-            {
-              "text": "⭐ 92"
+              "text": "⭐ 347",
+              "hot": true
             },
             {
               "text": "Created Dec 23"
             },
             {
-              "text": "Runs in browser"
+              "text": "Python"
             }
           ],
           "links": [
             {
-              "text": "Try it",
-              "url": "https://cvcvka5.github.io/perfwright-app/"
-            },
-            {
               "text": "GitHub",
-              "url": "https://github.com/cvcvka5/perfwright-app"
-            },
-            {
-              "text": "Arduino forum",
-              "url": "https://forum.arduino.cc/t/1472951"
+              "url": "https://github.com/afterlight-engineering/open-maker"
             }
           ]
         }
       ]
     },
     {
-      "title": "🛠️ Tools Making Waves in 2026",
+      "title": "🛠️ Tools Making Waves in 2027",
       "color": "amber",
       "type": "cards",
       "items": [
         {
           "kind": "tool",
-          "icon": "📘",
-          "title": "Learning MicroPython: Free Pico Textbook",
-          "desc": "A free interactive Raspberry Pi Pico textbook with labs and quizzes, written for students 10 to 18, so it suits a Python learner starting on hardware. Same newsletter: CircuitPython 11.0.1 fixes a boot loop on ESP32 boards with parallel displays, and MicroPython 1.30 is one issue away from release.",
-          "stats": [
-            {
-              "text": "Adafruit newsletter Dec 28",
-              "hot": true
-            },
-            {
-              "text": "Free"
-            },
-            {
-              "text": "CircuitPython 11.0.1"
-            }
-          ],
-          "links": [
-            {
-              "text": "Textbook",
-              "url": "https://dmccreary.github.io/learning-micropython/"
-            },
-            {
-              "text": "Newsletter",
-              "url": "https://www.adafruitdaily.com/2026/12/28/the-python-on-microcontrollers-newsletter-micropython-v1-30-circuitpython-11-0-1-projects-and-more/"
-            }
-          ]
-        },
-        {
-          "kind": "tool",
-          "icon": "🃏",
-          "title": "MakerWorld: UNO and Skip-Bo Card Boxes",
-          "desc": "Two game-night prints for decks you own: an UNO box with a card elevator that pushes the deck up, and a Skip-Bo box that holds the cards in three stacks plus the rules sheet. Both are free to print on your P1S.",
-          "stats": [
-            {
-              "text": "You own this",
-              "hot": true
-            },
-            {
-              "text": "Skip-Bo box: 1,191 prints"
-            },
-            {
-              "text": "UNO elevator: 136 prints"
-            }
-          ],
-          "links": [
-            {
-              "text": "UNO box",
-              "url": "https://makerworld.com/en/models/3795868-uno-card-box-with-card-elevator"
-            },
-            {
-              "text": "Skip-Bo box",
-              "url": "https://makerworld.com/en/models/1652749-skipbo-large-box"
-            }
-          ]
-        },
-        {
-          "kind": "tool",
-          "icon": "📊",
-          "title": "Power BI December 2026: Rounded Bars and TMDL on the Web",
-          "desc": "Rounded and snipped corners are now generally available on bar, column, waterfall and ribbon visuals, TMDL view works in the browser, and the new Power Query editor opens faster. Handy for making coursework dashboards look modern without workarounds.",
-          "stats": [
-            {
-              "text": "Released Dec 15"
-            },
-            {
-              "text": "Rounded corners GA"
-            },
-            {
-              "text": "TMDL view on web"
-            }
-          ],
-          "links": [
-            {
-              "text": "Feature summary",
-              "url": "https://community.fabric.microsoft.com/t5/Power-BI-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242"
-            }
-          ]
-        },
-        {
-          "kind": "tool",
           "icon": "🎙️",
-          "title": "Talk Python #574: AI Agents vs. Black Hole Jets",
-          "desc": "An astrophysics team trained neural networks on slow simulations, then wrapped them in a Python multi-agent system you can ask in plain English; a fit that once took ages now runs in under a minute. Worth it for the data-science angle: surrogate models are a trick you can reuse in your own analysis projects.",
+          "title": "Python Bytes #511: Predictions for 2027",
+          "desc": "A short 17-minute solo episode: six Python and tech predictions for 2027, each with a December 2026 number to score next year. For you, the ones that matter are #1 (Python keeps growing, good news for a learner) and #2 (more developers using AI coding agents).",
           "stats": [
             {
-              "text": "Talk Python Dec 22"
+              "text": "Python Bytes Dec 30",
+              "hot": true
             },
             {
-              "text": "63 min"
+              "text": "17 min"
             }
           ],
           "links": [
             {
-              "text": "Episode",
-              "url": "https://talkpython.fm/episodes/show/574/ai-agents-python-vs.-black-hole-jets"
+              "text": "Episode page",
+              "url": "https://pythonbytes.fm/episodes/show/511/michaels-predictions-for-2027"
             }
           ]
         },
         {
           "kind": "tool",
-          "icon": "🪧",
-          "title": "Hackster: iDryer PIXEL Printer Status Sign",
-          "desc": "Reflash a cheap ESP32-S3 LED-sign controller into a wall sign that shows print progress, time left and faults from across the room. It reads Klipper, FlashForge and PrusaLink today, not Bambu, but it also shows values from any JSON URL or your own script, so a P1S bridge is a fun Python add-on. It runs on a 5 V supply: size it for the LED panel's current, not the board's.",
+          "icon": "🌸",
+          "title": "Hackster: ChronoBloom LED Ring Clock",
+          "desc": "A 3D-printed three-ring LED clock on an ESP32-C3 that shifts its light to pull you out of hyperfocus. Printable on your P1S and a nice next step after the CYD clock. Power the LED rings from a proper 5 V supply, not the ESP32's pins, and share ground.",
           "stats": [
             {
-              "text": "Hackster Dec 28",
+              "text": "Trending on Hackster",
               "hot": true
             },
             {
               "text": "Intermediate"
             },
             {
-              "text": "ESP32-S3"
+              "text": "ESP32-C3"
             }
           ],
           "links": [
             {
-              "text": "Project",
-              "url": "https://www.hackster.io/pavluchenkor/idryer-pixel-a-3d-printer-status-sign-on-esp32-s3-650e78"
+              "text": "Hackster project",
+              "url": "https://www.hackster.io/joe-schmidt2/chronobloom-an-led-ring-clock-that-nudges-you-to-look-up-ebe86d"
+            }
+          ]
+        },
+        {
+          "kind": "tool",
+          "icon": "🪐",
+          "title": "LEGO January Sets: Solar System Planets in Orbit",
+          "desc": "Over 100 new LEGO sets went on sale Jan 1. The pick for a young builder is Technic 42254 Solar System Planets in Orbit ($99.99, ages 10+, so build it together): a geared model that shows how the planets move. Also new: the 11391 Clock Tower modular.",
+          "stats": [
+            {
+              "text": "On sale Jan 1",
+              "hot": true
+            },
+            {
+              "text": "$99.99"
+            },
+            {
+              "text": "Ages 10+"
+            }
+          ],
+          "links": [
+            {
+              "text": "Brickset",
+              "url": "https://brickset.com/article/137613/january-releases-available-now!"
+            },
+            {
+              "text": "Set 42254",
+              "url": "https://brickset.com/sets/42254-1"
+            }
+          ]
+        },
+        {
+          "kind": "tool",
+          "icon": "🧮",
+          "title": "Free Print Cost Calculator for Bambu Studio",
+          "desc": "Export the sliced plate from Bambu Studio and drop the .gcode.3mf on this free browser tool: it reads grams and print time, then adds electricity, printer wear and a failure allowance. Files stay in your browser. Shared on the Bambu Lab forum on Dec 26.",
+          "stats": [
+            {
+              "text": "You own this",
+              "hot": true
+            },
+            {
+              "text": "Free, no account"
+            },
+            {
+              "text": "Bambu forum Dec 26"
+            }
+          ],
+          "links": [
+            {
+              "text": "Forum thread",
+              "url": "https://forum.bambulab.com/t/265113"
             }
           ]
         }
@@ -355,98 +316,101 @@ window.TRENDS = {
       "items": [
         {
           "kind": "data",
-          "icon": "⚽",
-          "title": "Instructables: Mini Foosball Table With Goal Lights",
-          "desc": "A family build that mixes all three hobbies: a wooden table from a short cut list (20 x 12 in. field, 1/2 in. walls, 5/8 in. rods), 3D-printed players in PLA, and an Arduino with ultrasonic sensors that lights an LED for 5 seconds on every goal. Written up in 10 steps with photos.",
+          "icon": "🏰",
+          "title": "Instructables: Folding Wooden Castle for the IKEA FLISAT",
+          "desc": "A 6-step build that turns the IKEA FLISAT dollhouse into a folding castle with a courtyard and watchtower. Cut 14 parts from 18 mm spruce panel (cut drawings included), round over and sand, then print the hinges, brackets and tower crown on your P1S. A fun power-tool project to build for a kid.",
           "stats": [
             {
-              "text": "Featured Dec 13"
+              "text": "Featured Dec 29",
+              "hot": true
             },
             {
-              "text": "10 steps"
+              "text": "6 steps + cut drawings"
             },
             {
-              "text": "Wood + PLA + Arduino"
+              "text": "Wood + PLA"
             }
           ],
           "links": [
             {
-              "text": "Build guide",
-              "url": "https://www.instructables.com/Custom-Built-Foosball-Table/"
+              "text": "Instructables",
+              "url": "https://www.instructables.com/Folding-Wooden-Castle-Extension-for-the-IKEA-FLISA/"
             }
           ]
         },
         {
           "kind": "data",
-          "icon": "🌱",
-          "title": "Arduino Forum: First Project Is a Smart Greenhouse",
-          "desc": "A first-timer's UNO R4 WiFi greenhouse controls humidity, grow lights and a fan, and got 22 replies of feedback this week. Good model for a staged first build. If any of those loads run on wall power, use a properly rated relay module in an enclosed box and never touch the mains side while it's plugged in.",
+          "icon": "🧠",
+          "title": "Hackaday: A Pile of Matchboxes That Learns",
+          "desc": "MENACE, the 1961 machine that learns tic-tac-toe with 304 matchboxes and colored beads. A great kitchen-table lesson in how machine learning works: build a small version and let a kid play against it, or try the online simulator first.",
+          "stats": [
+            {
+              "text": "Hackaday Dec 30",
+              "hot": true
+            },
+            {
+              "text": "Kid-friendly"
+            },
+            {
+              "text": "No electronics"
+            }
+          ],
+          "links": [
+            {
+              "text": "Hackaday",
+              "url": "https://hackaday.com/2026/12/30/even-a-pile-of-matchboxes-can-learn/"
+            },
+            {
+              "text": "MENACE simulator",
+              "url": "https://www.mscroggs.co.uk/menace/"
+            }
+          ]
+        },
+        {
+          "kind": "data",
+          "icon": "⏱️",
+          "title": "Arduino Forum: Keeping ESP32 NTP Time Reliable",
+          "desc": "A deep thread on ESP32 clock quirks: the sync status can report success while the clock is hundreds of years off, and sync can fail to come back after a Wi-Fi drop. Worth reading before your next CYD clock sketch.",
           "stats": [
             {
               "text": "Dec 28"
             },
             {
-              "text": "22 posts"
+              "text": "26 posts"
             },
             {
-              "text": "223 views · 12 likes"
+              "text": "251 views"
             }
           ],
           "links": [
             {
-              "text": "Thread",
-              "url": "https://forum.arduino.cc/t/1473255"
+              "text": "Forum thread",
+              "url": "https://forum.arduino.cc/t/1473366"
             }
           ]
         },
         {
           "kind": "data",
-          "icon": "🔐",
-          "title": "Hacker News: Proxmox Console Flaw Gives Root",
-          "desc": "A bug in spiceterm lets a user with console access to one container run commands as root on the Proxmox host (rated 9.9). Proxmox VE 9 is fixed in spiceterm 3.4.3 from Dec 22; as of Dec 24 no fix was listed for VE 8 or 7. If your homelab runs Proxmox, update now.",
+          "icon": "🏠",
+          "title": "Hacker News: Home Assistant, Beyond the Light Switch",
+          "desc": "A write-up on using Home Assistant for much more than lights, which drew 185 points and 99 comments on Dec 31. Good ideas for where to take a homelab setup next. No new HA release since 2026.12.4 (Dec 28); 2027.1 is next.",
           "stats": [
             {
-              "text": "HN 223 points",
+              "text": "HN 185 points",
               "hot": true
             },
             {
-              "text": "106 comments"
-            },
-            {
-              "text": "Fix: spiceterm 3.4.3"
+              "text": "99 comments"
             }
           ],
           "links": [
             {
-              "text": "Write-up",
-              "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+              "text": "Article",
+              "url": "https://dr-knz.net/ha/"
             },
             {
               "text": "HN thread",
-              "url": "https://news.ycombinator.com/item?id=51063954"
-            }
-          ]
-        },
-        {
-          "kind": "data",
-          "icon": "🍓",
-          "title": "Raspberry Pi: One Project Before New Year",
-          "desc": "Raspberry Pi's welcome guide for new owners ends with a challenge: get one project working before New Year's Day, and a blinking LED counts. A perfect short build to do with a kid on your Pi 4, for example blinking an LED from Scratch's GPIO blocks. Pi pins are 3.3 V: always put a resistor (220-330 ohm) in series with the LED.",
-          "stats": [
-            {
-              "text": "Dec 25"
-            },
-            {
-              "text": "Ends Jan 1"
-            },
-            {
-              "text": "Kid-friendly"
-            }
-          ],
-          "links": [
-            {
-              "text": "Raspberry Pi blog",
-              "url": "https://www.raspberrypi.com/news/unwrapped-a-raspberry-pi-heres-what-to-do-in-your-first-hour-week-and-beyond/"
+              "url": "https://news.ycombinator.com/item?id=51133521"
             }
           ]
         }
@@ -459,87 +423,93 @@ window.TRENDS = {
       "items": [
         {
           "kind": "yt",
-          "icon": "👀",
-          "title": "A Tiny ESP32-S3 Board That Sees, Hears and Feels",
-          "desc": "A tour of a small ESP32-S3 board with a camera, microphone and sensors on one module: a neat brain for a robot build like the PiCar-X or the ACEBOTT arm.",
+          "icon": "🚀",
+          "title": "ESP32-S31: The Best ESP32. Period!",
+          "desc": "Volos Projects tries Espressif's new ESP32-S31: dual-core RISC-V up to 320 MHz with Wi-Fi 6, Bluetooth 5.4 and Thread/Zigbee. A look at the next board to buy for display and smart-home builds.",
           "stats": [
             {
-              "text": "134,057 in 5 days",
+              "text": "89,912 in 1 day",
               "hot": true
             },
             {
-              "text": "Protonverse Labs"
+              "text": "Volos Projects"
             }
           ],
           "links": [
             {
               "text": "Watch",
-              "url": "https://www.youtube.com/watch?v=yde5ziU76oI"
-            }
-          ]
-        },
-        {
-          "kind": "yt",
-          "icon": "💻",
-          "title": "I Built a Tiny E-Ink Laptop With ESP32",
-          "desc": "A pocket e-ink laptop built around an ESP32. Good inspiration for what a low-power display project can turn into.",
-          "stats": [
-            {
-              "text": "112,314 in 4 days"
+              "url": "https://www.youtube.com/watch?v=9x8vEB14V7c"
             },
             {
-              "text": "HVT Lab"
-            }
-          ],
-          "links": [
-            {
-              "text": "Watch",
-              "url": "https://www.youtube.com/watch?v=6n1MkKi2LR0"
+              "text": "Espressif ESP32-S31",
+              "url": "https://www.espressif.com/en/products/socs/esp32-s31"
             }
           ]
         },
         {
           "kind": "yt",
           "icon": "🖨️",
-          "title": "The Truth About Every Bambu Lab Printer",
-          "desc": "A rundown of the whole Bambu Lab lineup and where each model fits. Useful for seeing how your P1S stacks up against the newer machines.",
+          "title": "Bambu Studio for Beginners: The Tools You'll Actually Use",
+          "desc": "A tour of the Bambu Studio tools that matter day to day. Bambu Studio is the slicer for your P1S, so this is a quick way to pick up tricks you may have skipped.",
           "stats": [
             {
               "text": "You own this",
               "hot": true
             },
             {
-              "text": "82,880 in 6 days"
+              "text": "55,234 in 5 days",
+              "hot": true
             },
             {
-              "text": "Williams Workshop"
+              "text": "The Custom Corner"
             }
           ],
           "links": [
             {
               "text": "Watch",
-              "url": "https://www.youtube.com/watch?v=1Vf2gy0U9T4"
+              "url": "https://www.youtube.com/watch?v=9inDYH-1kh8"
             }
           ]
         },
         {
           "kind": "yt",
-          "icon": "🏠",
-          "title": "Build a Smart Home, They Said",
-          "desc": "A funny, honest look at what actually goes wrong when you automate a house: worth a watch before your next Home Assistant weekend.",
+          "icon": "📊",
+          "title": "Power BI: One Day Dashboard Workshop",
+          "desc": "A full build-along that takes a Power BI dashboard from raw data to finished report in one session. Good practice material for the data side of your degree.",
           "stats": [
             {
-              "text": "382,868 in 5 days",
+              "text": "35,438 in 4 days",
               "hot": true
             },
             {
-              "text": "mryeester"
+              "text": "Excelized"
             }
           ],
           "links": [
             {
               "text": "Watch",
-              "url": "https://www.youtube.com/watch?v=JSZYynQrKr8"
+              "url": "https://www.youtube.com/watch?v=oQkTYZAqmYg"
+            }
+          ]
+        },
+        {
+          "kind": "yt",
+          "icon": "⚙️",
+          "title": "LEGO Technic: Steer by Wire vs Rack and Pinion",
+          "desc": "A short side-by-side of two LEGO Technic steering systems. A quick STEM watch to pair with a kid's LEGO build, and to explain gears and linkages.",
+          "stats": [
+            {
+              "text": "585,683 in 6 days",
+              "hot": true
+            },
+            {
+              "text": "Clever-Gears"
+            }
+          ],
+          "links": [
+            {
+              "text": "Watch",
+              "url": "https://www.youtube.com/watch?v=gYRX1kXy53E"
             }
           ]
         }
@@ -552,48 +522,49 @@ window.TRENDS = {
       "items": [
         {
           "kind": "fire",
-          "icon": "⛏️",
-          "title": "Minecraft Digging Down",
-          "desc": "A new small-box Minecraft card game from Ravensburger: explore a cave for diamonds and beat the Endermen before your torches run out, deciding each round whether to stay put or dig deeper. Cheap and short, a natural fit for family game night with a young Minecraft fan.",
+          "icon": "🧵",
+          "title": "Fadenfroh",
+          "desc": "A cozy embroidery-themed card game from Alexander Pfister (Great Western Trail) and Jordy Adan (Cartographers): layer cloth, thread and needle cards into garden pictures as goals change each round. 1-4 players, ages 8+, about 30 minutes. Pandasaurus brings it to North America on Jan 22.",
           "stats": [
             {
-              "text": "$14.99",
+              "text": "Jan 22",
               "hot": true
             },
             {
-              "text": "Early 2027"
+              "text": "$29.95"
             },
             {
-              "text": "Ravensburger"
+              "text": "Ages 8+ · 30 min"
             }
           ],
           "links": [
             {
               "text": "ICv2",
-              "url": "https://icv2.com/articles/news/view/64172/ravensburger-release-minecraft-game"
+              "url": "https://icv2.com/articles/news/view/64186/pandasaurus-stitches-up-fadenfroh"
             }
           ]
         },
         {
           "kind": "fire",
-          "icon": "🧘",
-          "title": "Serenity — Now on Board Game Arena",
-          "desc": "The newest game on Board Game Arena: tidy 32 scattered tokens into family columns by swapping one token each turn. Simple rules, plays solo or together, and free to try in the browser.",
+          "icon": "🧭",
+          "title": "The Crew: Journey to the Ends of the Earth — on BGA",
+          "desc": "The newest co-op trick-taking game in The Crew series is now free to play on Board Game Arena: win or lose together across 25 stages with only limited hints. Trick-taking should feel familiar after your family's Clubs Trump nights.",
           "stats": [
             {
-              "text": "Newest BGA headline"
+              "text": "BGA Dec 30",
+              "hot": true
+            },
+            {
+              "text": "Co-op"
             },
             {
               "text": "Play online"
-            },
-            {
-              "text": "Solo or group"
             }
           ],
           "links": [
             {
               "text": "Play on BGA",
-              "url": "https://boardgamearena.com/gamepanel?game=serenity"
+              "url": "https://boardgamearena.com/gamepanel?game=thecrewjourneyendearth"
             },
             {
               "text": "BGA news",
@@ -603,21 +574,25 @@ window.TRENDS = {
         },
         {
           "kind": "fire",
-          "icon": "🏆",
-          "title": "Dice Tower: Top 10 Games From 2026 on Board Game Arena",
-          "desc": "The Dice Tower ranks the best 2026 games you can play free online on Board Game Arena. A quick way to try a game before buying it for family night.",
+          "icon": "🚀",
+          "title": "Wild Space — New Year's Day on BGA",
+          "desc": "BGA opened 2027 with Wild Space: recruit a crew of space animals and robots, chain combos and explore planets to become the richest captain. A light set-collection card game that suits family night.",
           "stats": [
             {
-              "text": "25K views in 8 days"
+              "text": "BGA Jan 1",
+              "hot": true
             },
             {
-              "text": "The Dice Tower"
+              "text": "Set collection"
+            },
+            {
+              "text": "Play online"
             }
           ],
           "links": [
             {
-              "text": "Watch",
-              "url": "https://www.youtube.com/watch?v=6Ih9JOnwZGU"
+              "text": "Play on BGA",
+              "url": "https://boardgamearena.com/gamepanel?game=wildspace"
             }
           ]
         }
@@ -630,9 +605,54 @@ window.TRENDS = {
       "items": [
         {
           "kind": "fire",
+          "icon": "🎮",
+          "title": "PS Plus January: Ghost of Yotei Legends and Party Animals",
+          "desc": "January's monthly games are Ghost of Yotei Legends, Kena: Bridge of Spirits, Party Animals and Tails of Iron 2, playable Jan 5 to Feb 1 on every PS Plus plan. Party Animals is an easy family couch pick. December's games (Tony Hawk's Pro Skater 3+4 and more) can still be claimed until Jan 4.",
+          "stats": [
+            {
+              "text": "From Jan 5",
+              "hot": true
+            },
+            {
+              "text": "Claim Dec games by Jan 4"
+            },
+            {
+              "text": "All PS Plus plans"
+            }
+          ],
+          "links": [
+            {
+              "text": "PlayStation Blog",
+              "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
+            }
+          ]
+        },
+        {
+          "kind": "fire",
+          "icon": "🏎️",
+          "title": "January PS5 Releases: Forza Horizon 6 on Jan 26",
+          "desc": "Push Square's 2027 release list puts Forza Horizon 6 on PS5 on Jan 26, with Broken Sword: The Smoking Mirror Reforged and Panzer Dragoon II Zwei: Remake both on Jan 21.",
+          "stats": [
+            {
+              "text": "Jan 26",
+              "hot": true
+            },
+            {
+              "text": "Push Square"
+            }
+          ],
+          "links": [
+            {
+              "text": "Push Square release dates",
+              "url": "https://www.pushsquare.com/guides/ps5-release-dates"
+            }
+          ]
+        },
+        {
+          "kind": "fire",
           "icon": "🛒",
           "title": "PS Store Holiday Sale: Push Square's Picks",
-          "desc": "The sale runs through Jan 20, but many discounts end Jan 9. Push Square's picks of 7/10-and-up games include 007 First Light at $34.99 (50% off), Battlefield 6 at $17.49 (75% off) and Ball X Pit at $7.49.",
+          "desc": "The sale runs through Jan 20, but many discounts end Jan 9. Push Square's list only includes games it scored 7/10 or higher, and many are at their lowest price yet.",
           "stats": [
             {
               "text": "Picks end Jan 9",
@@ -655,47 +675,6 @@ window.TRENDS = {
               "url": "https://store.playstation.com/en-us/pages/deals"
             }
           ]
-        },
-        {
-          "kind": "fire",
-          "icon": "🔏",
-          "title": "PS5 Privacy Policy Now Allows AI Training",
-          "desc": "Sony's updated global privacy policy, sent to players Dec 26, says personal information can be used to train AI and machine-learning models. Worth knowing as a data-governance person: it doesn't say which data.",
-          "stats": [
-            {
-              "text": "Dec 28"
-            },
-            {
-              "text": "Push Square"
-            }
-          ],
-          "links": [
-            {
-              "text": "Push Square",
-              "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training"
-            }
-          ]
-        },
-        {
-          "kind": "fire",
-          "icon": "🛹",
-          "title": "PS Plus Monthly: Tony Hawk's Pro Skater 3+4",
-          "desc": "December's PS Plus monthly games (Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker) leave the catalog soon. Claim them before Jan 4 to keep them in your library.",
-          "stats": [
-            {
-              "text": "Claim by Jan 4",
-              "hot": true
-            },
-            {
-              "text": "All PS Plus plans"
-            }
-          ],
-          "links": [
-            {
-              "text": "PlayStation Blog",
-              "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
-            }
-          ]
         }
       ]
     },
@@ -707,8 +686,8 @@ window.TRENDS = {
         {
           "kind": "tool",
           "icon": "🧵",
-          "title": "Bambu Lab Holiday Filament Sale",
-          "desc": "PLA Basic refills drop to $9.74 a roll when you buy 10 or more (normally $14.99), PETG Basic from $9.09, and buying 10 gets you a free roll. A good time to stock the AMS on your P1S.",
+          "title": "Bambu Lab Holiday Sale — Ends Jan 5",
+          "desc": "Last few days: the Bambu Lab US store's holiday sale ends Jan 5 at 3 AM EST. Filament deals start with PLA from $9, and Maker's Supply kits are up to 40% off in bulk. Stock up on AMS spools for your P1S.",
           "stats": [
             {
               "text": "You own this",
@@ -719,40 +698,40 @@ window.TRENDS = {
               "hot": true
             },
             {
-              "text": "PLA $9.74 (was $14.99)"
+              "text": "PLA from $9"
             },
             {
-              "text": "Buy 10, get 1 free"
+              "text": "Kits up to 40% off"
             }
           ],
           "links": [
             {
-              "text": "Filament sale",
-              "url": "https://us.store.bambulab.com/pages/filament-sale"
+              "text": "Bambu Lab store",
+              "url": "https://us.store.bambulab.com/"
             }
           ]
         },
         {
           "kind": "tool",
           "icon": "🔌",
-          "title": "Arduino Holiday Promo — Last Day Tomorrow",
-          "desc": "Last chance: the Arduino Starter Kit R4 is $61.75 (was $95), and the UNO Q Arcade bundle is $85.22 (was $113.63). The Starter Kit's printed project book is a solid path for a beginner.",
+          "title": "SparkFun USB Power Meter — Deal of the Week",
+          "desc": "A USB inline meter with a color screen that shows voltage, current and capacity. $29.95 (normally $43.50). It's the easy way to see how much current an ESP32 or LED project really draws before it overloads a USB port or a pin.",
           "stats": [
             {
-              "text": "Ends Dec 30",
+              "text": "$29.95 (was $43.50)",
               "hot": true
             },
             {
-              "text": "Starter Kit R4 35% off"
+              "text": "31% off"
             },
             {
-              "text": "UNO Q Arcade 25% off"
+              "text": "This week only"
             }
           ],
           "links": [
             {
-              "text": "Holiday deals",
-              "url": "https://store-usa.arduino.cc/pages/holiday"
+              "text": "SparkFun",
+              "url": "https://www.sparkfun.com/usb-power-meter-color-tft-lcd.html"
             }
           ]
         }
@@ -876,6 +855,18 @@ window.TRENDS = {
           "text": "Instructables — Featured Woodworking",
           "url": "https://www.instructables.com/workshop/woodworking/projects/?projectFilter=Featured",
           "meta": "Weekly"
+        },
+        {
+          "icon": "🧱",
+          "text": "Brickset — LEGO News",
+          "url": "https://brickset.com/",
+          "meta": "Live"
+        },
+        {
+          "icon": "🎲",
+          "text": "ICv2 — Game News",
+          "url": "https://icv2.com/articles/games",
+          "meta": "Live"
         }
       ]
     }
